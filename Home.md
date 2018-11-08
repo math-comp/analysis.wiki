@@ -1,11 +1,13 @@
 # Meetings
 ## Next meetings
+
 December 2018: answer the poll [https://framadate.org/qidt3aIRxzflKnej](https://framadate.org/qidt3aIRxzflKnej)
-Agenda:
+
+Agenda of the meeting:
 - Advances on the paper
 - What is everyone doing?
 - PR statuses
 
 
 ## Summary of the last meetings
-
+[2018-11-08 Meeting][2018-11-08-Meeting]

@@ -10,4 +10,4 @@ Agenda of the meeting:
 
 
 ## Summary of the last meetings
-[2018-11-08 Meeting][2018-11-08-Meeting]
+- [2018-11-08-Meeting](2018-11-08 Meeting)

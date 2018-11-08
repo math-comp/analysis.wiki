@@ -1,5 +1,5 @@
 # Meetings
-## Next meetings
+## Next meeting
 
 December 2018: answer the poll [https://framadate.org/qidt3aIRxzflKnej](https://framadate.org/qidt3aIRxzflKnej)
 
@@ -10,4 +10,4 @@ Agenda of the meeting:
 
 
 ## Summary of the last meetings
-- [2018-11-08-Meeting](2018-11-08 Meeting)
+- [2018-11-08 Meeting](https://github.com/math-comp/analysis/wiki/2018-11-08-Meeting)

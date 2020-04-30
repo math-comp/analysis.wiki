@@ -5,7 +5,7 @@ TBA
 
 tentative topics:
 - the update of mathcomp-analysis (following the release of mathcomp 1.11.0+beta1)
-  + https://github.com/math-comp/analysis/pull/175
+  + https://github.com/math-comp/analysis/pull/175 has been merged
 - issue https://github.com/math-comp/analysis/issues/156
 - ongoing tentative formalization of measure theory
 - the integration of complex numbers of real-closed
@@ -15,6 +15,7 @@ tentative topics:
   + https://github.com/math-comp/analysis/issues/155
   + https://github.com/math-comp/analysis/issues/24
 - contents of milestone 0.3
+  + add https://github.com/math-comp/analysis/pull/177 ?
 - usage report about nix
 
 ## Summary of the last meetings

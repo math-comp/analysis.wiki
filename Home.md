@@ -3,8 +3,19 @@
 
 TBA
 
-topics:
-- TBC
+tentative topics:
+- the update of mathcomp-analysis (following the release of mathcomp 1.11.0+beta1)
+  + https://github.com/math-comp/analysis/pull/175
+- issue https://github.com/math-comp/analysis/issues/156
+- ongoing tentative formalization of measure theory
+- the integration of complex numbers of real-closed
+- what are the technical difficulties that are bothering the participants?
+  + incidentally what are the participants working on or willing to work on?
+- address easy issues or PRs to move on, e.g.,
+  + https://github.com/math-comp/analysis/issues/155
+  + https://github.com/math-comp/analysis/issues/24
+- contents of milestone 0.3
+- usage report about nix
 
 ## Summary of the last meetings
 - [2019-12-16]

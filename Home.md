@@ -6,17 +6,21 @@ TBA
 tentative topics:
 - the update of mathcomp-analysis (following the release of mathcomp 1.11.0+beta1)
   + https://github.com/math-comp/analysis/pull/175 has been merged
-- issue https://github.com/math-comp/analysis/issues/156
+  + usage report about nix?
 - ongoing tentative formalization of measure theory
+  + status, blocking points
 - the integration of complex numbers of real-closed
-- what are the technical difficulties that are bothering the participants?
-  + incidentally what are the participants working on or willing to work on?
-- address easy issues or PRs to move on, e.g.,
-  + https://github.com/math-comp/analysis/issues/155
-  + https://github.com/math-comp/analysis/issues/24
+  + used in https://github.com/math-comp/analysis/pull/192
+    * nix compilation failing
 - contents of milestone 0.3
   + add https://github.com/math-comp/analysis/pull/177 ?
-- usage report about nix
+  + add https://github.com/math-comp/analysis/pull/193 ?
+- address easy (?) issues or PRs to move on, e.g.,
+  + https://github.com/math-comp/analysis/issues/155
+  + https://github.com/math-comp/analysis/issues/24
+- what are the technical difficulties that are bothering the participants?
+  + incidentally what are the participants working on or willing to work on?
+  + https://github.com/math-comp/analysis/issues/156
 
 ## Summary of the last meetings
 - [2019-12-16]

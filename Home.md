@@ -1,7 +1,8 @@
 # Meetings
 ## Next meeting
 
-TBA
+tentative date:
+- Thursday, May 7, 2020 - 14h-15h
 
 tentative topics:
 - the update of mathcomp-analysis (following the release of mathcomp 1.11.0+beta1)

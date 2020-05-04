@@ -17,8 +17,9 @@ tentative topics:
   + add https://github.com/math-comp/analysis/pull/177 ?
   + add https://github.com/math-comp/analysis/pull/193 ?
 - address easy (?) issues or PRs to move on, e.g.,
-  + https://github.com/math-comp/analysis/issues/155
+  + https://github.com/math-comp/analysis/issues/3
   + https://github.com/math-comp/analysis/issues/24
+  + https://github.com/math-comp/analysis/issues/155
 - what are the technical difficulties that are bothering the participants?
   + incidentally what are the participants working on or willing to work on?
   + https://github.com/math-comp/analysis/issues/156

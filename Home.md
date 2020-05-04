@@ -15,7 +15,6 @@ tentative topics:
   + strategy?
 - contents of milestone 0.3
   + add https://github.com/math-comp/analysis/pull/177 ?
-  + add https://github.com/math-comp/analysis/pull/193 ?
 - address easy (?) issues or PRs to move on, e.g.,
   + https://github.com/math-comp/analysis/issues/3
   + https://github.com/math-comp/analysis/issues/24

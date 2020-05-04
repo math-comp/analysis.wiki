@@ -1,7 +1,7 @@
 # Meetings
 ## Next meeting
 
-tentative date:
+Date:
 - Thursday, May 7, 2020 - 14h-15h
 
 tentative topics:
@@ -22,6 +22,7 @@ tentative topics:
 - what are the technical difficulties that are bothering the participants?
   + incidentally what are the participants working on or willing to work on?
   + https://github.com/math-comp/analysis/issues/156
+- status of https://github.com/math-comp/analysis/pull/187 ?
 
 ## Summary of the last meetings
 - [2019-12-16]

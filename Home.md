@@ -12,7 +12,7 @@ tentative topics:
   + status, blocking points
 - the integration of complex numbers of real-closed
   + used in https://github.com/math-comp/analysis/pull/192
-    * nix compilation failing
+  + strategy?
 - contents of milestone 0.3
   + add https://github.com/math-comp/analysis/pull/177 ?
   + add https://github.com/math-comp/analysis/pull/193 ?

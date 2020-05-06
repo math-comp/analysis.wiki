@@ -21,6 +21,8 @@ tentative topics:
 - what are the technical difficulties that are bothering the participants?
   + incidentally what are the participants working on or willing to work on?
   + https://github.com/math-comp/analysis/issues/156
+- ideas for a contributing file?
+  + purpose of PR https://github.com/math-comp/analysis/pull/197
 
 ## Summary of the last meetings
 - [2019-12-16]

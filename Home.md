@@ -10,9 +10,9 @@ tentative topics:
   + usage report about nix?
 - ongoing tentative formalization of measure theory
   + status, blocking points
-- the integration of complex numbers of real-closed
+- the integration of holomorphy theory, above the complex of real-closed
   + used in https://github.com/math-comp/analysis/pull/192
-  + strategy?
+  + Leading to issue https://github.com/math-comp/analysis/issues/156
 - contents of milestone 0.3
   + add https://github.com/math-comp/analysis/pull/177 ?
 - address easy (?) issues or PRs to move on, e.g.,

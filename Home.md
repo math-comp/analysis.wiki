@@ -10,7 +10,7 @@ tentative topics (please edit):
 - ongoing tentative formalization of measure theory
   + status, blocking points
 - the integration of holomorphy theory, above the complex of real-closed
-  + used in https://github.com/math-comp/analysis/pull/192
+  + https://github.com/math-comp/analysis/pull/192
 - address easy (?) issues or PRs to move on, e.g.,
   + https://github.com/math-comp/analysis/issues/3
   + https://github.com/math-comp/analysis/issues/155

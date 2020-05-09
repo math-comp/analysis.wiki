@@ -13,7 +13,6 @@ tentative topics (please edit):
   + https://github.com/math-comp/analysis/pull/192
 - address easy (?) issues or PRs to move on, e.g.,
   + https://github.com/math-comp/analysis/issues/3
-  + https://github.com/math-comp/analysis/issues/155
 - what are the technical difficulties that are bothering the participants?
   + incidentally what are the participants working on or willing to work on?
 - ideas for a contributing file?

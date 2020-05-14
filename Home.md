@@ -5,9 +5,9 @@ Date: 2020-05-25 (Mon) 14:00-15:00
 
 tentative topics (please edit):
 - finalize the release of mathcomp-analysis 0.3
-- Discuss the status of the following PR:
+- Discuss the status of the following PRs:
   + https://github.com/math-comp/analysis/pull/180
-- usage report about nix?
+  + https://github.com/math-comp/analysis/pull/203
 - ongoing tentative formalization of measure theory
   + status, blocking points
 - the integration of holomorphy theory, above the complex of real-closed
@@ -15,6 +15,8 @@ tentative topics (please edit):
 - address easy (?) issues or PRs to move on, e.g.,
   + https://github.com/math-comp/analysis/issues/3
   + https://github.com/math-comp/analysis/issues/103
+- delete dead branches?
+- usage report about nix?
 - what are the technical difficulties that are bothering the participants?
   + incidentally what are the participants working on or willing to work on?
 - ideas for a contributing file?

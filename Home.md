@@ -5,6 +5,8 @@ Date:
 - TBD (around 2020-05-25)
 
 tentative topics (please edit):
+- discuss the status of the following PR:
+  + https://github.com/math-comp/analysis/pull/180
 - release of mathcomp-analysis 0.3
 - usage report about nix?
 - ongoing tentative formalization of measure theory

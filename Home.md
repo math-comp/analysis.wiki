@@ -5,17 +5,21 @@ Date: 2020-05-25 (Mon) 14:00-15:00
 
 tentative topics (please edit):
 - finalize the release of mathcomp-analysis 0.3
+- Merge?
+  + https://github.com/math-comp/analysis/pull/187 (sequences)
+  + https://github.com/math-comp/analysis/pull/208 (about ereals)
+  + https://github.com/math-comp/analysis/pull/114 (mostly to get rid of the corresponding branch)
+- find and delete dead branches
 - Discuss the status of the following PRs:
-  + https://github.com/math-comp/analysis/pull/180
-  + https://github.com/math-comp/analysis/pull/203
-- ongoing tentative formalization of measure theory
-  + status, blocking points
+  + https://github.com/math-comp/analysis/pull/180 (generalizations to `PseudoMetricNormedZmod`)
+  + https://github.com/math-comp/analysis/pull/203 (Supremums ereal)
 - the integration of holomorphy theory, above the complex of real-closed
-  + https://github.com/math-comp/analysis/pull/204 (was https://github.com/math-comp/analysis/pull/192)
+  + https://github.com/math-comp/analysis/pull/204
 - address easy (?) issues or PRs to move on, e.g.,
-  + https://github.com/math-comp/analysis/issues/3
-  + https://github.com/math-comp/analysis/issues/103
-- delete dead branches?
+  + https://github.com/math-comp/analysis/issues/3 (Rbar vs. ereal)
+  + https://github.com/math-comp/analysis/issues/103 (about Landau notations)
+- Ongoing tentative formalization of measure theory
+  + status, blocking points
 - usage report about nix?
 - what are the technical difficulties that are bothering the participants?
   + incidentally what are the participants working on or willing to work on?

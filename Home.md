@@ -6,8 +6,6 @@ Date: 2020-05-25 (Mon) 14:00-15:00
 tentative topics (please edit):
 - finalize the release of mathcomp-analysis 0.3
 - Merge?
-  + https://github.com/math-comp/analysis/pull/187 (sequences)
-  + https://github.com/math-comp/analysis/pull/208 (about ereals)
   + https://github.com/math-comp/analysis/pull/114 (mostly to get rid of the corresponding branch)
 - find and delete dead branches
 - Discuss the status of the following PRs:

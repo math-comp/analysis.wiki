@@ -18,6 +18,8 @@ tentative topics (please edit):
   + https://github.com/math-comp/analysis/issues/103 (about Landau notations)
 - Ongoing tentative formalization of measure theory
   + status, blocking points
+- Difficult NormedModType structure on numFieldType:
+  + https://github.com/math-comp/analysis/pull/205 
 - usage report about nix?
 - what are the technical difficulties that are bothering the participants?
   + incidentally what are the participants working on or willing to work on?

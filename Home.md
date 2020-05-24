@@ -11,6 +11,7 @@ tentative topics (please edit):
 - Discuss the status of the following PRs:
   + https://github.com/math-comp/analysis/pull/180 (generalizations to `PseudoMetricNormedZmod`)
   + https://github.com/math-comp/analysis/pull/203 (Supremums ereal)
+  + https://github.com/math-comp/analysis/pull/205 (Difficult normedModType structure on numFieldType)
 - the integration of holomorphy theory, above the complex of real-closed
   + https://github.com/math-comp/analysis/pull/204
 - address easy (?) issues or PRs to move on, e.g.,
@@ -18,8 +19,6 @@ tentative topics (please edit):
   + https://github.com/math-comp/analysis/issues/103 (about Landau notations)
 - Ongoing tentative formalization of measure theory
   + status, blocking points
-- Difficult NormedModType structure on numFieldType:
-  + https://github.com/math-comp/analysis/pull/205 
 - usage report about nix?
 - what are the technical difficulties that are bothering the participants?
   + incidentally what are the participants working on or willing to work on?

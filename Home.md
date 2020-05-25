@@ -1,18 +1,14 @@
 # Meetings
 ## Next meeting
 
-Date: 2020-05-25 (Mon) 14:00-15:00
+Date: TBD (around June 15-22?)
 
 tentative topics (please edit):
-- finalize the release of mathcomp-analysis 0.3
-- Merge?
-  + https://github.com/math-comp/analysis/pull/114 (mostly to get rid of the corresponding branch)
 - find and delete dead branches
-- Discuss the status of the following PRs:
+- Follow-up about the following PRs:
   + https://github.com/math-comp/analysis/pull/180 (generalizations to `PseudoMetricNormedZmod`)
-  + https://github.com/math-comp/analysis/pull/203 (Supremums ereal)
   + https://github.com/math-comp/analysis/pull/205 (Difficult normedModType structure on numFieldType)
-- the integration of holomorphy theory, above the complex of real-closed
+- Follow-up about the integration of holomorphy theory, above the complex of real-closed
   + https://github.com/math-comp/analysis/pull/204
 - address easy (?) issues or PRs to move on, e.g.,
   + https://github.com/math-comp/analysis/issues/3 (Rbar vs. ereal)
@@ -26,6 +22,7 @@ tentative topics (please edit):
   + purpose of PR https://github.com/math-comp/analysis/pull/197
 
 ## Summary of the last meetings
+- [2020-05-25 Meeting](https://github.com/math-comp/analysis/wiki/2020-05-25-Meeting)
 - [2020-05-07 Meeting](https://github.com/math-comp/analysis/wiki/2020-05-07-Meeting)
 - [2019-12-16]
 - [2019-09-26]

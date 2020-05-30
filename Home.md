@@ -4,22 +4,25 @@
 Date: TBD (around June 15-22?)
 
 tentative topics (please edit):
-- find and delete dead branches
 - Follow-up about the following PRs:
   + https://github.com/math-comp/analysis/pull/180 (generalizations to `PseudoMetricNormedZmod`)
   + https://github.com/math-comp/analysis/pull/205 (Difficult normedModType structure on numFieldType)
+  + https://github.com/math-comp/analysis/pull/215 (ereal form a pseudometric)
 - Follow-up about the integration of holomorphy theory, above the complex of real-closed
   + https://github.com/math-comp/analysis/pull/204
+- "How to" PR:
+  + https://github.com/math-comp/analysis/pull/197 (how to contribute)
+  + https://github.com/math-comp/analysis/pull/213 (how to release)
 - address easy (?) issues or PRs to move on, e.g.,
   + https://github.com/math-comp/analysis/issues/3 (Rbar vs. ereal)
   + https://github.com/math-comp/analysis/issues/103 (about Landau notations)
 - Ongoing tentative formalization of measure theory
   + status, blocking points
+- find and delete dead branches
 - usage report about nix?
 - what are the technical difficulties that are bothering the participants?
   + incidentally what are the participants working on or willing to work on?
-- ideas for a contributing file?
-  + purpose of PR https://github.com/math-comp/analysis/pull/197
+
 
 ## Summary of the last meetings
 - [2020-05-25 Meeting](https://github.com/math-comp/analysis/wiki/2020-05-25-Meeting)

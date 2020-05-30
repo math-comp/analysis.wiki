@@ -1,18 +1,20 @@
 # Meetings
 ## Next meeting
 
-Date: TBD (around June 15-22?)
+Date: TBD (between June 15 and June 19)
 
 tentative topics (please edit):
 - Follow-up about the following PRs:
   + https://github.com/math-comp/analysis/pull/180 (generalizations to `PseudoMetricNormedZmod`)
   + https://github.com/math-comp/analysis/pull/205 (Difficult normedModType structure on numFieldType)
+  + https://github.com/math-comp/analysis/pull/203 (supremums ereal)
   + https://github.com/math-comp/analysis/pull/215 (ereal form a pseudometric)
 - Follow-up about the integration of holomorphy theory, above the complex of real-closed
   + https://github.com/math-comp/analysis/pull/204
 - "How to" PR:
   + https://github.com/math-comp/analysis/pull/197 (how to contribute)
   + https://github.com/math-comp/analysis/pull/213 (how to release)
+- forthcoming IJCAR 2020
 - address easy (?) issues or PRs to move on, e.g.,
   + https://github.com/math-comp/analysis/issues/3 (Rbar vs. ereal)
   + https://github.com/math-comp/analysis/issues/103 (about Landau notations)

@@ -24,6 +24,7 @@ tentative topics (please edit):
 - usage report about nix?
 - what are the technical difficulties that are bothering the participants?
   + incidentally what are the participants working on or willing to work on?
+  + typechecking in landau notations using `derive.v`
 
 
 ## Summary of the last meetings

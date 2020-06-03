@@ -14,6 +14,7 @@ tentative topics (please edit):
 - Issues related to Landau:
   + typechecking in Landau notations using `derive.v`
   + https://github.com/math-comp/analysis/issues/103 (about Landau notations)
+    * to be addressed by PR https://github.com/math-comp/analysis/pull/216 ?
   + https://github.com/math-comp/analysis/issues/2 (about Landau)
 - Ongoing tentative formalization of measure theory
   + status: tentative proof of Boole inequality completed

@@ -6,26 +6,26 @@ Date: TBD (between June 15 and June 19)
 tentative topics (please edit):
 - Follow-up about the following PRs:
   + https://github.com/math-comp/analysis/pull/180 (generalizations to `PseudoMetricNormedZmod`)
-  + https://github.com/math-comp/analysis/pull/205 (Difficult normedModType structure on numFieldType)
+  + https://github.com/math-comp/analysis/pull/205 (difficult normedModType structure on numFieldType)
   + https://github.com/math-comp/analysis/pull/203 (supremums ereal)
   + https://github.com/math-comp/analysis/pull/215 (ereal form a pseudometric)
 - Follow-up about the integration of holomorphy theory, above the complex of real-closed
   + https://github.com/math-comp/analysis/pull/204
-- "How to" PR:
+- Ongoing tentative formalization of measure theory
+  + status: tentative proof of Boole inequality completed
+  + next step?
+- "How to" PRs:
   + https://github.com/math-comp/analysis/pull/197 (how to contribute)
   + https://github.com/math-comp/analysis/pull/213 (how to release)
 - forthcoming IJCAR 2020
 - address easy (?) issues or PRs to move on, e.g.,
   + https://github.com/math-comp/analysis/issues/3 (Rbar vs. ereal)
   + https://github.com/math-comp/analysis/issues/103 (about Landau notations)
-- Ongoing tentative formalization of measure theory
-  + status, blocking points
 - find and delete dead branches
 - usage report about nix?
 - what are the technical difficulties that are bothering the participants?
   + incidentally what are the participants working on or willing to work on?
   + typechecking in landau notations using `derive.v`
-
 
 ## Summary of the last meetings
 - [2020-05-25 Meeting](https://github.com/math-comp/analysis/wiki/2020-05-25-Meeting)

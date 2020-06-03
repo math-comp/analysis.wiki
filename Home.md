@@ -11,21 +11,22 @@ tentative topics (please edit):
   + https://github.com/math-comp/analysis/pull/215 (ereal form a pseudometric)
 - Follow-up about the integration of holomorphy theory, above the complex of real-closed
   + https://github.com/math-comp/analysis/pull/204
+- Issues related to Landau:
+  + typechecking in Landau notations using `derive.v`
+  + https://github.com/math-comp/analysis/issues/103 (about Landau notations)
+  + https://github.com/math-comp/analysis/issues/2 (about Landau)
 - Ongoing tentative formalization of measure theory
   + status: tentative proof of Boole inequality completed
   + next step?
+- address easy (?) issues or PRs to move on, e.g.,
+  + https://github.com/math-comp/analysis/issues/3 (Rbar vs. ereal)
 - "How to" PRs:
   + https://github.com/math-comp/analysis/pull/197 (how to contribute)
   + https://github.com/math-comp/analysis/pull/213 (how to release)
 - forthcoming IJCAR 2020
-- address easy (?) issues or PRs to move on, e.g.,
-  + https://github.com/math-comp/analysis/issues/3 (Rbar vs. ereal)
-  + https://github.com/math-comp/analysis/issues/103 (about Landau notations)
 - find and delete dead branches
 - usage report about nix?
-- what are the technical difficulties that are bothering the participants?
-  + incidentally what are the participants working on or willing to work on?
-  + typechecking in landau notations using `derive.v`
+- poll: what are the participants working on or willing to work on?
 
 ## Summary of the last meetings
 - [2020-05-25 Meeting](https://github.com/math-comp/analysis/wiki/2020-05-25-Meeting)

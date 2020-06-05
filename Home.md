@@ -1,4 +1,11 @@
+# Guides
+
+## How to release
+
+[How to release](https://github.com/math-comp/analysis/wiki/HOWTORELEASE)
+
 # Meetings
+
 ## Next meeting
 
 Date: TBD (between June 15 and June 19)
@@ -30,6 +37,7 @@ tentative topics (please edit):
 - poll: what are the participants working on or willing to work on?
 
 ## Summary of the last meetings
+
 - [2020-05-25 Meeting](https://github.com/math-comp/analysis/wiki/2020-05-25-Meeting)
 - [2020-05-07 Meeting](https://github.com/math-comp/analysis/wiki/2020-05-07-Meeting)
 - [2019-12-16]

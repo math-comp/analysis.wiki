@@ -11,10 +11,10 @@
 Date: 2020-06-17 (Wed) from 11:00 to 12:00 (Paris time)
 
 tentative topics (please edit):
+- Release of MathComp-Analysis 0.3.1
 - Follow-up about the following PRs:
   + https://github.com/math-comp/analysis/pull/180 (generalizations to `PseudoMetricNormedZmod`)
   + https://github.com/math-comp/analysis/pull/205 (difficult normedModType structure on numFieldType)
-  + https://github.com/math-comp/analysis/pull/203 (supremums ereal)
   + https://github.com/math-comp/analysis/pull/215 (ereal form a pseudometric)
 - Follow-up about the integration of holomorphy theory, above the complex of real-closed
   + https://github.com/math-comp/analysis/pull/204
@@ -28,9 +28,9 @@ tentative topics (please edit):
   + next step?
 - address easy (?) issues or PRs to move on, e.g.,
   + https://github.com/math-comp/analysis/issues/3 (Rbar vs. ereal)
-- "How to" PRs:
+- Guides:
   + https://github.com/math-comp/analysis/pull/197 (how to contribute)
-  + https://github.com/math-comp/analysis/pull/213 (how to release)
+  + "how to release" guide now on the wiki
 - forthcoming IJCAR 2020
 - find and delete dead branches
 - usage report about nix?

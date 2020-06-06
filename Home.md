@@ -8,7 +8,7 @@
 
 ## Next meeting
 
-Date: TBD (between June 15 and June 19)
+Date: 2020-06-17 (Wed) from 11:00 to 12:00 (Paris time)
 
 tentative topics (please edit):
 - Follow-up about the following PRs:

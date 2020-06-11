@@ -11,11 +11,10 @@
 Date: 2020-06-17 (Wed) from 11:00 to 12:00 (Paris time)
 
 tentative topics (please edit):
-- Release of MathComp-Analysis 0.3.1
+- Release of MathComp-Analysis 0.3.2
 - Follow-up about the following PRs:
   + https://github.com/math-comp/analysis/pull/180 (generalizations to `PseudoMetricNormedZmod`)
   + https://github.com/math-comp/analysis/pull/205 (difficult normedModType structure on numFieldType)
-  + https://github.com/math-comp/analysis/pull/215 (ereal form a pseudometric)
 - Follow-up about the integration of holomorphy theory, above the complex of real-closed
   + https://github.com/math-comp/analysis/pull/204
 - Issues related to Landau:

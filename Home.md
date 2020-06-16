@@ -11,10 +11,13 @@
 Date: 2020-06-17 (Wed) from 11:00 to 12:00 (Paris time)
 
 tentative topics (please edit):
-- Release of MathComp-Analysis 0.3.2
 - Follow-up about the following PRs:
   + https://github.com/math-comp/analysis/pull/180 (generalizations to `PseudoMetricNormedZmod`)
   + https://github.com/math-comp/analysis/pull/205 (difficult normedModType structure on numFieldType)
+- address easy (?) issues or PRs to move on, e.g.,
+  + https://github.com/math-comp/analysis/issues/3 (Rbar vs. ereal)
+  + https://github.com/math-comp/analysis/issues/228 (naming)
+  + https://github.com/math-comp/analysis/pull/220 (naming)
 - Follow-up about the integration of holomorphy theory, above the complex of real-closed
   + https://github.com/math-comp/analysis/pull/204
 - Issues related to Landau:
@@ -25,8 +28,7 @@ tentative topics (please edit):
 - Ongoing tentative formalization of measure theory
   + status: tentative proof of Boole inequality completed
   + next step?
-- address easy (?) issues or PRs to move on, e.g.,
-  + https://github.com/math-comp/analysis/issues/3 (Rbar vs. ereal)
+- Release of MathComp-Analysis 0.3.2
 - Guides:
   + https://github.com/math-comp/analysis/pull/197 (how to contribute)
   + "how to release" guide now on the wiki

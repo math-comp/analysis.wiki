@@ -27,6 +27,8 @@ tentative topics (please edit):
 - Guides:
   + https://github.com/math-comp/analysis/pull/197 (how to contribute)
 - find and delete dead branches
+  + This one has been merged https://github.com/math-comp/analysis/tree/nix.
+    Can it be deleted?
 - usage report about nix?
 - poll: what are the participants working on or willing to work on?
 

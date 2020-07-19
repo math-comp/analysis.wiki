@@ -21,6 +21,8 @@ tentative topics (please edit):
   + https://github.com/math-comp/analysis/issues/103 (about Landau notations)
     * to be addressed by PR https://github.com/math-comp/analysis/pull/216 ?
   + https://github.com/math-comp/analysis/issues/2 (about Landau)
+- Merge?
+  + https://github.com/math-comp/analysis/pull/233 (renaming of `locally`/`loc` occurrences)
 - Ongoing tentative formalization of measure theory
   + https://github.com/math-comp/analysis/pull/224
   + progress report

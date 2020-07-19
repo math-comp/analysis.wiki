@@ -11,6 +11,7 @@
 Date: 2020-07-24 (Fri) from 14:00 to 15:00 (Paris time)
 
 tentative topics (please edit):
+- TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2020-06-17-Meeting)
 - Follow-up about the following PRs:
   + https://github.com/math-comp/analysis/pull/180 (generalizations to `PseudoMetricNormedZmod`)
   + https://github.com/math-comp/analysis/pull/205 (difficult normedModType structure on numFieldType)

@@ -8,7 +8,7 @@
 
 ## Next meeting
 
-Date: TBD (between the 6 and 10 of July?)
+Date: 2020-07-24 (Fri) from 14:00 to 15:00 (Paris time)
 
 tentative topics (please edit):
 - Follow-up about the following PRs:
@@ -22,6 +22,7 @@ tentative topics (please edit):
     * to be addressed by PR https://github.com/math-comp/analysis/pull/216 ?
   + https://github.com/math-comp/analysis/issues/2 (about Landau)
 - Ongoing tentative formalization of measure theory
+  + https://github.com/math-comp/analysis/pull/224
   + progress report
 - Release of MathComp-Analysis 0.3.2
 - Guides:

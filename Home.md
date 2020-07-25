@@ -8,34 +8,34 @@
 
 ## Next meeting
 
-Date: 2020-07-24 (Fri) from 14:00 to 15:00 (Paris time)
+Date: TBD (around late August?)
 
-tentative topics (please edit):
-- TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2020-06-17-Meeting)
-- Follow-up about the following PRs:
-  + https://github.com/math-comp/analysis/pull/180 (generalizations to `PseudoMetricNormedZmod`)
-  + https://github.com/math-comp/analysis/pull/205 (difficult normedModType structure on numFieldType)
-- Follow-up about the integration of holomorphy theory, above the complex of real-closed
-  + https://github.com/math-comp/analysis/pull/204
-- Follow-up about issues related to Landau:
-  + typechecking in Landau notations using `derive.v`
-  + https://github.com/math-comp/analysis/issues/103 (about Landau notations)
-    * (partially addressed by PR https://github.com/math-comp/analysis/pull/216)
-  + https://github.com/math-comp/analysis/issues/2 (about Landau)
-- Merge?
-  + https://github.com/math-comp/analysis/pull/233 (renaming of `locally`/`loc` occurrences)
-- Ongoing tentative formalization of measure theory
-  + https://github.com/math-comp/analysis/pull/224
-  + progress report
-- Release of MathComp-Analysis 0.3.2
-- Guides:
-  + https://github.com/math-comp/analysis/pull/197 (how to contribute)
-- find and delete dead branches
-- usage report about nix?
-- poll: what are the participants working on or willing to work on?
+Topics (please edit):
+- Priority topics:
+  + TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2020-07-24-Meeting)
+- Hot topics:
+  + Follow-up about the following PRs:
+    * https://github.com/math-comp/analysis/pull/180 (generalizations to `PseudoMetricNormedZmod`)
+    * https://github.com/math-comp/analysis/pull/205 (difficult normedModType structure on numFieldType)
+  + Integration of holomorphy theory, above the complex of real-closed
+    + https://github.com/math-comp/analysis/pull/204
+  + Issues related to Landau:
+    * typechecking in Landau notations using `derive.v`
+    * https://github.com/math-comp/analysis/issues/103 (about Landau notations)
+      - (partially addressed by already-merged PR https://github.com/math-comp/analysis/pull/216)
+    * https://github.com/math-comp/analysis/issues/2 (about Landau)
+  + Ongoing tentative formalization of measure theory
+    * https://github.com/math-comp/analysis/pull/224
+- Recurring topics:
+  + enrich "How to contribute" guide:
+    * https://github.com/math-comp/analysis/pull/197
+  + branches maintenance (find and delete dead branches, etc.)
+  + experience report about nix
+  + what are the participants working on or willing to work on?
 
 ## Summary of the last meetings
 
+- [2020-07-24 Meeting](https://github.com/math-comp/analysis/wiki/2020-07-24-Meeting)
 - [2020-06-17 Meeting](https://github.com/math-comp/analysis/wiki/2020-06-17-Meeting)
 - [2020-05-25 Meeting](https://github.com/math-comp/analysis/wiki/2020-05-25-Meeting)
 - [2020-05-07 Meeting](https://github.com/math-comp/analysis/wiki/2020-05-07-Meeting)

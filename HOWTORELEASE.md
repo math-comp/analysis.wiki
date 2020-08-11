@@ -12,11 +12,12 @@
 - Commit message: "changelog for version X.Y.Z"
 
 4. Update the opam file
-- optional?
 
-4. Close the milestone.
+5. Optionally update `INSTALL.md`
 
-5. Draft the release
+5. Close the milestone.
+
+6. Draft the release
    - [github.com/math-comp/analysis/releases/new](https://github.com/math-comp/analysis/releases/new?tag=X.Y.Z%20%28no%20v%20prefix%29&title=MathComp%20Analysis%20X.Y.Z&body=Compatible%20with%20MathComp%20X.Y.Z%2C%20...%0AThe%20main%20changes%20are%20...%0ASee%20the%20%5Bchangelog%5D%28https%3A%2F%2Fgithub.com%2Fmath-comp%2Fanalysis%2Fblob%2Fmaster%2FCHANGELOG.md%29)
    - Tag: `X.Y.Z` (no `v` prefix)
    - Title: "MathComp Analysis X.Y.Z"
@@ -25,7 +26,7 @@
      + main change (extracted from the changelog?)
      + [changelog](https://github.com/math-comp/analysis/blob/master/CHANGELOG.md)
 
-6. Announce to Zulip:
+7. Announce to Zulip:
 - "We have released the X.Y.Z version of mathcomp-analysis,
   it is now ok to merge into master."
 

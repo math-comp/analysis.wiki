@@ -8,7 +8,7 @@
 
 ## Next meeting
 
-Date: TBD (around late August?)
+Date: TBD (between 2020-08-31 and 2020-09-11)
 
 Topics (please edit):
 - Priority topics:

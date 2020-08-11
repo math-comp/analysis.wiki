@@ -11,6 +11,9 @@
 3. Edit the changelogs
 - Commit message: "changelog for version X.Y.Z"
 
+4. Update the opam file
+- optional?
+
 4. Close the milestone.
 
 5. Draft the release

@@ -31,7 +31,7 @@
 
 ## Publish the opam package
 
-1. Update the date of the opam file in master
+1. Update the date of the opam file in master if necessary
 
 2. Submit a new opam package to [https://github.com/coq/opam-coq-archive](https://github.com/coq/opam-coq-archive)
 - details omitted for now.

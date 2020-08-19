@@ -13,6 +13,21 @@ Date: TBD (between 2020-08-31 and 2020-09-11)
 Topics (please edit):
 - Priority topics:
   + TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2020-07-24-Meeting)
+  + Karl raised the question of using Coq's reals with mathcomp-analysis.
+    Put the following example in a FAQ (the goal was to use Boolean operators with R)?
+```
+From Coq Require Import Reals.
+
+From mathcomp Require Import all_ssreflect.
+From mathcomp Require Import ssralg ssrnum.
+
+From mathcomp.analysis Require Import
+boolp ereal reals posnum landau classical_sets Rstruct Rbar topology prodnormedzmodule normedtype.
+
+Local Open Scope ring_scope.
+
+Check (0 <= 1 :> R). (* (0 : R) <= (1 : R) : bool *)
+```
 - Hot topics:
   + Follow-up about the following PRs:
     * https://github.com/math-comp/analysis/pull/180 (generalizations to `PseudoMetricNormedZmod`)

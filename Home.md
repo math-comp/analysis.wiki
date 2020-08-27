@@ -8,7 +8,7 @@
 
 ## Next meeting
 
-Date: TBD (between 2020-08-31 and 2020-09-11)
+Date: 2020-09-04 Fri 11:00-12:00 (Paris time)
 
 Topics (please edit):
 - Priority topics:
@@ -29,6 +29,10 @@ Local Open Scope ring_scope.
 Check (0 <= 1 :> R). (* (0 : R) <= (1 : R) : bool *)
 ```
 - Hot topics:
+  + New:
+    * Banach-Steinhaus and Baire's theorems (https://github.com/tvignon/StageL3)
+      - Why not a PR?
+      - Btw, how to integrate Hahn-Banach (https://github.com/math-comp/analysis/pull/179) into master?
   + Follow-up about the following PRs:
     * https://github.com/math-comp/analysis/pull/180 (generalizations to `PseudoMetricNormedZmod`)
     * https://github.com/math-comp/analysis/pull/205 (difficult normedModType structure on numFieldType)
@@ -41,6 +45,9 @@ Check (0 <= 1 :> R). (* (0 : R) <= (1 : R) : bool *)
     * https://github.com/math-comp/analysis/issues/2 (about Landau)
   + Ongoing tentative formalization of measure theory
     * https://github.com/math-comp/analysis/pull/224
+    * Caratheodory's theorem wip (https://github.com/math-comp/analysis/pull/253)
+      - uses hierarchy-builder
+      - includes a small theory of cardinality
 - Recurring topics:
   + enrich "How to contribute" guide:
     * https://github.com/math-comp/analysis/pull/197

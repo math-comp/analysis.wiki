@@ -8,47 +8,17 @@
 
 ## Next meeting
 
-Date: 2020-09-04 Fri 11:00-12:00 (Paris time)
+Date: around 2020-09-24 Thu 11:00-12:00 (Paris time)
 
 Topics (please edit):
 - Priority topics:
-  + TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2020-07-24-Meeting)
-  + Karl raised the question of using Coq's reals with mathcomp-analysis.
-    Put the following example in a FAQ (the goal was to use Boolean operators with R)?
-```
-From Coq Require Import Reals.
-
-From mathcomp Require Import all_ssreflect.
-From mathcomp Require Import ssralg ssrnum.
-
-From mathcomp.analysis Require Import
-boolp ereal reals posnum landau classical_sets Rstruct Rbar topology prodnormedzmodule normedtype.
-
-Local Open Scope ring_scope.
-
-Check (0 <= 1 :> R). (* (0 : R) <= (1 : R) : bool *)
-```
-- Hot topics:
-  + New:
-    * Banach-Steinhaus and Baire's theorems (https://github.com/tvignon/StageL3)
-      - Why not a PR?
-      - Btw, how to integrate Hahn-Banach (https://github.com/math-comp/analysis/pull/179) into master?
-  + Follow-up about the following PRs:
-    * https://github.com/math-comp/analysis/pull/180 (generalizations to `PseudoMetricNormedZmod`)
-    * https://github.com/math-comp/analysis/pull/205 (difficult normedModType structure on numFieldType)
-  + Integration of holomorphy theory, above the complex of real-closed
-    + https://github.com/math-comp/analysis/pull/204
+  + TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2020-09-04-Meeting)
+- Recurring topics:
   + Issues related to Landau:
     * typechecking in Landau notations using `derive.v`
     * https://github.com/math-comp/analysis/issues/103 (about Landau notations)
       - (partially addressed by already-merged PR https://github.com/math-comp/analysis/pull/216)
     * https://github.com/math-comp/analysis/issues/2 (about Landau)
-  + Ongoing tentative formalization of measure theory
-    * https://github.com/math-comp/analysis/pull/224
-    * Caratheodory's theorem wip (https://github.com/math-comp/analysis/pull/253)
-      - uses hierarchy-builder
-      - includes a small theory of cardinality
-- Recurring topics:
   + enrich "How to contribute" guide:
     * https://github.com/math-comp/analysis/pull/197
   + branches maintenance (find and delete dead branches, etc.)
@@ -57,6 +27,7 @@ Check (0 <= 1 :> R). (* (0 : R) <= (1 : R) : bool *)
 
 ## Summary of the last meetings
 
+- [2020-09-04 Meeting](https://github.com/math-comp/analysis/wiki/2020-09-04-Meeting)
 - [2020-07-24 Meeting](https://github.com/math-comp/analysis/wiki/2020-07-24-Meeting)
 - [2020-06-17 Meeting](https://github.com/math-comp/analysis/wiki/2020-06-17-Meeting)
 - [2020-05-25 Meeting](https://github.com/math-comp/analysis/wiki/2020-05-25-Meeting)

@@ -8,11 +8,12 @@
 
 ## Next meeting
 
-Date: around 2020-09-24 Thu 11:00-12:00 (Paris time)
+Date: between 2020-09-24 Thu and 2020-09-30 Wed (Paris time)
 
 Topics (please edit):
 - Priority topics:
   + TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2020-09-04-Meeting)
+  + how to deal with issue https://github.com/math-comp/analysis/issues/255 about redundancies between realseq and sequences
 - Recurring topics:
   + Issues related to Landau:
     * typechecking in Landau notations using `derive.v`

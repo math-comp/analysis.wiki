@@ -14,6 +14,7 @@ Topics (please edit):
 - Priority topics:
   + TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2020-09-04-Meeting)
   + how to deal with issue https://github.com/math-comp/analysis/issues/255 about redundancies between realseq and sequences
+  + collect comments about issue https://github.com/math-comp/analysis/issues/261
 - Recurring topics:
   + Issues related to Landau:
     * typechecking in Landau notations using `derive.v`

@@ -16,6 +16,7 @@ Topics (please edit):
   + how to deal with issue https://github.com/math-comp/analysis/issues/255 about redundancies between realseq and sequences
   + collect comments about issue https://github.com/math-comp/analysis/issues/261
   + Merging of eudoxus reals (https://github.com/math-comp/analysis/pull/116) ? 
+  + Merging easy PRs
 - Recurring topics:
   + Issues related to Landau:
     * typechecking in Landau notations using `derive.v`

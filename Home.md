@@ -27,6 +27,7 @@ Topics (please edit):
     * https://github.com/math-comp/analysis/pull/197
   + branches maintenance (find and delete dead branches, etc.)
   + experience report about nix
+  + documentation: how to prove that something is a `nbhs`
   + what are the participants working on or willing to work on?
 
 ## Summary of the last meetings

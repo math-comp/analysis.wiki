@@ -8,7 +8,7 @@
 
 ## Next meeting
 
-Date: between 2020-09-24 Thu and 2020-09-30 Wed (Paris time)
+Date: 2020-09-28 Mon 11:00-12:00 (Paris time)
 
 Topics (please edit):
 - Priority topics:

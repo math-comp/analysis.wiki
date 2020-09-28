@@ -4,6 +4,10 @@
 
 [How to release](https://github.com/math-comp/analysis/wiki/HOWTORELEASE)
 
+## FAQ
+
+[FAQ](https://github.com/math-comp/analysis/wiki/FAQ)
+
 # Meetings
 
 ## Next meeting

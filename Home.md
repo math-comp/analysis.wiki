@@ -17,7 +17,6 @@ Date: TBD
 Topics (please edit):
 - Priority topics:
   + TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2020-09-28-Meeting)
-  + Does the CI handle hb (e.g., https://github.com/math-comp/analysis/pull/224)?
   + Merging easy PRs
 - Recurring topics:
   + Issues related to Landau:
@@ -34,6 +33,7 @@ Topics (please edit):
 
 ## Summary of the last meetings
 
+- [2020-09-28 Meeting](https://github.com/math-comp/analysis/wiki/2020-09-28-Meeting)
 - [2020-09-04 Meeting](https://github.com/math-comp/analysis/wiki/2020-09-04-Meeting)
 - [2020-07-24 Meeting](https://github.com/math-comp/analysis/wiki/2020-07-24-Meeting)
 - [2020-06-17 Meeting](https://github.com/math-comp/analysis/wiki/2020-06-17-Meeting)

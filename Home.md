@@ -19,9 +19,10 @@ Topics (please edit):
   + TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2020-09-04-Meeting)
   + how to deal with issue https://github.com/math-comp/analysis/issues/255 about redundancies between realseq and sequences
   + collect comments about issue https://github.com/math-comp/analysis/issues/261 ("move contents out of `normedtype.v`")
-  + Merging of eudoxus reals (https://github.com/math-comp/analysis/pull/116) ? 
+  + Merging of eudoxus reals (https://github.com/math-comp/analysis/pull/116)?
+  + Does the CI handle hb (e.g., https://github.com/math-comp/analysis/pull/224)?
+  + Progress report about integral_sketch (see below)
   + Merging easy PRs
-  + Does the CI handle hb (e.g., https://github.com/math-comp/analysis/pull/224)
 - Recurring topics:
   + Issues related to Landau:
     * typechecking in Landau notations using `derive.v`
@@ -34,6 +35,31 @@ Topics (please edit):
   + experience report about nix
   + documentation: how to prove that something is a `nbhs`
   + what are the participants working on or willing to work on?
+
+Progress report about integral_sketch:
+- started with the file `integral.v` written by the meeting participants some time ago
+  + just a sketch, in particular no proofs
+  + `measurableType` not available, theory of extended real numbers under-developed
+- since then, we have merged into master:
+  + a theory of sequences of real numbers (`sequences.v`)
+  + the pseudometric structure of extended real numbers
+  + a small theory of sequences of extended real numbers
+  + the basics of `measurableType` (with the proof of the Boole inequality (`measure.v`))
+- during this summer, we have:
+  + further developed the theory of sequences of extended real numbers (PR 264)
+  + developed a small theory of countable sums
+    * http://fourier.math.uoc.gr/~mathweb/lnotes/papadimitrakis+graduate-measure-theory.pdf 
+    * definition 1.4 page 23
+    * proposition 2.3 page 23
+    * proposition 2.6 page 26
+    * based on a small theory of countable sets (`cardinality.v`)
+  + `measure.v` now features
+    * a small hierarchy using hierearchy-builder (`SemiRingOfSets`, `RingOfSets`, `Measurable`)
+    * definitions of "negligibe" and outer measure
+  + `measure_wip.v` contains two proofs of interest for measure theory
+    * https://lefevre.perso.math.cnrs.fr/PagesPerso/enseignement/Archives/Lebesgue.pdf
+    * theorem 5 page 3 (Caratheodory's theorem)
+    * proposition 11 (construction of an outer measure from a measure)
 
 ## Summary of the last meetings
 

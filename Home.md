@@ -12,7 +12,7 @@
 
 ## Next meeting
 
-Date: TBD
+Date: TBD (between 2020-11-02 and 2020-11-06)
 
 Topics (please edit):
 - Priority topics:

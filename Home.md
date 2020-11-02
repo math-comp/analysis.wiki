@@ -12,7 +12,7 @@
 
 ## Next meeting
 
-Date: TBD (between 2020-11-02 and 2020-11-06)
+Date: 2020-11-05 (Thu) 09:30-11:00 (Paris Time)
 
 Topics (please edit):
 - Priority topics:

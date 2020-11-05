@@ -12,39 +12,10 @@
 
 ## Next meeting
 
-Date: 2020-11-05 (Thu) 09:30-11:00 (Paris Time)
+Date: TBD (last week of november?)
 
 Topics (please edit):
-- Release 0.3.3 this week-end?
-- I think the following can be merged:
-  + https://github.com/math-comp/analysis/pull/206 (Add a distrLattice canonical structure to set T.)
-  + https://github.com/math-comp/analysis/pull/270  (update the readme and file maintenance)
-    * fixes one issue
-  + https://github.com/math-comp/analysis/pull/263 (minor changes and additions to ereal.v) ?
-    * TODO: squash the first commits
-- Can the following be merged?
-  + https://github.com/math-comp/analysis/pull/264
-    (more lemmas about sequences of extended real numbers)
-    * no discussion but it has been indirectly improved by the PR it is based on
-    * can still be improved later without causing much trouble
-    * integral_sketch depends on it
-    * TODO: squash the commits
-  + https://github.com/math-comp/analysis/pull/268
-    (lemmas about closure and connected)
-    * one comment not yet completely addressed
-    * however, it used in
-      https://github.com/math-comp/analysis/pull/267
-      (draft PR based on it)
-    * TODO: squash contiguous commits
-- Should we postpone the followings?
-  + https://github.com/math-comp/analysis/pull/183
-    (LinearContinuousBounded)
-    * part of it is now
-      https://github.com/math-comp/analysis/pull/267
-      (Closed ball, draft PR)
-      (also includes LinearContinuousBounded despite its name/title)
-  + can we read it together and make progress?
-- Checks TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2020-09-28-Meeting)
+- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2020-11-05-Meeting)
 - Recurring topics:
   + Issues related to Landau:
     * typechecking in Landau notations using `derive.v`
@@ -60,6 +31,7 @@ Topics (please edit):
 
 ## Summary of the last meetings
 
+- [2020-11-05 Meeting](https://github.com/math-comp/analysis/wiki/2020-11-05-Meeting)
 - [2020-09-28 Meeting](https://github.com/math-comp/analysis/wiki/2020-09-28-Meeting)
 - [2020-09-04 Meeting](https://github.com/math-comp/analysis/wiki/2020-09-04-Meeting)
 - [2020-07-24 Meeting](https://github.com/math-comp/analysis/wiki/2020-07-24-Meeting)

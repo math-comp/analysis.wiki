@@ -14,3 +14,33 @@ Local Open Scope ring_scope.
 
 Check (0 <= 1 :> R). (* (0 : R) <= (1 : R) : bool *)
 ```
+
+* How to prove that a given subset is a neighbourhood of a point ? 
+
+Typically, for `R: numDomainType` `V: pseudoMetricType R` `A : set V` `x : V`, proving `nbhs x A` can be done by applying the view `nbhs_ballP`. Then one uses the tactic `exists` to input the strictly positive radius `r : R` of a ball of radius `r` and of center `x` included in `A`. 
+
+```
+R: numDomainType
+V: pseudoMetricType R
+A : set V
+x : V
+r : R
+r0: (0%R < r)%O
+============================
+nbhs x A 
+```
+applying `apply/nbhs_ballP; exists r; first by exact: r0. move => y By` leads to 
+```
+R: numDomainType
+V: pseudoMetricType R
+A : set V
+x : V
+r : R
+
+y : V
+By: ball x r y 
+============================
+A y
+```
+
+If `V : normedModType R`, then you maye use the view `nbhs_normP`. 

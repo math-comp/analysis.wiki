@@ -43,7 +43,7 @@ Topics (please edit):
       https://github.com/math-comp/analysis/pull/267
       (Closed ball, draft PR)
       (also includes LinearContinuousBounded despite its name/title)
-  + maybe it is a good time to review it also
+  + can we read it together and make progress?
 - Checks TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2020-09-28-Meeting)
 - Recurring topics:
   + Issues related to Landau:

@@ -12,14 +12,17 @@
 
 ## Next meeting
 
-Date: TBD (first week of december?)
+Date: TBD (Between 2020-12-14 and 2020-12-18)
 
 Topics (please edit):
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2020-11-05-Meeting)
-- report about the development of measure theory, integration theory, the merge of sequences
-  and sums over general sets
+- report about the development of
+  + measure theory and integration theory
+  + the merge of sequences and sums over general sets
+  + other topics?
 - report about the simplification of the filter layer
-- compatibility release with MathComp 1.12.0 by the end of the year? (0.3.4?)
+- compatibility release 0.3.4 with MathComp 1.12.0 by the end of the year
+  + check the milestone
 - Recurring topics:
   + Issues related to Landau:
     * typechecking in Landau notations using `derive.v`

@@ -12,7 +12,7 @@
 
 ## Next meeting
 
-Date: TBD (Between 2020-12-14 and 2020-12-18)
+Date: 2020-12-17 (Thu) from 9:00 to 10:00 (Paris time)
 
 Topics (please edit):
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2020-11-05-Meeting)

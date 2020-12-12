@@ -13,7 +13,7 @@
 
 4. Check the opam file if necessary (tags, authors, description, etc.).
 
-5. Optionally update `INSTALL.md`.
+5. Update `INSTALL.md` if necessary (version numbers, dependencies, etc.).
 
 5. Close the milestone.
 

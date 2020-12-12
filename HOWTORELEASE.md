@@ -11,9 +11,9 @@
 3. Edit the changelogs
 - Commit message: "changelog for version X.Y.Z"
 
-4. Update the opam file
+4. Check the opam file if necessary (tags, authors, description, etc.).
 
-5. Optionally update `INSTALL.md`
+5. Optionally update `INSTALL.md`.
 
 5. Close the milestone.
 

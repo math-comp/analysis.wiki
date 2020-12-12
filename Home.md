@@ -19,10 +19,9 @@ Topics (please edit):
 - report about the development of
   + measure theory and integration theory
   + the merge of sequences and sums over general sets
-  + other topics?
-- report about the simplification of the filter layer
-- compatibility release 0.3.4 with MathComp 1.12.0 by the end of the year
-  + check the milestone
+  + theory of open balls?
+  + about the simplification of the filter layer?
+- compatibility release 0.3.5 with MathComp 1.12.0 by the end of the year
 - Recurring topics:
   + Issues related to Landau:
     * typechecking in Landau notations using `derive.v`

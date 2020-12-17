@@ -12,18 +12,14 @@
 
 ## Next meeting
 
-Date: 2020-12-17 (Thu) from 9:00 to 10:00 (Paris time)
+Date: TBD (3rd week of January 2021?)
 
 Topics (please edit):
-- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2020-11-05-Meeting)
+- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2020-12-17-Meeting)
 - report about the development of
   + measure theory and integration theory
   + the merge of sequences and sums over general sets
-  + theory of open balls?
   + about the simplification of the filter layer?
-  + PR#205 is compiling (normedModType structure on numFieldType)
-  + PR#283 on closed balls - suggestions of reviews led to the necessity of open balls, what should we do ? 
-- compatibility release 0.3.5 with MathComp 1.12.0 by the end of the year
 - Recurring topics:
   + Issues related to Landau:
     * typechecking in Landau notations using `derive.v`
@@ -39,6 +35,7 @@ Topics (please edit):
 
 ## Summary of the last meetings
 
+- [2020-12-17 Meeting](https://github.com/math-comp/analysis/wiki/2020-12-17-Meeting)
 - [2020-11-05 Meeting](https://github.com/math-comp/analysis/wiki/2020-11-05-Meeting)
 - [2020-09-28 Meeting](https://github.com/math-comp/analysis/wiki/2020-09-28-Meeting)
 - [2020-09-04 Meeting](https://github.com/math-comp/analysis/wiki/2020-09-04-Meeting)

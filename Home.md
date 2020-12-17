@@ -21,6 +21,8 @@ Topics (please edit):
   + the merge of sequences and sums over general sets
   + theory of open balls?
   + about the simplification of the filter layer?
+  + PR#205 is compiling (normedModType structure on numFieldType)
+  + PR#283 on closed balls - suggestions of reviews led to the necessity of open balls, what should we do ? 
 - compatibility release 0.3.5 with MathComp 1.12.0 by the end of the year
 - Recurring topics:
   + Issues related to Landau:

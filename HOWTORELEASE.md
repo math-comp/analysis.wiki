@@ -32,12 +32,10 @@
 
 ## Publish the opam package
 
-1. Update the date of the opam file in master if necessary
-
-2. Submit a new opam package to [https://github.com/coq/opam-coq-archive](https://github.com/coq/opam-coq-archive)
+1. Submit a new opam package to [https://github.com/coq/opam-coq-archive](https://github.com/coq/opam-coq-archive)
 - details omitted for now.
 
-3. Annouce on Zulip:
+2. Annouce on Zulip:
 - "The X.Y.Z version of mathcomp-analysis is available as an opam package in U."
   where U is among
   + https://coq.inria.fr/opam/released

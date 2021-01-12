@@ -18,6 +18,7 @@ Topics (please edit):
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2020-12-17-Meeting)
 - PR triaging:
   + merge of [PR 205](https://github.com/math-comp/analysis/pull/205)?
+  + status of [PR 204](https://github.com/math-comp/analysis/pull/204).
 - Issue triaging:
   + status of [Issue 301](https://github.com/math-comp/analysis/issues/301)?
 - Report about on-going developments:

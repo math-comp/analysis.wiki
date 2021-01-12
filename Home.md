@@ -12,25 +12,30 @@
 
 ## Next meeting
 
-Date: TBD (3rd week of January 2021?)
+Date: TBD (between 2021-01-25 and 2021-01-29)
 
 Topics (please edit):
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2020-12-17-Meeting)
-- report about the development of
+- PR triaging:
+  + merge of [PR 205](https://github.com/math-comp/analysis/pull/205)?
+- Issue triaging:
+  + status of [Issue 301](https://github.com/math-comp/analysis/issues/301)?
+- Report about on-going developments:
   + measure theory and integration theory
   + the merge of sequences and sums over general sets
-  + about the simplification of the filter layer?
+  + simplification of the filter layer
 - Recurring topics:
   + Issues related to Landau:
     * typechecking in Landau notations using `derive.v`
     * https://github.com/math-comp/analysis/issues/103 (about Landau notations)
       - (partially addressed by already-merged PR https://github.com/math-comp/analysis/pull/216)
     * https://github.com/math-comp/analysis/issues/2 (about Landau)
-  + enrich "How to contribute" guide:
-    * https://github.com/math-comp/analysis/pull/197
-  + branches maintenance (find and delete dead branches, etc.)
-  + experience report about nix
-  + documentation: how to prove that something is a `nbhs`
+  + Documentation:
+    * Enrich "How to contribute" guide (https://github.com/math-comp/analysis/pull/197)
+    * how to prove that something is a `nbhs`? (produce an issue)
+  + Infrastructure:
+    * branches maintenance (find and delete dead branches, etc.)
+    * experience report about nix
   + what are the participants working on or willing to work on?
 
 ## Summary of the last meetings

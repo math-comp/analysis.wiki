@@ -12,7 +12,7 @@
 
 ## Next meeting
 
-Date: TBD (between 2021-01-25 and 2021-01-29)
+Date: 2021-01-26 (Tue) 09:30-10:30 Paris Time
 
 Topics (please edit):
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2020-12-17-Meeting)

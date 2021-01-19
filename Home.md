@@ -21,6 +21,7 @@ Topics (please edit):
   + status of [PR 204](https://github.com/math-comp/analysis/pull/204).
 - Issue triaging:
   + status of [Issue 301](https://github.com/math-comp/analysis/issues/301)?
+- Release 0.3.7 by the end of the month?
 - Report about on-going developments:
   + measure theory and integration theory
   + the merge of sequences and sums over general sets

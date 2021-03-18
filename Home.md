@@ -12,7 +12,7 @@
 
 ## Next meeting
 
-Date: TBD (late March)
+Date: 2021-03-26 (Fri) 10:00-11:00
 
 Topics (please edit):
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2021-01-26-Meeting)

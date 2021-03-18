@@ -16,6 +16,8 @@ Date: TBD (mid-march?)
 
 Topics (please edit):
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2021-01-26-Meeting)
+- Status report:
+  + https://github.com/math-comp/analysis/pull/116
 - Report about on-going developments:
   + measure theory and integration theory
   + the merge of sequences and sums over general sets

@@ -12,17 +12,19 @@
 
 ## Next meeting
 
-Date: TBD (mid-march?)
+Date: TBD (late March)
 
 Topics (please edit):
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2021-01-26-Meeting)
 - Status report:
   + https://github.com/math-comp/analysis/pull/116
-- Report about on-going developments:
-  + measure theory and integration theory
-  + the merge of sequences and sums over general sets
-  + simplification of the filter layer
+- Issue discussion:
+  + https://github.com/math-comp/analysis/issues/348
 - Recurring topics:
+  + Report about on-going developments:
+    * measure theory and integration theory
+    * the merge of sequences and sums over general sets
+    * simplification of the filter layer
   + Issues related to Landau:
     * typechecking in Landau notations using `derive.v`
     * https://github.com/math-comp/analysis/issues/103 (about Landau notations)

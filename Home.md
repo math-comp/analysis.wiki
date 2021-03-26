@@ -26,6 +26,7 @@ Topics (please edit):
 - Issue discussion:
   + https://github.com/math-comp/analysis/issues/348
   + https://github.com/math-comp/analysis/issues/323
+- release 0.3.7 by the beginning of April?
 - Recurring topics:
   + Report about on-going developments:
     * measure theory and integration theory

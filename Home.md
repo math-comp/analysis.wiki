@@ -12,22 +12,10 @@
 
 ## Next meeting
 
-Date: 2021-03-26 (Fri) 10:00-11:00 (Paris Time)
+Date: TBD 14:00- (Paris Time)
 
 Topics (please edit):
-- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2021-01-26-Meeting)
-- PR discussion:
-  + https://github.com/math-comp/analysis/pull/116
-  + https://github.com/math-comp/analysis/pull/334
-  + https://github.com/math-comp/analysis/pull/337
-  + https://github.com/math-comp/analysis/pull/294
-  + https://github.com/math-comp/analysis/pull/311 and https://github.com/math-comp/analysis/pull/318
-  + https://github.com/math-comp/analysis/pull/180
-  + https://github.com/math-comp/analysis/pull/358
-- Issue discussion:
-  + https://github.com/math-comp/analysis/issues/348
-  + https://github.com/math-comp/analysis/issues/323
-- release 0.3.7 by the beginning of April?
+- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2021-03-26-Meeting)
 - Recurring topics:
   + Report about on-going developments:
     * measure theory and integration theory
@@ -48,6 +36,7 @@ Topics (please edit):
 
 ## Summary of the last meetings
 
+- [2021-03-26 Meeting](https://github.com/math-comp/analysis/wiki/2021-03-26-Meeting)
 - [2021-01-26 Meeting](https://github.com/math-comp/analysis/wiki/2021-01-26-Meeting)
 - [2020-12-17 Meeting](https://github.com/math-comp/analysis/wiki/2020-12-17-Meeting)
 - [2020-11-05 Meeting](https://github.com/math-comp/analysis/wiki/2020-11-05-Meeting)

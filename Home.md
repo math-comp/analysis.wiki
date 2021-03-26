@@ -20,6 +20,7 @@ Topics (please edit):
   + https://github.com/math-comp/analysis/pull/116
   + https://github.com/math-comp/analysis/pull/334
   + https://github.com/math-comp/analysis/pull/294
+  + https://github.com/math-comp/analysis/pull/311 and https://github.com/math-comp/analysis/pull/318
 - Issue discussion:
   + https://github.com/math-comp/analysis/issues/348
 - Recurring topics:

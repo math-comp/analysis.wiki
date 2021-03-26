@@ -24,6 +24,7 @@ Topics (please edit):
   + https://github.com/math-comp/analysis/pull/311 and https://github.com/math-comp/analysis/pull/318
 - Issue discussion:
   + https://github.com/math-comp/analysis/issues/348
+  + https://github.com/math-comp/analysis/issues/323
 - Recurring topics:
   + Report about on-going developments:
     * measure theory and integration theory

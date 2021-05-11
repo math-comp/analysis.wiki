@@ -16,6 +16,7 @@ Date: 2021-05-27 (Thu) 14:00-15:00 (Paris Time)
 
 Topics (please edit):
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2021-03-26-Meeting)
+- Release of 0.3.8 by the end of the month?
 - status of the following issues:
   + https://github.com/math-comp/analysis/issues/271
 - Recurring topics:

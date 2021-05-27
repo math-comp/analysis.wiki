@@ -18,6 +18,7 @@ Topics (please edit):
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2021-03-26-Meeting)
 - Release of 0.3.8 by the end of the month?
 - status of the following PRs:
+  + https://github.com/math-comp/analysis/pull/311
   + https://github.com/math-comp/analysis/pull/380
 - status of the following issues:
   + https://github.com/math-comp/analysis/issues/271

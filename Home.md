@@ -22,6 +22,9 @@ Topics (please edit):
   + need input about https://github.com/math-comp/analysis/pull/318
   + https://github.com/math-comp/analysis/pull/180 (an old one that should maybe head for merging?)
   + RFC: https://github.com/math-comp/analysis/pull/380
+- PR: time permitting, I'd like to know if there were already thoughts about
+  porting lra (like lia in mczify), if not I'd be interested to take a look in the
+  midterm.
 - status of the following issues:
   + https://github.com/math-comp/analysis/issues/271
 - Agree to release 0.3.8 by asap?

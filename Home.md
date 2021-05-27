@@ -23,6 +23,7 @@ Topics (please edit):
   + need input about https://github.com/math-comp/analysis/pull/318
   + RFC: https://github.com/math-comp/analysis/pull/380
 - status of the following issues:
+  + https://github.com/math-comp/analysis/pull/180 (an old one that should maybe head for merging?)
   + https://github.com/math-comp/analysis/issues/271
 - Recurring topics:
   + Report about on-going developments:

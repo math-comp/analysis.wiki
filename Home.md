@@ -12,22 +12,12 @@
 
 ## Next meeting
 
-Date: 2021-05-27 (Thu) 14:00-15:00 (Paris Time)
+Date: around 2021-06-18? (TBD) 14:00-15:00 (Paris Time)
 
 Topics (please edit):
-- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2021-03-26-Meeting)
-- status of the following PRs:
-  + https://github.com/math-comp/analysis/pull/311
-    * see comments from the last meeting: https://github.com/math-comp/analysis/wiki/2021-03-26-Meeting
-  + need input about https://github.com/math-comp/analysis/pull/318
-  + https://github.com/math-comp/analysis/pull/180 (an old one that should maybe head for merging?)
-  + RFC: https://github.com/math-comp/analysis/pull/380
-- PR: time permitting, I'd like to know if there were already thoughts about
-  porting lra (like lia in mczify), if not I'd be interested to take a look in the
-  midterm.
+- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2021-05-27-Meeting)
 - status of the following issues:
   + https://github.com/math-comp/analysis/issues/271
-- Agree to release 0.3.8 by asap?
 - Recurring topics:
   + Report about on-going developments:
     * measure theory and integration theory
@@ -48,6 +38,7 @@ Topics (please edit):
 
 ## Summary of the last meetings
 
+- [2021-05-27 Meeting](https://github.com/math-comp/analysis/wiki/2021-05-27-Meeting)
 - [2021-03-26 Meeting](https://github.com/math-comp/analysis/wiki/2021-03-26-Meeting)
 - [2021-01-26 Meeting](https://github.com/math-comp/analysis/wiki/2021-01-26-Meeting)
 - [2020-12-17 Meeting](https://github.com/math-comp/analysis/wiki/2020-12-17-Meeting)

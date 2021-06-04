@@ -16,8 +16,11 @@ Date: around 2021-06-18? (TBD) 14:00-15:00 (Paris Time)
 
 Topics (please edit):
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2021-05-27-Meeting)
+- discuss the merge of the following PR:
+  + https://github.com/math-comp/analysis/pull/180
 - status of the following issues:
   + https://github.com/math-comp/analysis/issues/271
+    is it blocking Banach-Steinhauss?
 - Recurring topics:
   + Report about on-going developments:
     * measure theory and integration theory

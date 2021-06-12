@@ -28,7 +28,8 @@
 
 7. Announce to Zulip:
 - "We have released the X.Y.Z version of mathcomp-analysis,
-  it is now ok to merge into master."
+  it is now ok to merge into master.
+  Changelog: https://github.com/math-comp/analysis/blob/master/CHANGELOG.md "
 
 ## Publish the opam package
 

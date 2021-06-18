@@ -21,6 +21,7 @@ Topics (please edit):
 - status of the following issues:
   + https://github.com/math-comp/analysis/issues/271
     is it blocking Banach-Steinhauss?
+- a word about power series?
 - Recurring topics:
   + Report about on-going developments:
     * measure theory and integration theory

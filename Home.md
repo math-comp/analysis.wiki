@@ -21,8 +21,11 @@ Topics (please edit):
 - status of the following issues:
   + https://github.com/math-comp/analysis/issues/271
     is it blocking Banach-Steinhauss?
-- a word about power series?
-- Recurring topics:
+- discuss the following PR:
+  + https://github.com/math-comp/analysis/pull/311
+- inputs about the formalization of power series?
+
+- Older topics:
   + Report about on-going developments:
     * measure theory and integration theory
     * the merge of sequences and sums over general sets

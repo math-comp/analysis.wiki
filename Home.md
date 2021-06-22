@@ -12,18 +12,10 @@
 
 ## Next meeting
 
-Date: around 2021-06-22 (Tue) 14:00-15:00 (Paris Time)
+Date: around 2021-07-22 14:00-15:00 (Paris Time)
 
 Topics (please edit):
-- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2021-05-27-Meeting)
-- discuss the merge of the following PR:
-  + https://github.com/math-comp/analysis/pull/180
-- status of the following issues:
-  + https://github.com/math-comp/analysis/issues/271
-    is it blocking Banach-Steinhauss?
-- discuss the following PR:
-  + https://github.com/math-comp/analysis/pull/311
-- inputs about the formalization of power series?
+- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2021-06-22-Meeting)
 
 - Older topics:
   + Report about on-going developments:
@@ -45,6 +37,7 @@ Topics (please edit):
 
 ## Summary of the last meetings
 
+- [2021-06-22 Meeting](https://github.com/math-comp/analysis/wiki/2021-06-22-Meeting)
 - [2021-05-27 Meeting](https://github.com/math-comp/analysis/wiki/2021-05-27-Meeting)
 - [2021-03-26 Meeting](https://github.com/math-comp/analysis/wiki/2021-03-26-Meeting)
 - [2021-01-26 Meeting](https://github.com/math-comp/analysis/wiki/2021-01-26-Meeting)

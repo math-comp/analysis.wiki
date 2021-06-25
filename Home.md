@@ -12,7 +12,7 @@
 
 ## Next meeting
 
-Date: around 2021-07-22 14:00-15:00 (Paris Time)
+Date: between 2021-07-19 and 2021-07-23 at 14:00-15:00 (Paris Time)
 
 Topics (please edit):
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2021-06-22-Meeting)

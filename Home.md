@@ -16,7 +16,8 @@ Date: 2021-07-22 at 14:00-15:00 (Paris Time)
 
 Topics (please edit):
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2021-06-22-Meeting)
-
+- continuity of the left-inverse function for injective, continuous functions [PR385](https://github.com/math-comp/analysis/pull/385)
+- Cstruct (similar to Rstruct, but for complex numbers)
 - Older topics:
   + Report about on-going developments:
     * measure theory and integration theory

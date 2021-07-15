@@ -20,6 +20,7 @@ Topics (please edit):
 - Cstruct (similar to Rstruct, but for complex numbers)
 - RFC simple functions [PR404](https://github.com/math-comp/analysis/pull/404)
 - more lemmas about mule [PR403](https://github.com/math-comp/analysis/pull/403)
+- triaging of easy PRs?
 - Older topics:
   + Report about on-going developments:
     * measure theory and integration theory

@@ -18,9 +18,10 @@ Topics (please edit):
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2021-06-22-Meeting)
 - continuity of the left-inverse function for injective, continuous functions [PR385](https://github.com/math-comp/analysis/pull/385)
 - Cstruct (similar to Rstruct, but for complex numbers)
-- RFC simple functions [PR404](https://github.com/math-comp/analysis/pull/404)
 - more lemmas about mule [PR403](https://github.com/math-comp/analysis/pull/403)
 - triaging of easy PRs?
+- RFC: https://github.com/math-comp/analysis/issues/408
+- FYI: simple functions [PR404](https://github.com/math-comp/analysis/pull/404)
 - Older topics:
   + Report about on-going developments:
     * measure theory and integration theory

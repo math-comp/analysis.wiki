@@ -20,6 +20,7 @@ Topics (please edit):
 - Cstruct (similar to Rstruct, but for complex numbers)
 - more lemmas about mule [PR403](https://github.com/math-comp/analysis/pull/403)
 - triaging of easy PRs?
+  + merge https://github.com/math-comp/analysis/pull/180?
 - RFC: https://github.com/math-comp/analysis/issues/408
 - FYI: simple functions [PR404](https://github.com/math-comp/analysis/pull/404)
 - Older topics:

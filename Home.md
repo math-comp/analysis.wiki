@@ -12,24 +12,14 @@
 
 ## Next meeting
 
-Date: 2021-07-22 at 14:00-15:00 (Paris Time) (https://jitsi.riot.im/mathcomp_analysis)
+Date: TBD (end of August 2021 at 14:00-15:00 (Paris Time)) (https://jitsi.riot.im/mathcomp_analysis)
 
 Topics (please edit):
-- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2021-06-22-Meeting)
-- continuity of the left-inverse function for injective, continuous functions [PR385](https://github.com/math-comp/analysis/pull/385)
-- Cstruct (similar to Rstruct, but for complex numbers)
-- more lemmas about mule [PR403](https://github.com/math-comp/analysis/pull/403)
-- merge https://github.com/math-comp/analysis/pull/180?
-- triaging of easy PRs?
-  + https://github.com/math-comp/analysis/pull/407 ?
-  + https://github.com/math-comp/analysis/pull/402 ?
-  + https://github.com/math-comp/analysis/pull/401 ?
-  + https://github.com/math-comp/analysis/pull/409 ?
-- RFC: https://github.com/math-comp/analysis/issues/408
-- FYI: simple functions [PR404](https://github.com/math-comp/analysis/pull/404)
+- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2021-07-22-Meeting)
+
 - Older topics:
   + Report about on-going developments:
-    * measure theory and integration theory
+    * integration theory
     * the merge of sequences and sums over general sets
     * simplification of the filter layer
   + Issues related to Landau:
@@ -47,7 +37,8 @@ Topics (please edit):
 
 ## Summary of the last meetings
 
-- [2021-06-22 Meeting](https://github.com/math-comp/analysis/wiki/2021-06-22-Meeting)
+- [2021-07-22 Meeting](https://github.com/math-comp/analysis/wiki/2021-07-22-Meeting)
+- [2021-06-62 Meeting](https://github.com/math-comp/analysis/wiki/2021-06-22-Meeting)
 - [2021-05-27 Meeting](https://github.com/math-comp/analysis/wiki/2021-05-27-Meeting)
 - [2021-03-26 Meeting](https://github.com/math-comp/analysis/wiki/2021-03-26-Meeting)
 - [2021-01-26 Meeting](https://github.com/math-comp/analysis/wiki/2021-01-26-Meeting)

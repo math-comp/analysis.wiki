@@ -19,8 +19,11 @@ Topics (please edit):
 - continuity of the left-inverse function for injective, continuous functions [PR385](https://github.com/math-comp/analysis/pull/385)
 - Cstruct (similar to Rstruct, but for complex numbers)
 - more lemmas about mule [PR403](https://github.com/math-comp/analysis/pull/403)
+- merge https://github.com/math-comp/analysis/pull/180?
 - triaging of easy PRs?
-  + merge https://github.com/math-comp/analysis/pull/180?
+  + https://github.com/math-comp/analysis/pull/407 ?
+  + https://github.com/math-comp/analysis/pull/402 ?
+  + https://github.com/math-comp/analysis/pull/401 ?
 - RFC: https://github.com/math-comp/analysis/issues/408
 - FYI: simple functions [PR404](https://github.com/math-comp/analysis/pull/404)
 - Older topics:

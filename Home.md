@@ -24,6 +24,7 @@ Topics (please edit):
   + https://github.com/math-comp/analysis/pull/407 ?
   + https://github.com/math-comp/analysis/pull/402 ?
   + https://github.com/math-comp/analysis/pull/401 ?
+  + https://github.com/math-comp/analysis/pull/409 ?
 - RFC: https://github.com/math-comp/analysis/issues/408
 - FYI: simple functions [PR404](https://github.com/math-comp/analysis/pull/404)
 - Older topics:

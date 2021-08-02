@@ -17,6 +17,8 @@ Date: TBD (end of August 2021 at 14:00-15:00 (Paris Time)) (https://jitsi.riot.i
 Topics (please edit):
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2021-07-22-Meeting)
 
+- issue about the documentation https://github.com/math-comp/analysis/issues/157 of filters
+
 - Older topics:
   + Report about on-going developments:
     * integration theory

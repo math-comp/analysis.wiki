@@ -12,7 +12,7 @@
 
 ## Next meeting
 
-Date: TBD (end of August 2021 at 14:00-15:00 (Paris Time)) (https://jitsi.riot.im/mathcomp_analysis)
+Date: Between 2021-09-24 and 2021-09-30 at 14:00-15:00 (Paris Time)) (https://jitsi.riot.im/mathcomp_analysis)
 
 Topics (please edit):
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2021-07-22-Meeting)

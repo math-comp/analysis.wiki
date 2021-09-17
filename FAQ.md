@@ -44,3 +44,7 @@ A y
 ```
 
 If `V : normedModType R`, then you maye use the view `nbhs_normP`. 
+
+* Why does the notation `` @` `` print as `[set E | x in A]`?
+
+This is by design.

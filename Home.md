@@ -16,9 +16,9 @@ Date: 2021-09-28 (Tue) at 14:00-15:00 (Paris Time)) (https://jitsi.riot.im/mathc
 
 Topics (please edit):
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2021-07-22-Meeting)
-
 - issue about the documentation https://github.com/math-comp/analysis/issues/157 of filters
-
+- PRs to merge:
+  + https://github.com/math-comp/analysis/pull/411
 - Older topics:
   + Report about on-going developments:
     * integration theory

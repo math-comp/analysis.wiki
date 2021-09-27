@@ -33,6 +33,7 @@ Topics (please edit):
   + Documentation:
     * Enrich "How to contribute" guide (https://github.com/math-comp/analysis/pull/197)
     * how to prove that something is a `nbhs`? (produce an issue)
+      - PS: already partially addressed in the FAQ
   + Infrastructure:
     * branches maintenance (find and delete dead branches, etc.)
     * experience report about nix

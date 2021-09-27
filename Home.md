@@ -20,6 +20,7 @@ Topics (please edit):
 - PRs to merge:
   + https://github.com/math-comp/analysis/pull/411
 - release 0.3.11?
+- inclusion in the Coq platform? (see messsage on Zulip)
 - Older topics:
   + Report about on-going developments:
     * integration theory

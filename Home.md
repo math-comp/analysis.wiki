@@ -19,6 +19,7 @@ Topics (please edit):
 - issue about the documentation https://github.com/math-comp/analysis/issues/157 of filters
 - PRs to merge:
   + https://github.com/math-comp/analysis/pull/411
+- release 0.3.11?
 - Older topics:
   + Report about on-going developments:
     * integration theory

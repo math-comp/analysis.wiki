@@ -21,6 +21,7 @@ Topics (please edit):
   + https://github.com/math-comp/analysis/pull/411
 - release 0.3.11?
 - inclusion in the Coq platform? (see messsage on Zulip)
+- status of https://github.com/math-comp/analysis/pull/374/
 - Older topics:
   + Report about on-going developments:
     * integration theory

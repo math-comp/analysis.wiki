@@ -26,7 +26,7 @@ Topics (please edit):
   + https://github.com/math-comp/analysis/pull/410 (subspace)
   + https://github.com/math-comp/analysis/pull/385 (trigo)
   + https://github.com/math-comp/analysis/pull/434 (density of rat)
-  + https://github.com/math-comp/analysis/pull/434 (rat is countable)
+  + https://github.com/math-comp/analysis/pull/435 (rat is countable)
 - inclusion in the Coq platform?
   + see messsage on Zulip
   + see also https://github.com/coq/platform/issues/21#issuecomment-929068379

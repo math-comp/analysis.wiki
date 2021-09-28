@@ -12,25 +12,10 @@
 
 ## Next meeting
 
-Date: 2021-09-28 (Tue) at 14:00-15:00 (Paris Time)) (https://jitsi.riot.im/mathcomp_analysis)
+Date: TBD end of October 2021? at 14:00-15:00 (Paris Time) (https://jitsi.riot.im/mathcomp_analysis)
 
 Topics (please edit):
-- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2021-07-22-Meeting)
-- issue about the documentation https://github.com/math-comp/analysis/issues/157 of filters
-- PRs to merge:
-  + https://github.com/math-comp/analysis/pull/411 (is_interval large inequalities)
-- status of:
-  + https://github.com/math-comp/analysis/pull/374 (dual real)
-  + https://github.com/math-comp/analysis/pull/438 (T0, T1)
-  + https://github.com/math-comp/analysis/pull/311 (domain restriction)
-  + https://github.com/math-comp/analysis/pull/410 (subspace)
-  + https://github.com/math-comp/analysis/pull/383 (trigo)
-  + https://github.com/math-comp/analysis/pull/434 (density of rat)
-  + https://github.com/math-comp/analysis/pull/435 (rat is countable)
-- inclusion in the Coq platform?
-  + see messsage on Zulip
-  + see also https://github.com/coq/platform/issues/21#issuecomment-929068379
-- release 0.3.11?
+- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2021-09-28-Meeting)
 - Older topics:
   + Report about on-going developments:
     * integration theory
@@ -52,8 +37,9 @@ Topics (please edit):
 
 ## Summary of the last meetings
 
+- [2021-09-28 Meeting](https://github.com/math-comp/analysis/wiki/2021-09-28-Meeting)
 - [2021-07-22 Meeting](https://github.com/math-comp/analysis/wiki/2021-07-22-Meeting)
-- [2021-06-62 Meeting](https://github.com/math-comp/analysis/wiki/2021-06-22-Meeting)
+- [2021-06-22 Meeting](https://github.com/math-comp/analysis/wiki/2021-06-22-Meeting)
 - [2021-05-27 Meeting](https://github.com/math-comp/analysis/wiki/2021-05-27-Meeting)
 - [2021-03-26 Meeting](https://github.com/math-comp/analysis/wiki/2021-03-26-Meeting)
 - [2021-01-26 Meeting](https://github.com/math-comp/analysis/wiki/2021-01-26-Meeting)

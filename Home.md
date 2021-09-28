@@ -24,7 +24,7 @@ Topics (please edit):
   + https://github.com/math-comp/analysis/pull/438 (T0, T1)
   + https://github.com/math-comp/analysis/pull/311 (domain restriction)
   + https://github.com/math-comp/analysis/pull/410 (subspace)
-  + https://github.com/math-comp/analysis/pull/385 (trigo)
+  + https://github.com/math-comp/analysis/pull/383 (trigo)
   + https://github.com/math-comp/analysis/pull/434 (density of rat)
   + https://github.com/math-comp/analysis/pull/435 (rat is countable)
 - inclusion in the Coq platform?

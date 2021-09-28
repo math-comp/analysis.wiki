@@ -18,10 +18,19 @@ Topics (please edit):
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2021-07-22-Meeting)
 - issue about the documentation https://github.com/math-comp/analysis/issues/157 of filters
 - PRs to merge:
-  + https://github.com/math-comp/analysis/pull/411
+  + https://github.com/math-comp/analysis/pull/411 (is_interval large inequalities)
+- status of:
+  + https://github.com/math-comp/analysis/pull/374 (dual real)
+  + https://github.com/math-comp/analysis/pull/438 (T0, T1)
+  + https://github.com/math-comp/analysis/pull/311 (domain restriction)
+  + https://github.com/math-comp/analysis/pull/410 (subspace)
+  + https://github.com/math-comp/analysis/pull/385 (trigo)
+  + https://github.com/math-comp/analysis/pull/434 (density of rat)
+  + https://github.com/math-comp/analysis/pull/434 (rat is countable)
+- inclusion in the Coq platform?
+  + see messsage on Zulip
+  + see also https://github.com/coq/platform/issues/21#issuecomment-929068379
 - release 0.3.11?
-- inclusion in the Coq platform? (see messsage on Zulip)
-- status of https://github.com/math-comp/analysis/pull/374/
 - Older topics:
   + Report about on-going developments:
     * integration theory

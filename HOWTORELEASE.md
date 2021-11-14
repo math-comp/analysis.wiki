@@ -9,6 +9,7 @@
   please do not merge into master until further notice."
 
 3. Edit the changelogs
+- `git checkout -v changelogvXYZ`
 - Commit message: "changelog for version X.Y.Z"
 
 4. Check the opam file if necessary (tags, authors, description, etc.).

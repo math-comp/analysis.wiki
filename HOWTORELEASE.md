@@ -2,9 +2,9 @@
 
 ## Publish a release
 
-1. Check that the milestone is complete.
+1. Check that the milestone is complete
 
-2. Announce on Zulip:
+2. Announce on Zulip
 - "We are preparing the X.Y.Z version of mathcomp-analysis,
   please do not merge into master until further notice."
 
@@ -12,11 +12,13 @@
 - `git checkout -v changelogvXYZ`
 - Commit message: "changelog for version X.Y.Z"
 
-4. Check the opam file if necessary (tags, authors, description, etc.).
+4. Update `INSTALL.md` if necessary (version numbers, dependencies, etc.)
 
-5. Update `INSTALL.md` if necessary (version numbers, dependencies, etc.).
+5. Check the opam file if necessary (tags, authors, description, etc.)
+- if the opam file is generated using https://github.com/coq-community/templates
+  modifications should be done in `meta.yml`
 
-5. Close the milestone.
+5. Close the milestone
 
 6. Draft the release
    - [github.com/math-comp/analysis/releases/new](https://github.com/math-comp/analysis/releases/new?tag=X.Y.Z%20%28no%20v%20prefix%29&title=MathComp%20Analysis%20X.Y.Z&body=Compatible%20with%20MathComp%20X.Y.Z%2C%20...%0AThe%20main%20changes%20are%20...%0ASee%20the%20%5Bchangelog%5D%28https%3A%2F%2Fgithub.com%2Fmath-comp%2Fanalysis%2Fblob%2Fmaster%2FCHANGELOG.md%29)

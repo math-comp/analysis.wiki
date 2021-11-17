@@ -12,11 +12,13 @@
 
 ## Next meeting
 
-Date: TBD November-December 2021? at 14:00-15:00 (Paris Time) (https://jitsi.riot.im/mathcomp_analysis)
+Date: Between 2021-12-06 and 2021-12-17 (TBD) at 14:00-15:00 (Paris Time)
+- jitsi: https://jitsi.riot.im/mathcomp_analysis
+- poll: https://framadate.org/cfm25BtpyOFKUQEU
 
 Topics (please edit):
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2021-09-28-Meeting)
-- add MathComp-Analysis to https://github.com/coq/coq/tree/master/dev/ci?
+- Add MathComp-Analysis to https://github.com/coq/coq/tree/master/dev/ci? (Proposed by Bas Spitters)
 - Older topics:
   + Report about on-going developments:
     * integration theory

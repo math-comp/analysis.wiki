@@ -19,6 +19,7 @@ Date: Between 2021-12-06 and 2021-12-17 (TBD) at 14:00-15:00 (Paris Time)
 Topics (please edit):
 - PR [#383](https://github.com/math-comp/analysis/pull/383) and what we should do with power series (Laurent).
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2021-09-28-Meeting)
+- PR [#457](https://github.com/math-comp/analysis/pull/457) adding coqdoc files
 - Add MathComp-Analysis to https://github.com/coq/coq/tree/master/dev/ci? (Proposed by Bas Spitters)
 - Older topics:
   + Report about on-going developments:

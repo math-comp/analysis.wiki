@@ -12,7 +12,7 @@
 
 ## Next meeting
 
-Date: Between 2021-12-06 and 2021-12-17 (TBD) at 14:00-15:00 (Paris Time)
+Date: 2021-12-16 at 14:00-15:00 (Paris Time)
 - jitsi: https://jitsi.riot.im/mathcomp_analysis
 - poll: https://framadate.org/cfm25BtpyOFKUQEU
 

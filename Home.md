@@ -24,6 +24,8 @@ Topics (please edit):
 - About documentation:
   + PR [#457](https://github.com/math-comp/analysis/pull/457) adding coqdoc files
   + doc with alectryon for later (see https://github.com/math-comp/analysis/pull/458 for issues)
+- issue triaging:
+  + https://github.com/math-comp/analysis/issues/154
 - PR triaging:
   + PR [#487](https://github.com/math-comp/analysis/pull/487)
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2021-09-28-Meeting)

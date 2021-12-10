@@ -17,10 +17,12 @@ Date: 2021-12-16 at 14:00-15:00 (Paris Time)
 - poll: https://framadate.org/cfm25BtpyOFKUQEU
 
 Topics (please edit):
+- PR [#410](https://github.com/math-comp/analysis/pull/410) (subspace)
 - PR [#479](https://github.com/math-comp/analysis/pull/489) about the definition of `sup`
 - PR [#383](https://github.com/math-comp/analysis/pull/383) and what we should do with power series (Laurent).
-- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2021-09-28-Meeting)
 - PR [#457](https://github.com/math-comp/analysis/pull/457) adding coqdoc files
+  + NB: doc with alectryon for later, see https://github.com/math-comp/analysis/pull/458 for issues
+- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2021-09-28-Meeting)
 - Add MathComp-Analysis to https://github.com/coq/coq/tree/master/dev/ci? (Proposed by Bas Spitters)
 - Older topics:
   + Report about on-going developments:

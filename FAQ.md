@@ -1,6 +1,8 @@
-* How to use MathComp-Analysis' Boolean operators with the real numbers of the Coq standard library?
+(see also **Idioms** in the [contribution guide](https://github.com/math-comp/analysis/blob/master/CONTRIBUTING.md))
 
-The following script provides an example but this "feature" is untested:
+**Q: How to use MathComp-Analysis' Boolean operators with the real numbers of the Coq standard library?**
+
+**A:** The following script provides an example but this "feature" is untested:
 ```
 From Coq Require Import Reals.
 
@@ -15,9 +17,9 @@ Local Open Scope ring_scope.
 Check (0 <= 1 :> R). (* (0 : R) <= (1 : R) : bool *)
 ```
 
-* How to prove that a given subset is a neighbourhood of a point ? 
+**Q: How to prove that a given subset is a neighbourhood of a point?**
 
-Typically, for `R: numDomainType` `V: pseudoMetricType R` `A : set V` `x : V`, proving `nbhs x A` can be done by applying the view `nbhs_ballP`. Then one uses the tactic `exists` to input the strictly positive radius `r : R` of a ball of radius `r` and of center `x` included in `A`. 
+**A:** Typically, for `R: numDomainType` `V: pseudoMetricType R` `A : set V` `x : V`, proving `nbhs x A` can be done by applying the view `nbhs_ballP`. Then one uses the tactic `exists` to input the strictly positive radius `r : R` of a ball of radius `r` and of center `x` included in `A`. 
 
 ```
 R: numDomainType
@@ -45,6 +47,6 @@ A y
 
 If `V : normedModType R`, then you maye use the view `nbhs_normP`. 
 
-* Why does the notation `` @` `` print as `[set E | x in A]`?
+**Q: Why does the notation `` @` `` print as `[set E | x in A]`?**
 
-This is by design.
+**A:** This is by design.

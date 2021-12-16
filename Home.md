@@ -25,8 +25,6 @@ Topics (please edit):
 - issue triaging:
   + issue [#154](https://github.com/math-comp/analysis/issues/154) (Missing canonical declaration in topology.v)
 - PR triaging:
-  + PR [#455](https://github.com/math-comp/analysis/pull/455) bounded lemmas and usage of bound predicates
-    (solves issue [#470](https://github.com/math-comp/analysis/issues/470))
   + PR [#484](https://github.com/math-comp/analysis/pull/494) ereal addition
   + PR [#473](https://github.com/math-comp/analysis/pull/473) more addition about ereal
 - easy PRs:
@@ -37,6 +35,7 @@ Topics (please edit):
   + PR [#457](https://github.com/math-comp/analysis/pull/457) adding coqdoc files
   + doc with alectryon for later (see https://github.com/math-comp/analysis/pull/458 for issues)
 - Add MathComp-Analysis to https://github.com/coq/coq/tree/master/dev/ci? (Proposed by Bas Spitters)
+- Next meeting at the end of January?
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2021-09-28-Meeting)
 - Older topics:
   + Report about on-going developments:

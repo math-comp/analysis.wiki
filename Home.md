@@ -1,12 +1,8 @@
 # Guides
 
-## How to release
-
-[How to release](https://github.com/math-comp/analysis/wiki/HOWTORELEASE)
-
-## FAQ
-
-[FAQ](https://github.com/math-comp/analysis/wiki/FAQ)
+- [FAQ](https://github.com/math-comp/analysis/wiki/FAQ)
+- [How to release](https://github.com/math-comp/analysis/wiki/HOWTORELEASE)
+- [Documentation](https://github.com/math-comp/analysis#documentation) (link inside the README)
 
 # Meetings
 
@@ -16,7 +12,8 @@ Date: 2021-12-16 at 14:00-15:00 (Paris Time)
 - jitsi: https://jitsi.riot.im/mathcomp_analysis
 - poll: https://framadate.org/cfm25BtpyOFKUQEU
 
-Topics (please edit):
+## Topics for the next meeting (please edit)
+
 - PR [#383](https://github.com/math-comp/analysis/pull/383) and what we should do with power series (Laurent).
 - PR [$474](https://github.com/math-comp/analysis/pull/474) (hausdorff product)
 - PR [#410](https://github.com/math-comp/analysis/pull/410) (subspace)
@@ -24,6 +21,7 @@ Topics (please edit):
 - PR [#479](https://github.com/math-comp/analysis/pull/489) about the definition of `sup`
 - issue triaging:
   + issue [#154](https://github.com/math-comp/analysis/issues/154) (Missing canonical declaration in topology.v)
+- Will PR [#492](https://github.com/math-comp/analysis/pull/492) close PR [#83](https://github.com/math-comp/analysis/pull/83)?
 - PR triaging:
   + PR [#484](https://github.com/math-comp/analysis/pull/494) ereal addition
   + PR [#473](https://github.com/math-comp/analysis/pull/473) more addition about ereal
@@ -37,24 +35,25 @@ Topics (please edit):
 - Add MathComp-Analysis to https://github.com/coq/coq/tree/master/dev/ci? (Proposed by Bas Spitters)
 - Next meeting at the end of January?
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2021-09-28-Meeting)
-- Older topics:
-  + Report about on-going developments:
-    * integration theory
-    * the merge of sequences and sums over general sets
-    * simplification of the filter layer
-  + Issues related to Landau:
-    * typechecking in Landau notations using `derive.v`
-    * https://github.com/math-comp/analysis/issues/103 (about Landau notations)
-      - (partially addressed by already-merged PR https://github.com/math-comp/analysis/pull/216)
-    * https://github.com/math-comp/analysis/issues/2 (about Landau)
-  + Documentation:
-    * Enrich "How to contribute" guide (https://github.com/math-comp/analysis/pull/197)
-    * how to prove that something is a `nbhs`? (produce an issue)
-      - PS: already partially addressed in the FAQ
-  + Infrastructure:
-    * branches maintenance (find and delete dead branches, etc.)
-    * experience report about nix
-  + what are the participants working on or willing to work on?
+
+## Recurring topics
+
+- Documentation:
+  + Enrich "How to contribute" guide (https://github.com/math-comp/analysis/blob/master/CONTRIBUTING.md)
+  + TODO: how to prove that something is a `nbhs`? (produce an issue)
+    * TODO: produce an issue (NB: already partially addressed in the [FAQ](https://github.com/math-comp/analysis/wiki/FAQ))
+- Integration theory
+  + See PRs [#371](https://github.com/math-comp/analysis/pull/371), [#378](https://github.com/math-comp/analysis/pull/378),
+    [#404](https://github.com/math-comp/analysis/pull/404)
+- The merge of sequences and sums over general sets
+  + See csum.v and realsum.v
+- Simplification of the filter layer
+  + See PRs [#300](https://github.com/math-comp/analysis/pull/300), [#282](https://github.com/math-comp/analysis/pull/282)
+- Issues related to Landau:
+   + typechecking in Landau notations using `derive.v`
+    * issue [#103](https://github.com/math-comp/analysis/issues/103) (Rework landau's documentation and naming convention)
+      - (partially addressed by already-merged PR [#216](https://github.com/math-comp/analysis/pull/216))
+    * Issue [#2](https://github.com/math-comp/analysis/issues/2) (Fix 'the_* landau notation to improve readability)
 
 ## Summary of the last meetings
 

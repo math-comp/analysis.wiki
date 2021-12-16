@@ -8,35 +8,13 @@
 
 ## Next meeting
 
-Date: 2021-12-16 at 14:00-15:00 (Paris Time)
+Date: between January 17 and 21  at 14:00-15:00 (Paris Time)
 - jitsi: https://jitsi.riot.im/mathcomp_analysis
-- poll: https://framadate.org/cfm25BtpyOFKUQEU
+- poll: TBD
 
 ## Topics for the next meeting (please edit)
 
-- PR [#383](https://github.com/math-comp/analysis/pull/383) and what we should do with power series (Laurent).
-- PR [$474](https://github.com/math-comp/analysis/pull/474) (hausdorff product)
-- PR [#410](https://github.com/math-comp/analysis/pull/410) (subspace)
-  + one last look before merging
-- status of PR [397](https://github.com/math-comp/analysis/pull/397) (Arzela-Ascoli)
-- PR [#479](https://github.com/math-comp/analysis/pull/489) about the definition of `sup`
-- issue triaging:
-  + issue [#154](https://github.com/math-comp/analysis/issues/154) (Missing canonical declaration in topology.v)
-- Will PR [#492](https://github.com/math-comp/analysis/pull/492) close PR [#83](https://github.com/math-comp/analysis/pull/83)?
-- PR triaging:
-  + PR [#484](https://github.com/math-comp/analysis/pull/494) ereal addition
-  + PR [#473](https://github.com/math-comp/analysis/pull/473) more addition about ereal
-- easy PRs:
-  + PR [#487](https://github.com/math-comp/analysis/pull/487) strict->large inequality
-  + PR [#472](https://github.com/math-comp/analysis/pull/472) cover lemmas
-  + PR [#438](https://github.com/math-comp/analysis/pull/438) T0, T1
-- About documentation:
-  + PR [#457](https://github.com/math-comp/analysis/pull/457) adding coqdoc files
-  + NB: doc with alectryon for later (see https://github.com/math-comp/analysis/pull/458 for issues)
-- Add MathComp-Analysis to https://github.com/coq/coq/tree/master/dev/ci? (Proposed by Bas Spitters)
-- Release 0.3.12 ok?
-- Next meeting at the end of January?
-- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2021-09-28-Meeting)
+- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2021-12-16-Meeting)
 
 ## Recurring topics
 
@@ -59,6 +37,7 @@ Date: 2021-12-16 at 14:00-15:00 (Paris Time)
 
 ## Summary of the last meetings
 
+- [2021-12-16 Meeting](https://github.com/math-comp/analysis/wiki/2021-12-16-Meeting)
 - [2021-09-28 Meeting](https://github.com/math-comp/analysis/wiki/2021-09-28-Meeting)
 - [2021-07-22 Meeting](https://github.com/math-comp/analysis/wiki/2021-07-22-Meeting)
 - [2021-06-22 Meeting](https://github.com/math-comp/analysis/wiki/2021-06-22-Meeting)

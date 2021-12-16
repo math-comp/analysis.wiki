@@ -31,8 +31,9 @@ Date: 2021-12-16 at 14:00-15:00 (Paris Time)
   + PR [#438](https://github.com/math-comp/analysis/pull/438) T0, T1
 - About documentation:
   + PR [#457](https://github.com/math-comp/analysis/pull/457) adding coqdoc files
-  + doc with alectryon for later (see https://github.com/math-comp/analysis/pull/458 for issues)
+  + NB: doc with alectryon for later (see https://github.com/math-comp/analysis/pull/458 for issues)
 - Add MathComp-Analysis to https://github.com/coq/coq/tree/master/dev/ci? (Proposed by Bas Spitters)
+- Release 0.3.12 ok?
 - Next meeting at the end of January?
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2021-09-28-Meeting)
 

@@ -31,7 +31,6 @@ Topics (please edit):
   + PR [#473](https://github.com/math-comp/analysis/pull/473) more addition about ereal
 - easy PRs:
   + PR [#487](https://github.com/math-comp/analysis/pull/487) strict->large inequality
-  + PR [#495](https://github.com/math-comp/analysis/pull/495) hints for measurable{0,T}
   + PR [#472](https://github.com/math-comp/analysis/pull/472) cover lemmas
   + PR [#438](https://github.com/math-comp/analysis/pull/438) T0, T1
 - About documentation:

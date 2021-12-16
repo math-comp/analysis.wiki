@@ -17,6 +17,7 @@ Date: 2021-12-16 at 14:00-15:00 (Paris Time)
 - PR [#383](https://github.com/math-comp/analysis/pull/383) and what we should do with power series (Laurent).
 - PR [$474](https://github.com/math-comp/analysis/pull/474) (hausdorff product)
 - PR [#410](https://github.com/math-comp/analysis/pull/410) (subspace)
+  + one last look before merging
 - status of PR [397](https://github.com/math-comp/analysis/pull/397) (Arzela-Ascoli)
 - PR [#479](https://github.com/math-comp/analysis/pull/489) about the definition of `sup`
 - issue triaging:

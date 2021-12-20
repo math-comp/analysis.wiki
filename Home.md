@@ -8,9 +8,9 @@
 
 ## Next meeting
 
-Date: between January 17 and 21  at 14:00-15:00 (Paris Time)
+Date: between January 17 and 21 at 14:00-15:00 (Paris Time)
 - jitsi: https://jitsi.riot.im/mathcomp_analysis
-- poll: TBD
+- poll: https://framadate.org/R9NSRv5MxQNUIi2b
 
 ## Topics for the next meeting (please edit)
 

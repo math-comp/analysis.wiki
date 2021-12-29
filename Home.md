@@ -15,6 +15,7 @@ Date: between January 17 and 21 at 14:00-15:00 (Paris Time)
 ## Topics for the next meeting (please edit)
 
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2021-12-16-Meeting)
+- [PR 343](https://github.com/math-comp/analysis/pull/343) (replace Grab with Unshelve)
 
 ## Recurring topics
 

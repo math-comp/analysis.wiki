@@ -14,8 +14,10 @@ Date: January, 20 (Thu) at 14:00-15:00 (Paris Time)
 ## Topics for the next meeting (please edit)
 
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2021-12-16-Meeting)
-- [PR 343](https://github.com/math-comp/analysis/pull/343) (replace Grab with Unshelve)
-  + drop support for Coq 8.11 and 8.12?
+- [issue 503](https://github.com/math-comp/analysis/issues/503)
+- Announcements:
+  + from now, use `Unshelve` instead of `Grab`
+  + support for Coq 8.11 and 8.12 dropped
 
 ## Recurring topics
 

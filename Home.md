@@ -21,7 +21,7 @@ Date: January, 20 (Thu) at 14:00-15:00 (Paris Time)
   + document boolp ([issue 507](https://github.com/math-comp/analysis/issues/507))
 - Announcements:
   + from now, use `Unshelve` instead of `Grab`
-  + support for Coq 8.11 and 8.12 dropped
+  + support for Coq 8.11 and 8.12 dropped, support for Coq 8.15 added
 - PRs:
   + merge [PR 474](https://github.com/math-comp/analysis/pull/474)?
 

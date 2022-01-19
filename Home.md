@@ -23,7 +23,8 @@ Date: January, 20 (Thu) at 14:00-15:00 (Paris Time)
   + from now, use `Unshelve` instead of `Grab`
   + support for Coq 8.11 and 8.12 dropped, support for Coq 8.15 added
 - PRs:
-  + merge [PR 474](https://github.com/math-comp/analysis/pull/474)?
+  + merge [PR 474](https://github.com/math-comp/analysis/pull/474)? (Hausdorff product)
+  + merge [PR 517](https://github.com/math-comp/analysis/pull/517)? (unicode symbols for company-coq)
 
 ## Recurring topics
 

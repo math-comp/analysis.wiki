@@ -33,7 +33,9 @@ Date: January, 20 (Thu) at 14:00-15:00 (Paris Time)
     (see [PR 458](https://github.com/math-comp/analysis/pull/458))
 - PRs:
   + merge [PR 474](https://github.com/math-comp/analysis/pull/474)? (Hausdorff product)
-  + merge [PR 514](https://github.com/math-comp/analysis/pull/514)? (about ereal)
+  + about `ereal.v`:
+    * merge [PR 514](https://github.com/math-comp/analysis/pull/514)?
+    * merge [508](https://github.com/math-comp/analysis/pull/508)?
   + merge [PR 517](https://github.com/math-comp/analysis/pull/517)? (unicode symbols for company-coq)
 
 ## Recurring topics

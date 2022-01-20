@@ -43,6 +43,9 @@ Date: January, 20 (Thu) at 14:00-15:00 (Paris Time)
     * merge [PR 514](https://github.com/math-comp/analysis/pull/514)?
     * merge [508](https://github.com/math-comp/analysis/pull/508)?
   + merge [PR 517](https://github.com/math-comp/analysis/pull/517)? (unicode symbols for company-coq)
+  + merge [PR 489](https://github.com/math-comp/analysis/pull/489)? (sup with supremums)
+    * though the cleaning of the theory of sup/inf and ereal_sup/ereal_inf is not completed,
+      can we merge and issue to reboot later, since it is already an improvement?
 
 ## Recurring topics
 

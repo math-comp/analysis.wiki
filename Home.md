@@ -36,6 +36,7 @@ Date: January, 20 (Thu) at 14:00-15:00 (Paris Time)
   + improvements:
     * [PR 511](https://github.com/math-comp/analysis/pull/511) (posnum)
     * [PR 492](https://github.com/math-comp/analysis/pull/492) (functions and cardinality)
+  + [PR 487](https://github.com/math-comp/analysis/pull/487) (replacing strict inequalities)
 - PRs to merge:
   + merge [PR 474](https://github.com/math-comp/analysis/pull/474)? (Hausdorff product)
   + about `ereal.v`:

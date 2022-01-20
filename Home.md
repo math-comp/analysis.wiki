@@ -15,14 +15,16 @@ Date: January, 20 (Thu) at 14:00-15:00 (Paris Time)
 
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2021-12-16-Meeting)
 - about documentation
-  + addressing old comments as part of a documentation effort:
+  + we tentatively generated html document with math-comp tools (https://math-comp.github.io/analysis/htmldoc_0_3_12/)
+  + as a first step towards cleaning, address old comments:
     * [issue 503](https://github.com/math-comp/analysis/issues/503)
     * ~~[issue 515](https://github.com/math-comp/analysis/issues/515)~~
     * [issue 521](https://github.com/math-comp/analysis/issues/521)
     * [issue 522](https://github.com/math-comp/analysis/issues/522)
     * [issue 523](https://github.com/math-comp/analysis/issues/523)
     * [PR 524](https://github.com/math-comp/analysis/pull/524)
-  + document boolp ([issue 507](https://github.com/math-comp/analysis/issues/507))
+  + file to better document? 
+    * boolp ([issue 507](https://github.com/math-comp/analysis/issues/507))
 - Announcements:
   + from now, use `Unshelve` instead of `Grab`
   + support for Coq 8.11 and 8.12 dropped, support for Coq 8.15 added

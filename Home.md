@@ -21,6 +21,7 @@ Date: January, 20 (Thu) at 14:00-15:00 (Paris Time)
     * [issue 521](https://github.com/math-comp/analysis/issues/521)
     * [issue 522](https://github.com/math-comp/analysis/issues/522)
     * [issue 523](https://github.com/math-comp/analysis/issues/523)
+    * [PR 524](https://github.com/math-comp/analysis/pull/524)
   + document boolp ([issue 507](https://github.com/math-comp/analysis/issues/507))
 - Announcements:
   + from now, use `Unshelve` instead of `Grab`

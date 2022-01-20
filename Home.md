@@ -17,7 +17,7 @@ Date: January, 20 (Thu) at 14:00-15:00 (Paris Time)
 - about documentation
   + addressing old comments as part of a documentation effort:
     * [issue 503](https://github.com/math-comp/analysis/issues/503)
-    * [issue 515](https://github.com/math-comp/analysis/issues/515)
+    * ~~[issue 515](https://github.com/math-comp/analysis/issues/515)~~
   + document boolp ([issue 507](https://github.com/math-comp/analysis/issues/507))
 - Announcements:
   + from now, use `Unshelve` instead of `Grab`

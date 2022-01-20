@@ -31,8 +31,12 @@ Date: January, 20 (Thu) at 14:00-15:00 (Paris Time)
   + [Wiki entry](https://github.com/math-comp/analysis/wiki/How-to-document) about documentation format
   + Later we can try out [alectryon](https://github.com/cpitclaudel/alectryon)
     (see [PR 458](https://github.com/math-comp/analysis/pull/458))
-- PRs:
-  + discuss [505](https://github.com/math-comp/analysis/pull/505) (fix boundary conditions) ([issue 408](https://github.com/math-comp/analysis/issues/408))
+- PRs in progress:
+  + [PR 505](https://github.com/math-comp/analysis/pull/505) (fix boundary conditions) ([issue 408](https://github.com/math-comp/analysis/issues/408))
+  + improvements:
+    * [PR 511](https://github.com/math-comp/analysis/pull/511) (posnum)
+    * [PR 492](https://github.com/math-comp/analysis/pull/492) (functions and cardinality)
+- PRs to merge:
   + merge [PR 474](https://github.com/math-comp/analysis/pull/474)? (Hausdorff product)
   + about `ereal.v`:
     * merge [PR 514](https://github.com/math-comp/analysis/pull/514)?

@@ -14,6 +14,9 @@ Date: January, 20 (Thu) at 14:00-15:00 (Paris Time)
 ## Topics for the next meeting (please edit)
 
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2021-12-16-Meeting)
+- Announcements:
+  + from now, use `Unshelve` instead of `Grab`
+  + support for Coq 8.11 and 8.12 dropped, support for Coq 8.15 added
 - about documentation
   + we tentatively generated html document with math-comp tools (https://math-comp.github.io/analysis/htmldoc_0_3_12/)
   + as a first step towards cleaning, address old comments:
@@ -25,9 +28,9 @@ Date: January, 20 (Thu) at 14:00-15:00 (Paris Time)
     * [PR 524](https://github.com/math-comp/analysis/pull/524)
   + file to better document? 
     * boolp ([issue 507](https://github.com/math-comp/analysis/issues/507))
-- Announcements:
-  + from now, use `Unshelve` instead of `Grab`
-  + support for Coq 8.11 and 8.12 dropped, support for Coq 8.15 added
+  + [Wiki entry](https://github.com/math-comp/analysis/wiki/How-to-document) about documentation format
+  + Later we can try out [alectryon](https://github.com/cpitclaudel/alectryon)
+    (see [PR 458](https://github.com/math-comp/analysis/pull/458))
 - PRs:
   + merge [PR 474](https://github.com/math-comp/analysis/pull/474)? (Hausdorff product)
   + merge [PR 517](https://github.com/math-comp/analysis/pull/517)? (unicode symbols for company-coq)

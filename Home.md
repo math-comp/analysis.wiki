@@ -32,6 +32,7 @@ Date: January, 20 (Thu) at 14:00-15:00 (Paris Time)
   + Later we can try out [alectryon](https://github.com/cpitclaudel/alectryon)
     (see [PR 458](https://github.com/math-comp/analysis/pull/458))
 - PRs:
+  + discuss [505](https://github.com/math-comp/analysis/pull/505) (fix boundary conditions?)
   + merge [PR 474](https://github.com/math-comp/analysis/pull/474)? (Hausdorff product)
   + about `ereal.v`:
     * merge [PR 514](https://github.com/math-comp/analysis/pull/514)?

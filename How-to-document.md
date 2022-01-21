@@ -20,15 +20,16 @@ Hints:
 - comments are expected to be 80 characters wide in general
 - typical header:
 ```
-(*******************************)
-(*        centeredtitle        *)
-(*                             *)
-(* some introductory text      *)
-(*                             *)
-(* * sectionname:              *)
-(*   definition == explanation *)
-(*   blah := definition        *)
-(*******************************)
+(*********************************)
+(*        centeredtitle          *)
+(*                               *)
+(* some introductory text        *)
+(*                               *)
+(* * sectionname:                *)
+(*   definition == explanation   *)
+(*     notation == explanation   *)
+(*         blah := for shortcuts *)
+(*********************************)
 ```
 - section names can also appear within the file
 ```

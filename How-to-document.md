@@ -1,13 +1,14 @@
 # Tentative summary of the math-comp/coqdoc documentation format
 
 The purpose of this wiki entry is to summarize how to document Coq
-scripts so they render ok with the math-comp/coqdoc tool.
+scripts so they render ok with the math-comp/coqdoc tool
+(at some point, this wiki entry should make its way to math-comp).
 
 math-comp provides a script that does in particular some `sed` processing
 before calling `coqdoc` that gives result like this [this one](https://math-comp.github.io/htmldoc_1_14_0/mathcomp.ssreflect.seq.html).
 
 The mathcomp scripts can be used with mathcomp-analysis
-([caveat](https://github.com/math-comp/analysis/blob/master/Makefile.common#L101-L126)),
+([modulo](https://github.com/math-comp/analysis/blob/master/Makefile.common#L101-L126) a bug as of 2022-01-20),
 see the [result](https://math-comp.github.io/analysis/htmldoc_0_3_12/) for version 0.3.12.
 
 Hints:

@@ -16,6 +16,7 @@ Date: TBD (end of February at 14:00-15:00 (Paris Time))
 
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2022-01-20-Meeting)
 - [issue 498](https://github.com/math-comp/analysis/issues/498) (wish list?)
+- [issue 456](https://github.com/math-comp/analysis/issues/456) (conflict fct_ringType/Morpshim)
 
 ## Recurring topics
 

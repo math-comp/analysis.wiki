@@ -10,7 +10,7 @@
 ## Next meeting
 
 Date: between 2022-02-21 and 2022-02-28 at 14:00-15:00 (Paris Time)
-- [poll](https://framadate.org/R9NSRv5MxQNUIi2b)
+- [poll](https://framadate.org/RITuiMiIjHJ9ke8g)
 - [mathcomp_analysis jitsi](https://jitsi.riot.im/mathcomp_analysis)
 
 ## Topics for the next meeting (please edit)

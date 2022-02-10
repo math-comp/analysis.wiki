@@ -19,6 +19,9 @@ Date: between 2022-02-21 and 2022-02-28 at 14:00-15:00 (Paris Time)
 - [issue 498](https://github.com/math-comp/analysis/issues/498) (wish list?)
 - [issue 456](https://github.com/math-comp/analysis/issues/456) (conflict fct_ringType/Morpshim)
 - new PR: [Tvs and duality theory](https://github.com/math-comp/analysis/pull/539)
+- points to discuss in [#511](https://github.com/math-comp/analysis/pull/511)
+  * should notations such as `%:pos` and `%:nng` be in `ring_scope`? (that would allow for similar notations in `ereal_scope` in ereal.v)
+  * discuss construction of orderType on signs (c.f., commented Section Order)
 
 ## Recurring topics
 

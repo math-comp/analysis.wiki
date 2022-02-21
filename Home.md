@@ -22,6 +22,7 @@ Date: 2022-02-24 Thu at 14:00-15:00 (Paris Time)
 - points to discuss in [#511](https://github.com/math-comp/analysis/pull/511)
   * should notations such as `%:pos` and `%:nng` be in `ring_scope`? (that would allow for similar notations in `ereal_scope` in ereal.v)
   * discuss construction of orderType on signs (c.f., commented Section Order)
+- separate boolp and classical_sets (as discussed in https://coq.zulipchat.com/#narrow/stream/237666-math-comp-analysis/topic/boolp)
 
 ## Recurring topics
 

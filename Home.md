@@ -25,6 +25,13 @@ Date: 2022-02-24 Thu at 14:00-15:00 (Paris Time)
 - separate boolp and classical_sets (as discussed in https://coq.zulipchat.com/#narrow/stream/237666-math-comp-analysis/topic/boolp)
 - progress report about Arzela?
   + wip [PR 545](https://github.com/math-comp/analysis/pull/545) and merged [PR 527](https://github.com/math-comp/analysis/pull/527)
+- plan to merge [PR 371](https://github.com/math-comp/analysis/pull/371) (Lebesgue measure and integral)?
+  + and then plan to merge [PR 543](https://github.com/math-comp/analysis/pull/543) (simplify `set_interval.v`)?
+  + to be followed by [PR 541](https://github.com/math-comp/analysis/pull/541) (displays for measurables)?
+  + which closes [draft PR 492](https://github.com/math-comp/analysis/pull/492) (functions and cardinality)
+    and closes [PR 435](https://github.com/math-comp/analysis/pull/435) (rat is countable)?
+    * which closes [draft PR 83](https://github.com/math-comp/analysis/pull/83) (WIP: Rewriting countability and finiteness)?
+  + which leads to the release of 0.4?
 
 ## Recurring topics
 

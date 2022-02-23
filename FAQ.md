@@ -3,7 +3,7 @@
 **Q: How to use MathComp-Analysis' Boolean operators with the real numbers of the Coq standard library?**
 
 **A:** The following script provides an example but this "feature" is untested:
-```
+```coq
 From Coq Require Import Reals.
 
 From mathcomp Require Import all_ssreflect.

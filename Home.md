@@ -36,6 +36,10 @@ Date: 2022-02-24 Thu at 14:00-15:00 (Paris Time)
   + [PR 546](https://github.com/math-comp/analysis/pull/546)
   + [PR 535](https://github.com/math-comp/analysis/pull/535) (approved)
 - Do you have generic lemmas about complex that could make their way to real-closed?
+  + Maybe from [PR 1921](https://github.com/math-comp/analysis/pull/192/files) (holomorphy) ?
+- stalled, input appreciated if any:
+  + https://github.com/math-comp/analysis/pull/487
+  + https://github.com/math-comp/analysis/pull/489
 
 ## Recurring topics
 

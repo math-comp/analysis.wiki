@@ -32,6 +32,9 @@ Date: 2022-02-24 Thu at 14:00-15:00 (Paris Time)
     and closes [PR 435](https://github.com/math-comp/analysis/pull/435) (rat is countable)?
     * which closes [draft PR 83](https://github.com/math-comp/analysis/pull/83) (WIP: Rewriting countability and finiteness)?
   + which leads to the release of 0.4?
+- additions to `ereal.v`:
+  + [PR 546](https://github.com/math-comp/analysis/pull/546)
+  + [PR 535](https://github.com/math-comp/analysis/pull/535) (approved)
 
 ## Recurring topics
 

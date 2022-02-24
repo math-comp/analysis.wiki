@@ -9,37 +9,13 @@
 
 ## Next meeting
 
-Date: 2022-02-24 Thu at 14:00-15:00 (Paris Time)
-- [poll](https://framadate.org/RITuiMiIjHJ9ke8g)
+Date: end of March 2022 at 14:00-15:00 (Paris Time)
+- poll TBA
 - [mathcomp_analysis jitsi](https://jitsi.riot.im/mathcomp_analysis)
 
 ## Topics for the next meeting (please edit)
 
-- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2022-01-20-Meeting)
-- [issue 498](https://github.com/math-comp/analysis/issues/498) (wish list?)
-- [issue 456](https://github.com/math-comp/analysis/issues/456) (conflict fct_ringType/Morpshim)
-- new PR: [Tvs and duality theory](https://github.com/math-comp/analysis/pull/539)
-- points to discuss in [#511](https://github.com/math-comp/analysis/pull/511)
-  * should notations such as `%:pos` and `%:nng` be in `ring_scope`? (that would allow for similar notations in `ereal_scope` in ereal.v)
-  * discuss construction of orderType on signs (c.f., commented Section Order)
-- separate boolp and classical_sets (as discussed in https://coq.zulipchat.com/#narrow/stream/237666-math-comp-analysis/topic/boolp)
-- progress report about Arzela?
-  + wip [PR 545](https://github.com/math-comp/analysis/pull/545) and merged [PR 527](https://github.com/math-comp/analysis/pull/527)
-- plan to merge [PR 371](https://github.com/math-comp/analysis/pull/371) (Lebesgue measure and integral)?
-  + and then plan to merge [PR 543](https://github.com/math-comp/analysis/pull/543) (simplify `set_interval.v`)?
-  + to be followed by [PR 541](https://github.com/math-comp/analysis/pull/541) (displays for measurables)?
-  + which closes [draft PR 492](https://github.com/math-comp/analysis/pull/492) (functions and cardinality)
-    and closes [PR 435](https://github.com/math-comp/analysis/pull/435) (rat is countable)?
-    * which closes [draft PR 83](https://github.com/math-comp/analysis/pull/83) (WIP: Rewriting countability and finiteness)?
-  + which leads to the release of 0.4?
-- additions to `ereal.v`:
-  + [PR 546](https://github.com/math-comp/analysis/pull/546)
-  + [PR 535](https://github.com/math-comp/analysis/pull/535) (approved)
-- Do you have generic lemmas about complex that could make their way to real-closed?
-  + Maybe from [PR 1921](https://github.com/math-comp/analysis/pull/192/files) (holomorphy) ?
-- stalled, input appreciated if any:
-  + https://github.com/math-comp/analysis/pull/487
-  + https://github.com/math-comp/analysis/pull/489
+- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2022-02-24-Meeting)
 
 ## Recurring topics
 
@@ -58,6 +34,7 @@ Date: 2022-02-24 Thu at 14:00-15:00 (Paris Time)
 
 ## Summary of the last meetings
 
+- [2022-02-24 Meeting](https://github.com/math-comp/analysis/wiki/2022-02-24-Meeting)
 - [2022-01-20 Meeting](https://github.com/math-comp/analysis/wiki/2022-01-20-Meeting)
 - [2021-12-16 Meeting](https://github.com/math-comp/analysis/wiki/2021-12-16-Meeting)
 - [2021-09-28 Meeting](https://github.com/math-comp/analysis/wiki/2021-09-28-Meeting)

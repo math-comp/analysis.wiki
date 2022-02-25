@@ -9,7 +9,7 @@ before calling `coqdoc` that gives result like this [this one](https://math-comp
 
 The mathcomp scripts can be used with mathcomp-analysis
 ([modulo](https://github.com/math-comp/analysis/blob/master/Makefile.common#L101-L126) a bug as of 2022-01-20),
-see the [result](https://math-comp.github.io/analysis/htmldoc_0_3_12/) for version 0.3.12.
+see the [result](https://math-comp.github.io/analysis/htmldoc_0_3_13/) for version 0.3.13.
 
 Hints:
 - the generated html pages contains:

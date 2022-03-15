@@ -9,8 +9,8 @@
 
 ## Next meeting
 
-Date: end of March 2022 at 14:00-15:00 (Paris Time)
-- poll TBA
+Date: between 2022-04-07 and 2022-04-15 at 14:00-15:00 (Paris Time)
+- [poll](https://framadate.org/olur3ZRnDqBDn2u6)
 - [mathcomp_analysis jitsi](https://jitsi.riot.im/mathcomp_analysis)
 
 ## Topics for the next meeting (please edit)

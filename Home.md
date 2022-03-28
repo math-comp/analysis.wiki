@@ -14,7 +14,8 @@ Date: 2022-04-12 at 14:00-15:00 (Paris Time)
 
 ## Topics for the next meeting (please edit)
 
-- discuss classic/analysis split OPAM packages ([#600](https://github.com/math-comp/analysis/pull/600))
+- classic/analysis split OPAM packages ([#600](https://github.com/math-comp/analysis/pull/600))
+- notation `oo`/`infty` ([#597](https://github.com/math-comp/analysis/issues/597))
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2022-02-24-Meeting)
 
 ## Recurring topics

@@ -22,6 +22,7 @@ Date: 2022-04-12 at 14:00-15:00 (Paris Time)
 - PR to merge?:
   + [#541](https://github.com/math-comp/analysis/pull/541) (displays for measures)
   + [#624](https://github.com/math-comp/analysis/pull/624) (renaming of `funennp`)
+- progress on LRA [math-comp/algebra-tactics#54](https://github.com/math-comp/algebra-tactics/pull/54) (time permitting)
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2022-02-24-Meeting)
 
 ## Recurring topics

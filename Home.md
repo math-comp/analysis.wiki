@@ -20,7 +20,12 @@ Date: 2022-04-12 at 14:00-15:00 (Paris Time)
 - external contributors can't use the `wish` tag? (see [#607](https://github.com/math-comp/analysis/issues/607))
 - new notation scheme for integrals, closer to mathcomp's ASCII
   + related minor PR: [#634](https://github.com/math-comp/analysis/pull/634)
-- is the use of `esumB` in [#628](https://github.com/math-comp/analysis/pull/628/) ok?
+- is the use of `esumB` in [#628](https://github.com/math-comp/analysis/pull/628/) (equivalence between series and integral over the counting measure) ok?
+  + based on [#598](https://github.com/math-comp/analysis/pull/598) (counting measure)
+  + assumes
+    * [#614](https://github.com/math-comp/analysis/pull/614) (improvements of `sequences.v`)
+    * [#616](https://github.com/math-comp/analysis/pull/616) (dirac measure)
+    * [#620](https://github.com/math-comp/analysis/pull/620) (sum of measures)
 - PR to merge?:
   + [#541](https://github.com/math-comp/analysis/pull/541) (displays for measures)
   + [#624](https://github.com/math-comp/analysis/pull/624) (renaming of `funennp`)

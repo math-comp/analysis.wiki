@@ -14,6 +14,7 @@ Date: 2022-04-12 at 14:00-15:00 (Paris Time)
 
 ## Topics for the next meeting (please edit)
 
+- News: we have released [0.5](https://github.com/math-comp/analysis/releases/tag/0.5.0) 20 days ago
 - classic/analysis split OPAM packages ([#600](https://github.com/math-comp/analysis/pull/600))
 - notation `oo`/`infty` ([#597](https://github.com/math-comp/analysis/issues/597))
   + this has been closed by [#615](https://github.com/math-comp/analysis/pull/615)
@@ -31,6 +32,7 @@ Date: 2022-04-12 at 14:00-15:00 (Paris Time)
   + [#624](https://github.com/math-comp/analysis/pull/624) (renaming of `funennp`)
   + [#574](https://github.com/math-comp/analysis/pull/574) (countable additivity of integral for nng functions)
     * [#632](https://github.com/math-comp/analysis/pull/632) (countable additivity for integrable functions)
+  + [#545](https://github.com/math-comp/analysis/pull/545) (Arzela main lemmas)
 - progress on LRA [math-comp/algebra-tactics#54](https://github.com/math-comp/algebra-tactics/pull/54) (time permitting)
 - consider merging [#489](https://github.com/math-comp/analysis/pull/489) (expressed sup with supremums)?
 - stalled PR:

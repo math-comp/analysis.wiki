@@ -16,6 +16,7 @@ Date: 2022-04-12 at 14:00-15:00 (Paris Time)
 
 - classic/analysis split OPAM packages ([#600](https://github.com/math-comp/analysis/pull/600))
 - notation `oo`/`infty` ([#597](https://github.com/math-comp/analysis/issues/597))
+  + this has been closed by [#615](https://github.com/math-comp/analysis/pull/615)
 - external contributors can't use the `wish` tag? (see [#607](https://github.com/math-comp/analysis/issues/607))
 - new notation scheme for integrals, closer to mathcomp's ASCII
   + related minor PR: [#634](https://github.com/math-comp/analysis/pull/634)

@@ -9,38 +9,13 @@
 
 ## Next meeting
 
-Date: 2022-04-12 at 14:00-15:00 (Paris Time)
+Date: TBD mid-may at 14:00-15:00 (Paris Time)
 - [mathcomp_analysis jitsi](https://jitsi.riot.im/mathcomp_analysis)
 
 ## Topics for the next meeting (please edit)
 
-- News: we have released [0.5](https://github.com/math-comp/analysis/releases/tag/0.5.0) 20 days ago
-  + doc updated as https://math-comp.github.io/analysis/htmldoc_0_5_0/index.html but does not display in the browser,
-    any idea why?
 - classic/analysis split OPAM packages ([#600](https://github.com/math-comp/analysis/pull/600))
-- notation `oo`/`infty` ([#597](https://github.com/math-comp/analysis/issues/597))
-  + this has been closed by [#615](https://github.com/math-comp/analysis/pull/615)
-- external contributors can't use the `wish` tag? (see [#607](https://github.com/math-comp/analysis/issues/607))
-- new notation scheme for integrals, closer to mathcomp's ASCII
-  + related minor PR: [#634](https://github.com/math-comp/analysis/pull/634)
-- is the use of `esumB` in [#628](https://github.com/math-comp/analysis/pull/628/) (equivalence between series and integral over the counting measure) ok?
-  + based on [#598](https://github.com/math-comp/analysis/pull/598) (counting measure)
-  + assumes
-    * [#614](https://github.com/math-comp/analysis/pull/614) (improvements of `sequences.v`)
-    * [#616](https://github.com/math-comp/analysis/pull/616) (dirac measure)
-    * [#620](https://github.com/math-comp/analysis/pull/620) (sum of measures)
-- PR to merge?:
-  + [#541](https://github.com/math-comp/analysis/pull/541) (displays for measures)
-  + [#624](https://github.com/math-comp/analysis/pull/624) (renaming of `funennp`)
-  + [#574](https://github.com/math-comp/analysis/pull/574) (countable additivity of integral for nng functions)
-    * [#632](https://github.com/math-comp/analysis/pull/632) (countable additivity for integrable functions)
-  + [#545](https://github.com/math-comp/analysis/pull/545) (Arzela main lemmas)
-- progress on LRA [math-comp/algebra-tactics#54](https://github.com/math-comp/algebra-tactics/pull/54) (time permitting)
-- consider merging [#489](https://github.com/math-comp/analysis/pull/489) (expressed sup with supremums)?
-- stalled PR:
-  + [#487](https://github.com/math-comp/analysis/pull/487) (change inequality in ereal_{d,}nbhs and {p,n}infty_{d,}nbhs)
-- theory of cantor sets (https://github.com/math-comp/analysis/pull/627)
-- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2022-02-24-Meeting)
+- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2022-04-12-Meeting)
 
 ## Recurring topics
 
@@ -59,6 +34,7 @@ Date: 2022-04-12 at 14:00-15:00 (Paris Time)
 
 ## Summary of the last meetings
 
+- [2022-04-12 Meeting](https://github.com/math-comp/analysis/wiki/2022-04-12-Meeting)
 - [2022-02-24 Meeting](https://github.com/math-comp/analysis/wiki/2022-02-24-Meeting)
 - [2022-01-20 Meeting](https://github.com/math-comp/analysis/wiki/2022-01-20-Meeting)
 - [2021-12-16 Meeting](https://github.com/math-comp/analysis/wiki/2021-12-16-Meeting)

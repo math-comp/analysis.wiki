@@ -23,8 +23,8 @@ Date: TBD mid-may at 14:00-15:00 (Paris Time)
   + Enrich "How to contribute" guide (https://github.com/math-comp/analysis/blob/master/CONTRIBUTING.md)
   + TODO: how to prove that something is a `nbhs`? (produce an issue)
     * TODO: produce an issue (NB: already partially addressed in the [FAQ](https://github.com/math-comp/analysis/wiki/FAQ))
-- Integration theory (see PRs [#371](https://github.com/math-comp/analysis/pull/371), [#378](https://github.com/math-comp/analysis/pull/378))
-- The merge of sequences and sums over general sets (see `csum.v` and `realsum.v`)
+- Integration theory
+- The merge of sequences and sums over general sets (see `esum.v` and `realsum.v`)
 - Simplification of the filter layer (see PRs [#300](https://github.com/math-comp/analysis/pull/300), [#282](https://github.com/math-comp/analysis/pull/282))
 - Issues related to Landau:
    + typechecking in Landau notations using `derive.v`

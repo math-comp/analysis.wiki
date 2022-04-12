@@ -39,6 +39,7 @@ Date: 2022-04-12 at 14:00-15:00 (Paris Time)
 - consider merging [#489](https://github.com/math-comp/analysis/pull/489) (expressed sup with supremums)?
 - stalled PR:
   + [#487](https://github.com/math-comp/analysis/pull/487) (change inequality in ereal_{d,}nbhs and {p,n}infty_{d,}nbhs)
+- theory of cantor sets (https://github.com/math-comp/analysis/pull/627)
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2022-02-24-Meeting)
 
 ## Recurring topics

@@ -15,7 +15,8 @@ Date: 2022-04-12 at 14:00-15:00 (Paris Time)
 ## Topics for the next meeting (please edit)
 
 - News: we have released [0.5](https://github.com/math-comp/analysis/releases/tag/0.5.0) 20 days ago
-  + doc updated as https://math-comp.github.io/analysis/htmldoc_0_5_0/index.html but does not display in the browser
+  + doc updated as https://math-comp.github.io/analysis/htmldoc_0_5_0/index.html but does not display in the browser,
+    any idea why?
 - classic/analysis split OPAM packages ([#600](https://github.com/math-comp/analysis/pull/600))
 - notation `oo`/`infty` ([#597](https://github.com/math-comp/analysis/issues/597))
   + this has been closed by [#615](https://github.com/math-comp/analysis/pull/615)

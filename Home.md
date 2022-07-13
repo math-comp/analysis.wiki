@@ -19,6 +19,7 @@ Date: TBD between 2022-07-18 and 2022-07-29 at 14:00-15:00 (Paris Time)
 - Split ereal.v in ereal.v and classical_ereal.v ([#645](https://github.com/math-comp/analysis/pull/645))
   this would allow to move ereal.v to mathcomp-algebra and use it in interval.v, simplifying it
 - FYI: coqdoc documentation still wip (https://math-comp.github.io/analysis/htmldoc_0_5_2/)
+- HB port has started (https://github.com/math-comp/analysis/pull/698)
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2022-04-12-Meeting)
 
 ## Recurring topics

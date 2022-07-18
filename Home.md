@@ -20,6 +20,7 @@ Date: TBD between 2022-07-18 and 2022-07-29 at 14:00-15:00 (Paris Time)
   this would allow to move ereal.v to mathcomp-algebra and use it in interval.v, simplifying it
 - FYI: coqdoc documentation still wip (https://math-comp.github.io/analysis/htmldoc_0_5_2/)
 - HB port has started (https://github.com/math-comp/analysis/pull/698)
+- extending `signed.v` to intervals ? (could be useful for `[0, 1)` intervals: https://github.com/math-comp/analysis/pull/678#issuecomment-1161335738)
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2022-04-12-Meeting)
 
 ## Recurring topics

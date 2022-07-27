@@ -37,6 +37,7 @@ Date: 2022-07-27 at 14:00-15:00 (Paris Time)
   + issue about nix: https://github.com/math-comp/analysis/issues/699
 - PR triaging:
   + about `iter`: [PR #690](https://github.com/math-comp/analysis/pull/690)
+  + might need attention: [PR #674](https://github.com/math-comp/analysis/pull/674)
   + about measure theory:
     * merge [PR #706](https://github.com/math-comp/analysis/pull/706)?
     * merge [PR #705](https://github.com/math-comp/analysis/pull/705)?

@@ -22,6 +22,7 @@ Date: 2022-07-27 at 14:00-15:00 (Paris Time)
 - extending `signed.v` to intervals ? (could be useful for `[0, 1)` intervals: https://github.com/math-comp/analysis/pull/678#issuecomment-1161335738)
   + what about this approach to "reals into `[0, 1]`": https://github.com/affeldt-aist/infotheo/blob/master/lib/Reals_ext.v#L389-L535
     more ad hoc but proved useful in previous work
+  + we would like to introduce it in mathcomp-analysis to define for example distributions
 - issue about nix: https://github.com/math-comp/analysis/issues/699
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2022-04-12-Meeting)
 

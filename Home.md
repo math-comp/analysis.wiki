@@ -9,43 +9,13 @@
 
 ## Next meeting
 
-Date: 2022-07-27 at 14:00-15:00 (Paris Time)
+Date: TBD 2022-09-?? at 14:00-15:00 (Paris Time)
+- poll
 - [mathcomp_analysis jitsi](https://jitsi.riot.im/mathcomp_analysis)
 
 ## Topics for the next meeting (please edit)
 
-- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2022-04-12-Meeting)
-- splitting of ereal.v and of analysis: decide a schedule
-  + classic/analysis split OPAM packages ([#600](https://github.com/math-comp/analysis/pull/600))
-  + Split ereal.v in ereal.v and classical_ereal.v ([#645](https://github.com/math-comp/analysis/pull/645))
-    this would allow to move ereal.v to mathcomp-algebra and use it in interval.v, simplifying it
-- HB port has started [PR #698](https://github.com/math-comp/analysis/pull/698)
-  + following the recent completion of the port of mathcomp to HB [PR #733](https://github.com/math-comp/math-comp/pull/733)
-- FYI: coqdoc documentation still wip
-  + see the current result here: https://math-comp.github.io/analysis/htmldoc_0_5_2/
-  + reminder: [how to document](https://github.com/math-comp/analysis/wiki/How-to-document)
-  + NB: the HB port will trigger documentation changes
-- discussion: type of reals within an interval 
-  + extending `signed.v` to intervals ?
-    * (could be useful for `[0, 1)` intervals: https://github.com/math-comp/analysis/pull/678#issuecomment-1161335738)
-  + what about this approach to "reals into `[0, 1]`":
-    * [link in infotheo](https://github.com/affeldt-aist/infotheo/blob/master/lib/Reals_ext.v#L389-L535)
-    * proved useful in previous work
-    * we would like to introduce it in mathcomp-analysis to define, e.g., Bernoulli distributions
-  + application to Banach fixpoint theorem? [PR #678](https://github.com/math-comp/analysis/pull/678)
-- issue triaging:
-  + issue about nix: https://github.com/math-comp/analysis/issues/699
-- PR triaging:
-  + about `iter`: [PR #690](https://github.com/math-comp/analysis/pull/690)
-  + might need attention: [PR #674](https://github.com/math-comp/analysis/pull/674)
-  + about measure theory:
-    * merge [PR #706](https://github.com/math-comp/analysis/pull/706)?
-    * merge [PR #705](https://github.com/math-comp/analysis/pull/705)?
-    * merge [PR $636](https://github.com/math-comp/analysis/pull/636)?
-    * status of [PR #672](https://github.com/math-comp/analysis/pull/672)?
-    * fyi: Lebesgue-Stieljes measure [PR #677](https://github.com/math-comp/analysis/pull/677) to take the place of the Lebesgue measure
-    * fyi: basics of probability is now axiom free [PR #516](https://github.com/math-comp/analysis/pull/516) but still needs work
-  + still pending: [PR #487](https://github.com/math-comp/analysis/pull/487)
+- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2022-07-27-Meeting)
 
 ## Recurring topics
 
@@ -64,6 +34,7 @@ Date: 2022-07-27 at 14:00-15:00 (Paris Time)
 
 ## Summary of the last meetings
 
+- [2022-07-27 Meeting](https://github.com/math-comp/analysis/wiki/2022-07-27-Meeting)
 - [2022-04-12 Meeting](https://github.com/math-comp/analysis/wiki/2022-04-12-Meeting)
 - [2022-02-24 Meeting](https://github.com/math-comp/analysis/wiki/2022-02-24-Meeting)
 - [2022-01-20 Meeting](https://github.com/math-comp/analysis/wiki/2022-01-20-Meeting)

@@ -14,6 +14,7 @@ Date: 2022-07-27 at 14:00-15:00 (Paris Time)
 
 ## Topics for the next meeting (please edit)
 
+- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2022-04-12-Meeting)
 - splitting of ereal.v and of analysis: decide a schedule
   + classic/analysis split OPAM packages ([#600](https://github.com/math-comp/analysis/pull/600))
   + Split ereal.v in ereal.v and classical_ereal.v ([#645](https://github.com/math-comp/analysis/pull/645))
@@ -31,8 +32,10 @@ Date: 2022-07-27 at 14:00-15:00 (Paris Time)
     * [link in infotheo](https://github.com/affeldt-aist/infotheo/blob/master/lib/Reals_ext.v#L389-L535)
     * proved useful in previous work
     * we would like to introduce it in mathcomp-analysis to define, e.g., Bernoulli distributions
-- issue about nix: https://github.com/math-comp/analysis/issues/699
-- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2022-04-12-Meeting)
+- issue triaging:
+  + issue about nix: https://github.com/math-comp/analysis/issues/699
+- PR triaging:
+  + about measure theory: [PR #706](https://github.com/math-comp/analysis/pull/706), [PR #705](https://github.com/math-comp/analysis/pull/705)
 
 ## Recurring topics
 

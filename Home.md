@@ -32,6 +32,7 @@ Date: 2022-07-27 at 14:00-15:00 (Paris Time)
     * [link in infotheo](https://github.com/affeldt-aist/infotheo/blob/master/lib/Reals_ext.v#L389-L535)
     * proved useful in previous work
     * we would like to introduce it in mathcomp-analysis to define, e.g., Bernoulli distributions
+  + application to Banach fixpoint theorem? [PR #678](https://github.com/math-comp/analysis/pull/678)
 - issue triaging:
   + issue about nix: https://github.com/math-comp/analysis/issues/699
 - PR triaging:

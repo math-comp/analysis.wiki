@@ -14,10 +14,14 @@ Date: 2022-07-27 at 14:00-15:00 (Paris Time)
 
 ## Topics for the next meeting (please edit)
 
-- classic/analysis split OPAM packages ([#600](https://github.com/math-comp/analysis/pull/600))
-- Split ereal.v in ereal.v and classical_ereal.v ([#645](https://github.com/math-comp/analysis/pull/645))
-  this would allow to move ereal.v to mathcomp-algebra and use it in interval.v, simplifying it
-- FYI: coqdoc documentation still wip (https://math-comp.github.io/analysis/htmldoc_0_5_2/)
+- splitting of ereal.v and of analysis: decide a schedule
+  + classic/analysis split OPAM packages ([#600](https://github.com/math-comp/analysis/pull/600))
+  + Split ereal.v in ereal.v and classical_ereal.v ([#645](https://github.com/math-comp/analysis/pull/645))
+    this would allow to move ereal.v to mathcomp-algebra and use it in interval.v, simplifying it
+- FYI: coqdoc documentation still wip
+  + see the current result here: https://math-comp.github.io/analysis/htmldoc_0_5_2/
+  + reminder: [how to document](https://github.com/math-comp/analysis/wiki/How-to-document)
+  + NB: the HB port will trigger documentation changes
 - HB port has started (https://github.com/math-comp/analysis/pull/698)
 - extending `signed.v` to intervals ? (could be useful for `[0, 1)` intervals: https://github.com/math-comp/analysis/pull/678#issuecomment-1161335738)
   + what about this approach to "reals into `[0, 1]`": https://github.com/affeldt-aist/infotheo/blob/master/lib/Reals_ext.v#L389-L535

@@ -41,6 +41,7 @@ Date: 2022-07-27 at 14:00-15:00 (Paris Time)
     * merge [PR #706](https://github.com/math-comp/analysis/pull/706)?
     * merge [PR #705](https://github.com/math-comp/analysis/pull/705)?
     * fyi: Lebesgue-Stieljes measure [PR #677](https://github.com/math-comp/analysis/pull/677) to take the place of the Lebesgue measure
+    * fyi: basics of probability is now axiom free [PR #516](https://github.com/math-comp/analysis/pull/516) but still needs work
     * status of [PR #672](https://github.com/math-comp/analysis/pull/672)
 
 ## Recurring topics

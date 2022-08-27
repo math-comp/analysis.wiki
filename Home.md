@@ -9,8 +9,8 @@
 
 ## Next meeting
 
-Date: TBD 2022-09-?? at 14:00-15:00 (Paris Time)
-- poll
+Date: TBD between 2022-09-12 and 2022-09-23 at 14:00-15:00 (Paris Time)
+- [poll](https://framadate.org/v1trbyKO9j4Gr3iq)
 - [mathcomp_analysis jitsi](https://jitsi.riot.im/mathcomp_analysis)
 
 ## Topics for the next meeting (please edit)
@@ -23,7 +23,6 @@ Date: TBD 2022-09-?? at 14:00-15:00 (Paris Time)
   + Enrich "How to contribute" guide (https://github.com/math-comp/analysis/blob/master/CONTRIBUTING.md)
   + TODO: how to prove that something is a `nbhs`? (produce an issue)
     * TODO: produce an issue (NB: already partially addressed in the [FAQ](https://github.com/math-comp/analysis/wiki/FAQ))
-- Integration theory
 - The merge of sequences and sums over general sets (see `esum.v` and `realsum.v`)
 - Simplification of the filter layer (see PRs [#300](https://github.com/math-comp/analysis/pull/300), [#282](https://github.com/math-comp/analysis/pull/282))
 - Issues related to Landau:

@@ -16,6 +16,8 @@ Date: TBD between 2022-09-12 and 2022-09-23 at 14:00-15:00 (Paris Time)
 ## Topics for the next meeting (please edit)
 
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2022-07-27-Meeting)
+- port to HB [#698](https://github.com/math-comp/analysis/pull/698)
+- split packages classical [#600](https://github.com/math-comp/analysis/pull/600) (this seems mostly ready, just waiting to happen)
 
 ## Recurring topics
 

@@ -9,23 +9,22 @@
 
 ## Next meeting
 
-Date: 2022-09-22 at 14:00-15:00 (Paris Time)
+Date: TBD end of October? at 14:00-15:00 (Paris Time)
 - [mathcomp_analysis jitsi](https://jitsi.riot.im/mathcomp_analysis)
 
 ## Topics for the next meeting (please edit)
 
-- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2022-07-27-Meeting)
-- port to HB [#698](https://github.com/math-comp/analysis/pull/698)
-- split packages classical [#600](https://github.com/math-comp/analysis/pull/600) (this seems mostly ready, just waiting to happen)
+- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2022-09-22-Meeting)
 
 ## Recurring topics
 
 - Documentation:
   + Enrich "How to contribute" guide (https://github.com/math-comp/analysis/blob/master/CONTRIBUTING.md)
+- The merge of sequences and sums over general sets (see `esum.v` and `realsum.v`)
+- Older issues that might be impacted by the on-going port to Hiearchy-buider:
   + TODO: how to prove that something is a `nbhs`? (produce an issue)
     * TODO: produce an issue (NB: already partially addressed in the [FAQ](https://github.com/math-comp/analysis/wiki/FAQ))
-- The merge of sequences and sums over general sets (see `esum.v` and `realsum.v`)
-- Simplification of the filter layer (see PRs [#300](https://github.com/math-comp/analysis/pull/300), [#282](https://github.com/math-comp/analysis/pull/282))
+  + Simplification of the filter layer (see PRs [#300](https://github.com/math-comp/analysis/pull/300), [#282](https://github.com/math-comp/analysis/pull/282))
 - Issues related to Landau:
    + typechecking in Landau notations using `derive.v`
     * issue [#103](https://github.com/math-comp/analysis/issues/103) (Rework landau's documentation and naming convention)
@@ -34,6 +33,7 @@ Date: 2022-09-22 at 14:00-15:00 (Paris Time)
 
 ## Summary of the last meetings
 
+- [2022-09-22 Meeting](https://github.com/math-comp/analysis/wiki/2022-09-22-Meeting)
 - [2022-07-27 Meeting](https://github.com/math-comp/analysis/wiki/2022-07-27-Meeting)
 - [2022-04-12 Meeting](https://github.com/math-comp/analysis/wiki/2022-04-12-Meeting)
 - [2022-02-24 Meeting](https://github.com/math-comp/analysis/wiki/2022-02-24-Meeting)

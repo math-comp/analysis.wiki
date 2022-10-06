@@ -15,6 +15,7 @@ Date: TBD end of October? at 14:00-15:00 (Paris Time)
 ## Topics for the next meeting (please edit)
 
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2022-09-22-Meeting)
+- licensing (see MathComp)
 
 ## Recurring topics
 

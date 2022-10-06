@@ -64,6 +64,6 @@ Date: TBD end of October? at 14:00-15:00 (Paris Time)
 - [2019-05-14]
 - [2019-05-09]
 - [2019-03-26 Meeting](https://github.com/math-comp/analysis/wiki/2019-03-26-Meeting)
-- [2019-02-27 Meeting](https://github.com/math-comp/analysis/wiki/2019-02-27-Meeting)
+- [2019-02-27] (minutes lost?)
 - [2018-12-12 Meeting](https://github.com/math-comp/analysis/wiki/2018-12-12-Meeting)
 - [2018-11-08 Meeting](https://github.com/math-comp/analysis/wiki/2018-11-08-Meeting)

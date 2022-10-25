@@ -9,7 +9,8 @@
 
 ## Next meeting
 
-Date: TBD end of October? at 14:00-15:00 (Paris Time)
+Date: TBD (between 2022-11-07 and 2022-11-28) at 14:00-15:00 (Paris Time)
+- [poll](https://framadate.org/E63MJ1i8tbzGOwGt)
 - [mathcomp_analysis jitsi](https://jitsi.riot.im/mathcomp_analysis)
 
 ## Topics for the next meeting (please edit)

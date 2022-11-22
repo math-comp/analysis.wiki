@@ -16,12 +16,19 @@ Date: 2022-11-22 at 14:00-15:00 (Paris Time)
 
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2022-09-22-Meeting)
 
-- licensing (see MathComp)
+- One goal of this meeting: the release of MathComp-Analysis 0.6
 
 - PR triaging:
   + integral of constant and generalization of `le_integral_abse` [PR 781](https://github.com/math-comp/analysis/pull/781)
     * duplicated by [PR 802](https://github.com/math-comp/analysis/pull/802) ?
 
+- Easy PRs:
+  + fix generated sigma-algebras of extended real numbers [PR 793](https://github.com/math-comp/analysis/pull/793)
+  + fix deprecated declarations [PR 798](https://github.com/math-comp/analysis/pull/798)
+    * conversation over?
+  + add a lemma to `classical_sets.v` [PR 791](https://github.com/math-comp/analysis/pull/791)
+
+- re-licensing to MIT following MathComp? (see https://github.com/math-comp/math-comp/wiki/Minutes-October-5-2022)
 
 ## Recurring topics
 

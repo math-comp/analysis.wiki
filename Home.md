@@ -16,8 +16,6 @@ Date: 2022-11-22 at 14:00-15:00 (Paris Time)
 
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2022-09-22-Meeting)
 
-- One goal of this meeting: the release of MathComp-Analysis 0.6
-
 - PR triaging:
   + Product embedding [PR 768](https://github.com/math-comp/analysis/pull/768)
     * question about displays for the `open` predicate (see https://github.com/zstone1/analysis/pull/2/commits/0e639029ceb6ce6a6bcdf7cafd05f55c577c47a7)
@@ -30,6 +28,9 @@ Date: 2022-11-22 at 14:00-15:00 (Paris Time)
   + fix generated sigma-algebras of extended real numbers [PR 793](https://github.com/math-comp/analysis/pull/793)
   + fix deprecated declarations [PR 798](https://github.com/math-comp/analysis/pull/798)
     * conversation over?
+
+- One goal of this meeting: the release of MathComp-Analysis 0.6
+  + [milestone](https://github.com/math-comp/analysis/milestone/20)
 
 - RFC:
   + in a previous meeting [2022-02-24] we concluded that the complex exponential is better defined as a power series

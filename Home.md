@@ -19,6 +19,7 @@ Date: 2022-11-22 at 14:00-15:00 (Paris Time)
 - One goal of this meeting: the release of MathComp-Analysis 0.6
 
 - PR triaging:
+  + second countable, clopen [PR 797](https://github.com/math-comp/analysis/pull/797)
   + integral of constant and generalization of `le_integral_abse` [PR 781](https://github.com/math-comp/analysis/pull/781)
     * duplicated by [PR 802](https://github.com/math-comp/analysis/pull/802) ?
 

@@ -19,8 +19,10 @@ Date: 2022-11-22 at 14:00-15:00 (Paris Time)
 - One goal of this meeting: the release of MathComp-Analysis 0.6
 
 - PR triaging:
-  + second countable, clopen [PR 797](https://github.com/math-comp/analysis/pull/797)
+  + Product embedding [PR 768](https://github.com/math-comp/analysis/pull/768)
+    * question about displays for the `open` predicate (see https://github.com/zstone1/analysis/pull/2/commits/0e639029ceb6ce6a6bcdf7cafd05f55c577c47a7)
   + integral of constant and generalization of `le_integral_abse` [PR 781](https://github.com/math-comp/analysis/pull/781)
+  + second countable, clopen [PR 797](https://github.com/math-comp/analysis/pull/797)
 
 - Easy PRs:
   + naming, following discussion of an issue, [PR 767](https://github.com/math-comp/analysis/pull/767)

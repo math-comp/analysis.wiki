@@ -9,38 +9,12 @@
 
 ## Next meeting
 
-Date: 2022-11-22 at 14:00-15:00 (Paris Time)
+Date: TBD 2022-12-XX? at 14:00-15:00 (Paris Time)
 - [mathcomp_analysis jitsi](https://jitsi.riot.im/mathcomp_analysis)
 
 ## Topics for the next meeting (please edit)
 
-- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2022-09-22-Meeting)
-
-- PR triaging:
-  + Product embedding [PR 768](https://github.com/math-comp/analysis/pull/768)
-    * question about displays for the `open` predicate (see https://github.com/zstone1/analysis/pull/2/commits/0e639029ceb6ce6a6bcdf7cafd05f55c577c47a7)
-  + integral of constant and generalization of `le_integral_abse` [PR 781](https://github.com/math-comp/analysis/pull/781)
-  + second countable, clopen [PR 797](https://github.com/math-comp/analysis/pull/797)
-
-- Easy PRs:
-  + naming, following discussion of an issue, [PR 767](https://github.com/math-comp/analysis/pull/767)
-  + add a lemma to `classical_sets.v` [PR 791](https://github.com/math-comp/analysis/pull/791)
-  + fix generated sigma-algebras of extended real numbers [PR 793](https://github.com/math-comp/analysis/pull/793)
-  + fix deprecated declarations [PR 798](https://github.com/math-comp/analysis/pull/798)
-    * conversation over?
-
-- One goal of this meeting: the release of MathComp-Analysis 0.6
-  + [milestone](https://github.com/math-comp/analysis/milestone/20)
-
-- RFC:
-  + in a previous meeting [2022-02-24] we concluded that the complex exponential is better defined as a power series
-    [PR 770](https://github.com/math-comp/analysis/pull/770) does so and prove `exp x%:C = (expR x)%:C`
-    it requires undesirable type constraints (`: complex_ringType _`)
-    how to tackle expD?
-
-- progress report about measure theory?
-
-- re-licensing to MIT following MathComp? (see https://github.com/math-comp/math-comp/wiki/Minutes-October-5-2022)
+- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2022-11-22-Meeting)
 
 ## Recurring topics
 
@@ -59,6 +33,7 @@ Date: 2022-11-22 at 14:00-15:00 (Paris Time)
 
 ## Summary of the last meetings
 
+- [2022-11-22 Meeting](https://github.com/math-comp/analysis/wiki/2022-11-22-Meeting)
 - [2022-09-22 Meeting](https://github.com/math-comp/analysis/wiki/2022-09-22-Meeting)
 - [2022-07-27 Meeting](https://github.com/math-comp/analysis/wiki/2022-07-27-Meeting)
 - [2022-04-12 Meeting](https://github.com/math-comp/analysis/wiki/2022-04-12-Meeting)

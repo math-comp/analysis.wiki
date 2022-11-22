@@ -21,7 +21,6 @@ Date: 2022-11-22 at 14:00-15:00 (Paris Time)
 - PR triaging:
   + second countable, clopen [PR 797](https://github.com/math-comp/analysis/pull/797)
   + integral of constant and generalization of `le_integral_abse` [PR 781](https://github.com/math-comp/analysis/pull/781)
-    * duplicated by [PR 802](https://github.com/math-comp/analysis/pull/802) ?
 
 - Easy PRs:
   + naming, following discussion of an issue, [PR 767](https://github.com/math-comp/analysis/pull/767)

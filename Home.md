@@ -23,10 +23,17 @@ Date: 2022-11-22 at 14:00-15:00 (Paris Time)
     * duplicated by [PR 802](https://github.com/math-comp/analysis/pull/802) ?
 
 - Easy PRs:
+  + naming, following discussion of an issue, [PR 767](https://github.com/math-comp/analysis/pull/767)
+  + add a lemma to `classical_sets.v` [PR 791](https://github.com/math-comp/analysis/pull/791)
   + fix generated sigma-algebras of extended real numbers [PR 793](https://github.com/math-comp/analysis/pull/793)
   + fix deprecated declarations [PR 798](https://github.com/math-comp/analysis/pull/798)
     * conversation over?
-  + add a lemma to `classical_sets.v` [PR 791](https://github.com/math-comp/analysis/pull/791)
+
+- RFC:
+  + in a previous meeting [2022-02-24] we concluded that the complex exponential is better defined as a power series
+    [PR 770](https://github.com/math-comp/analysis/pull/770) does so and prove `exp x%:C = (expR x)%:C`
+    it requires undesirable type constraints (`: complex_ringType _`)
+    how to tackle expD?
 
 - re-licensing to MIT following MathComp? (see https://github.com/math-comp/math-comp/wiki/Minutes-October-5-2022)
 

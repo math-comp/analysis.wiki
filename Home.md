@@ -38,6 +38,8 @@ Date: 2022-11-22 at 14:00-15:00 (Paris Time)
     it requires undesirable type constraints (`: complex_ringType _`)
     how to tackle expD?
 
+- progress report about measure theory?
+
 - re-licensing to MIT following MathComp? (see https://github.com/math-comp/math-comp/wiki/Minutes-October-5-2022)
 
 ## Recurring topics

@@ -15,7 +15,13 @@ Date: 2022-11-22 at 14:00-15:00 (Paris Time)
 ## Topics for the next meeting (please edit)
 
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2022-09-22-Meeting)
+
 - licensing (see MathComp)
+
+- PR triaging:
+  + integral of constant and generalization of `le_integral_abse` [PR 781](https://github.com/math-comp/analysis/pull/781)
+    * duplicated by [PR 802](https://github.com/math-comp/analysis/pull/802) ?
+
 
 ## Recurring topics
 

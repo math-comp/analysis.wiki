@@ -15,8 +15,9 @@
 4. Update `INSTALL.md` if necessary (version numbers, dependencies, etc.)
 
 5. Check the opam file if necessary (tags, authors, description, etc.)
-- if the opam file is generated using https://github.com/coq-community/templates
-  modifications should be done in `meta.yml`
+
+- NB: until version 0.5.4, the unique opam file used to be generated using
+  https://github.com/coq-community/templates (and modifications were done in `meta.yml`)
 
 5. Close the milestone
 

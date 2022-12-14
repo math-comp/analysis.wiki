@@ -24,7 +24,7 @@
 6. (Optional) Generate the HTML documentation
 
 7. Draft the release
-   - [github.com/math-comp/analysis/releases/new](https://github.com/math-comp/analysis/releases/new?tag=mathcomp-analysis-X.Y.Z&title=MathComp%20Analysis%20X.Y.Z&body=Compatible%20with%20MathComp%20X.Y.Z%2C%20...%0AThe%20main%20changes%20are%20...%0ASee%20the%20%5Bchangelog%5D%28https%3A%2F%2Fgithub.com%2Fmath-comp%2Fanalysis%2Fblob%2Fmaster%2FCHANGELOG.md%29)
+   - [github.com/math-comp/analysis/releases/new](https://github.com/math-comp/analysis/releases/new?tag=X.Y.Z&title=MathComp%20Analysis%20X.Y.Z&body=Compatible%20with%20MathComp%20X.Y.Z%2C%20...%0AThe%20main%20changes%20are%20...%0ASee%20the%20%5Bchangelog%5D%28https%3A%2F%2Fgithub.com%2Fmath-comp%2Fanalysis%2Fblob%2Fmaster%2FCHANGELOG.md%29)
    - Tag: `mathcomp-analysis-X.Y.Z`
    - Title: "MathComp Analysis X.Y.Z"
    - Summary:

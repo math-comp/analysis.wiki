@@ -15,6 +15,7 @@ Date: TBD 2022-12-XX? at 14:00-15:00 (Paris Time)
 ## Topics for the next meeting (please edit)
 
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2022-11-22-Meeting)
+- What to do about casts in patterns? [PR 804](https://github.com/math-comp/analysis/pull/804)
 
 ## Recurring topics
 

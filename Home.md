@@ -9,13 +9,15 @@
 
 ## Next meeting
 
-Date: TBD 2022-12-XX? at 14:00-15:00 (Paris Time)
+Date: TBD 2023-0X-XX? at 14:00-15:00 (Paris Time)
+- [poll](https://framadate.org/JHSYEiKW5vQgtThm)
 - [mathcomp_analysis jitsi](https://jitsi.riot.im/mathcomp_analysis)
 
 ## Topics for the next meeting (please edit)
 
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2022-11-22-Meeting)
 - What to do about casts in patterns? [PR 804](https://github.com/math-comp/analysis/pull/804)
+  + NB: This PR has been closed by the author since
 
 ## Recurring topics
 

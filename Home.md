@@ -9,8 +9,7 @@
 
 ## Next meeting
 
-Date: TBD 2023-0X-XX? at 14:00-15:00 (Paris Time)
-- [poll](https://framadate.org/JHSYEiKW5vQgtThm)
+Date: TBD 2023-02-26 at 14:00-15:00 (Paris Time)
 - [mathcomp_analysis jitsi](https://jitsi.riot.im/mathcomp_analysis)
 
 ## Topics for the next meeting (please edit)

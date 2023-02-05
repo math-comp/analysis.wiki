@@ -17,6 +17,7 @@ Date: TBD 2023-02-26 at 14:00-15:00 (Paris Time)
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2022-11-22-Meeting)
 - What to do about casts in patterns? [PR 804](https://github.com/math-comp/analysis/pull/804)
   + NB: This PR has been closed by the author since
+- release [0.6.1](https://github.com/math-comp/analysis/milestone/23)
 
 ## Recurring topics
 

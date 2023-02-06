@@ -18,6 +18,7 @@ Date: TBD 2023-02-26 at 14:00-15:00 (Paris Time)
 - What to do about casts in patterns? [PR 804](https://github.com/math-comp/analysis/pull/804)
   + NB: This PR has been closed by the author since
 - release [0.6.1](https://github.com/math-comp/analysis/milestone/23)
+- merge [PR 786](https://github.com/math-comp/analysis/pull/786) on quotient topology?
 
 ## Recurring topics
 

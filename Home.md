@@ -9,32 +9,23 @@
 
 ## Next meeting
 
-Date: 2023-02-06 at 14:00-15:00 (Paris Time)
-- [mathcomp_analysis jitsi](https://jitsi.riot.im/mathcomp_analysis)
+Date: TBD 2023-03-XX at 14:00-15:00 (Paris Time)
 
 ## Topics for the next meeting (please edit)
 
-- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2022-11-22-Meeting)
-- What to do about casts in patterns? [PR 804](https://github.com/math-comp/analysis/pull/804)
-  + NB: This PR has been closed by the author since
-- release [0.6.1](https://github.com/math-comp/analysis/milestone/23)
-- merge [PR 786](https://github.com/math-comp/analysis/pull/786) on quotient topology?
-- review of [PR 516](https://github.com/math-comp/analysis/pull/516) on probability?
-- merge [PR 832](https://github.com/math-comp/analysis/pull/832) on doc of finSubCover ?
-- merge [PR 768](https://github.com/math-comp/analysis/pull/768) on Product embedding ?
-- in the pipeline:
-  + [PR 763](https://github.com/math-comp/analysis/pull/763)
-- discuss stalled PRs
+- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2023-02-06-Meeting)
 
-## Recurring topics
+## Long-standing issues
 
 - Documentation:
-  + Enrich "How to contribute" guide (https://github.com/math-comp/analysis/blob/master/CONTRIBUTING.md)
+  + Enrich the "How to contribute" guide (https://github.com/math-comp/analysis/blob/master/CONTRIBUTING.md)
+  + how to prove that something is a `nbhs`?
+    * NB: already partially addressed in [FAQ](https://github.com/math-comp/analysis/wiki/FAQ)
+    * impacted by the on-going port to Hierarchy-builder
 - The merge of sequences and sums over general sets (see `esum.v` and `realsum.v`)
-- Older issues that might be impacted by the on-going port to Hiearchy-buider:
-  + TODO: how to prove that something is a `nbhs`? (produce an issue)
-    * TODO: produce an issue (NB: already partially addressed in the [FAQ](https://github.com/math-comp/analysis/wiki/FAQ))
-  + Simplification of the filter layer (see PRs [#300](https://github.com/math-comp/analysis/pull/300), [#282](https://github.com/math-comp/analysis/pull/282))
+- Simplification of the filter layer
+  + see [#300](https://github.com/math-comp/analysis/pull/300) and [#282](https://github.com/math-comp/analysis/pull/282)
+  + impacted by the on-going port to Hierarchy-builder
 - Issues related to Landau:
    + typechecking in Landau notations using `derive.v`
     * issue [#103](https://github.com/math-comp/analysis/issues/103) (Rework landau's documentation and naming convention)
@@ -43,6 +34,7 @@ Date: 2023-02-06 at 14:00-15:00 (Paris Time)
 
 ## Summary of the last meetings
 
+- [2023-02-06 Meeting](https://github.com/math-comp/analysis/wiki/2023-02-06-Meeting)
 - [2022-11-22 Meeting](https://github.com/math-comp/analysis/wiki/2022-11-22-Meeting)
 - [2022-09-22 Meeting](https://github.com/math-comp/analysis/wiki/2022-09-22-Meeting)
 - [2022-07-27 Meeting](https://github.com/math-comp/analysis/wiki/2022-07-27-Meeting)

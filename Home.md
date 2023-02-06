@@ -9,7 +9,7 @@
 
 ## Next meeting
 
-Date: TBD 2023-02-06 at 14:00-15:00 (Paris Time)
+Date: 2023-02-06 at 14:00-15:00 (Paris Time)
 - [mathcomp_analysis jitsi](https://jitsi.riot.im/mathcomp_analysis)
 
 ## Topics for the next meeting (please edit)

@@ -20,7 +20,8 @@ Date: TBD 2023-02-06 at 14:00-15:00 (Paris Time)
 - release [0.6.1](https://github.com/math-comp/analysis/milestone/23)
 - merge [PR 786](https://github.com/math-comp/analysis/pull/786) on quotient topology?
 - review of [PR 516](https://github.com/math-comp/analysis/pull/516) on probability?
-- merge [PR 832](https://github.com/math-comp/analysis/pull/832) ?
+- merge [PR 832](https://github.com/math-comp/analysis/pull/832) on doc of finSubCover ?
+- merge [PR 768](https://github.com/math-comp/analysis/pull/768) on Produce embedding ?
 
 ## Recurring topics
 

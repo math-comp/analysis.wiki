@@ -19,6 +19,7 @@ Date: TBD 2023-02-06 at 14:00-15:00 (Paris Time)
   + NB: This PR has been closed by the author since
 - release [0.6.1](https://github.com/math-comp/analysis/milestone/23)
 - merge [PR 786](https://github.com/math-comp/analysis/pull/786) on quotient topology?
+- review of [PR 516](https://github.com/math-comp/analysis/pull/516) on probability?
 
 ## Recurring topics
 

@@ -3,6 +3,7 @@
 - [FAQ](https://github.com/math-comp/analysis/wiki/FAQ)
 - [How to release](https://github.com/math-comp/analysis/wiki/HOWTORELEASE)
 - [How to document](https://github.com/math-comp/analysis/wiki/How-to-document)
+- [How to bump](https://github.com/math-comp/analysis/wiki/How-to-bump)
 - [Documentation](https://github.com/math-comp/analysis#documentation) (link inside the README)
 
 # Meetings

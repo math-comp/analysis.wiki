@@ -15,6 +15,8 @@ Date: TBD 2023-03-XX at 14:00-15:00 (Paris Time)
 ## Topics for the next meeting (please edit)
 
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2023-02-06-Meeting)
+- follow-up of the conversation about `probability.v`:
+  + should we put counter-example in a Module, in a special file, have a naming scheme for them?
 
 ## Long-standing issues
 

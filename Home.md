@@ -10,7 +10,9 @@
 
 ## Next meeting
 
-Date: TBD 2023-03-XX at 14:00-15:00 (Paris Time)
+Date: TBD between 2023-04-03 and 2023-04-28 at 14:00-15:00 (Paris Time)
+- poll : https://framadate.org/aXEDilobIOcYnHbA
+- video : https://jitsi.riot.im/mathcomp_analysis
 
 ## Topics for the next meeting (please edit)
 

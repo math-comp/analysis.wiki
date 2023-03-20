@@ -19,6 +19,8 @@ Date: TBD between 2023-04-03 and 2023-04-28 at 14:00-15:00 (Paris Time)
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2023-02-06-Meeting)
 - follow-up of the conversation about `probability.v` [PR 516](https://github.com/math-comp/analysis/pull/516):
   + should we put counter-examples in a Module, in a special file, have a naming scheme for them?
+- discussion about the scope discipline and order displays, particularly with extended reals
+  (c.f., the discussion in [math-comp/980](https://github.com/math-comp/math-comp/pull/980))
 
 ## Long-standing issues
 

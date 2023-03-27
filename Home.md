@@ -6,6 +6,12 @@
 - [How to bump](https://github.com/math-comp/analysis/wiki/How-to-bump)
 - [Documentation](https://github.com/math-comp/analysis#documentation) (link inside the README)
 
+# Port to Hierarchy Builder
+
+PR targeting master should systematically be (forward)ported to the `hierarchy-builder` branch (use `cherry-pick`, **not** rebase **nor** merge).
+Any PR that is merged in the master branch should be tagged with the `TODO: HB port` label until an issue is open or a PR is submitted.
+Cf https://github.com/math-comp/analysis/issues?q=label%3A%22TODO%3A+HB+port%22" for the list of PR that have to be ported.
+
 # Meetings
 
 ## Next meeting

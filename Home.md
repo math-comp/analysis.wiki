@@ -21,6 +21,9 @@ Date: TBD between 2023-04-03 and 2023-04-28 at 14:00-15:00 (Paris Time)
   + should we put counter-examples in a Module, in a special file, have a naming scheme for them?
 - discussion about the scope discipline and order displays, particularly with extended reals
   (c.f., the discussion in [math-comp/980](https://github.com/math-comp/math-comp/pull/980))
+- public announcement: regarding compatibility, from now on we should
+  + target PRs on master when possible and, once merged, cherry-pick on hierarchy-builder
+  + target other PRs on hierarchy-builder
 
 ## Long-standing issues
 

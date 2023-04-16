@@ -29,7 +29,7 @@ Date: 2023-04-20 at 14:00-15:00 (Paris Time)
 - public announcement: regarding compatibility, from now on we should
   + target PRs on master when possible and, once merged, cherry-pick on hierarchy-builder
   + target other PRs on hierarchy-builder
-- Properties vs Structures. I can't tell whether we generally want properties, HB mixins, or both for properties. Things like "Hausdorff", "continuous", "convex", that refine structures rather than add new ones. Is there any guidance we can agree on here?  See #885 for an example.
+- Modules vs Factories. I can't tell whether we generally want to encode properties into HB mixins or Modules. Things like "Hausdorff", "continuous", "convex", that refine structures rather than add new ones, in particular. For an example of a module, see the countable uniformity stuff. Could this be a factory? I would love to have some guidance on tbis.  See #885 for an example.
 
 ## Long-standing issues
 

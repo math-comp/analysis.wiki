@@ -34,6 +34,7 @@ Date: 2023-04-20 at 14:00-15:00 (Paris Time)
   + https://github.com/math-comp/analysis/pull/345
   + https://github.com/math-comp/analysis/pull/346
 - merge https://github.com/math-comp/analysis/pull/833 after all?
+- question about type classes and canonical structures https://github.com/math-comp/analysis/issues/901
 
 ## Long-standing issues
 

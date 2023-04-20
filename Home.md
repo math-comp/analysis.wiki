@@ -36,6 +36,8 @@ Date: 2023-04-20 at 14:00-15:00 (Paris Time)
 - merge https://github.com/math-comp/analysis/pull/833 after all?
 - question about type classes and canonical structures https://github.com/math-comp/analysis/issues/901
 - check the milestone https://github.com/math-comp/analysis/milestone/24 so that we can release 0.6.2
+- the PR on convexity has been merged
+  + conversation partly recorded as issue https://github.com/math-comp/analysis/issues/904
 
 ## Long-standing issues
 

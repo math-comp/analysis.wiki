@@ -29,10 +29,11 @@ Date: 2023-04-20 at 14:00-15:00 (Paris Time)
 - public announcement: regarding compatibility, from now on we should
   + target PRs on master when possible and, once merged, cherry-pick on hierarchy-builder
   + target other PRs on hierarchy-builder
-- Modules vs Factories. I can't tell whether we generally want to encode properties into HB mixins or Modules. Things like "Hausdorff", "continuous", "convex", that refine structures rather than add new ones, in particular. For an example of a module, see the countable uniformity stuff. Could this be a factory? I would love to have some guidance on tbis.  See #885 for an example.
+- Modules vs Factories. I can't tell whether we generally want to encode properties into HB mixins or Modules. Things like "Hausdorff", "continuous", "convex", that refine structures rather than add new ones, in particular. For an example of a module, see the countable uniformity stuff. Could this be a factory? I would love to have some guidance on this.  See https://github.com/math-comp/analysis/pull/885 for an example.
 - close the following PRs?:
   + https://github.com/math-comp/analysis/pull/345
   + https://github.com/math-comp/analysis/pull/346
+- merge https://github.com/math-comp/analysis/pull/833 after all?
 
 ## Long-standing issues
 

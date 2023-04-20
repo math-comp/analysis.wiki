@@ -16,29 +16,13 @@ Cf https://github.com/math-comp/analysis/issues?q=label%3A%22TODO%3A+HB+port" fo
 
 ## Next meeting
 
-Date: 2023-04-20 at 14:00-15:00 (Paris Time)
+Date: TBD 2023-06-?? at 14:00-15:00 (Paris Time)
+- poll: TBA
 - video : https://jitsi.riot.im/mathcomp_analysis
 
 ## Topics for the next meeting (please edit)
 
-- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2023-02-06-Meeting)
-- follow-up of the conversation about `probability.v` [PR 516](https://github.com/math-comp/analysis/pull/516):
-  + should we put counter-examples in a Module, in a special file, have a naming scheme for them?
-- discussion about the scope discipline and order displays, particularly with extended reals
-  (c.f., the discussion in [math-comp/980](https://github.com/math-comp/math-comp/pull/980))
-- public announcement: regarding compatibility, from now on we should
-  + target PRs on master when possible and, once merged, cherry-pick on hierarchy-builder
-  + target other PRs on hierarchy-builder
-- Modules vs Factories. I can't tell whether we generally want to encode properties into HB mixins or Modules. Things like "Hausdorff", "continuous", "convex", that refine structures rather than add new ones, in particular. For an example of a module, see the countable uniformity stuff. Could this be a factory? I would love to have some guidance on this.  See https://github.com/math-comp/analysis/pull/885 for an example.
-- close the following PRs?:
-  + https://github.com/math-comp/analysis/pull/345
-  + https://github.com/math-comp/analysis/pull/346
-- merge https://github.com/math-comp/analysis/pull/833 after all?
-- question about type classes and canonical structures https://github.com/math-comp/analysis/issues/901
-- check the milestone https://github.com/math-comp/analysis/milestone/24 so that we can release 0.6.2
-- the PR on convexity has been merged
-  + conversation partly recorded as issue https://github.com/math-comp/analysis/issues/904
-- usage report about `itv.v`: https://github.com/math-comp/analysis/pull/895/commits/6651de18b9d5bc978d6f28c9c00d0b4ae612d049
+- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2023-04-20-Meeting)
 
 ## Long-standing issues
 
@@ -59,6 +43,7 @@ Date: 2023-04-20 at 14:00-15:00 (Paris Time)
 
 ## Summary of the last meetings
 
+- [2023-04-20 Meeting](https://github.com/math-comp/analysis/wiki/2023-04-20-Meeting)
 - [2023-02-06 Meeting](https://github.com/math-comp/analysis/wiki/2023-02-06-Meeting)
 - [2022-11-22 Meeting](https://github.com/math-comp/analysis/wiki/2022-11-22-Meeting)
 - [2022-09-22 Meeting](https://github.com/math-comp/analysis/wiki/2022-09-22-Meeting)

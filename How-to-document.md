@@ -16,25 +16,27 @@ Hints:
   + most comments
   + the code without the proofs (not the `Local` lemmas)
 - we may want to indicate clearly when a comment is a todo (`TODO`:) or a memo (`NB:`)
-  (though todos shoud better be issues)
+  + though todos shoud better be issues
+  + it may be better to put the date and the name of the author together with a TODO or an NB
 - `Local` lemmas appear as blank lines
-- comments are expected to be 80 characters wide in general
+- comments are expected to be 80 characters wide
 - typical header:
 ```
-(*********************************)
-(*        centeredtitle          *)
-(*                               *)
-(* some introductory text        *)
-(*                               *)
-(* Reference: bib entry          *)
-(*                               *)
-(* * sectionname:                *)
-(*   definition == explanation   *)
-(*     notation == explanation   *)
-(*         blah := for shortcuts *)
-(*                               *)
-(* Acknowledgments: people       *)
-(*********************************)
+(****************************************)
+(*           centeredtitle              *)
+(*                                      *)
+(* some introductory text               *)
+(*                                      *)
+(* Reference: bib entry if any          *)
+(*                                      *)
+(* * sectionname:                       *)
+(*   definition == explanation          *)
+(*     notation == explanation          *)
+(*                 The HB class is XYZ. *)
+(*         blah := for shortcuts        *)
+(*                                      *)
+(* Acknowledgments: people              *)
+(****************************************)
 ```
 - section names can also appear within the file
 ```

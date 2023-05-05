@@ -26,10 +26,14 @@ Hints:
 (*                               *)
 (* some introductory text        *)
 (*                               *)
+(* Reference: bib entry          *)
+(*                               *)
 (* * sectionname:                *)
 (*   definition == explanation   *)
 (*     notation == explanation   *)
 (*         blah := for shortcuts *)
+(*                               *)
+(* Acknowledgments: people       *)
 (*********************************)
 ```
 - section names can also appear within the file

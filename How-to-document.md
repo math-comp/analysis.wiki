@@ -20,6 +20,7 @@ Hints:
   + it may be better to put the date and the name of the author together with a TODO or an NB
 - `Local` lemmas appear as blank lines
 - comments are expected to be 80 characters wide
+- only sentences are expected to end with a "."
 - typical header:
 ```
 (****************************************)

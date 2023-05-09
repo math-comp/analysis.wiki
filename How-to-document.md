@@ -6,6 +6,7 @@ MathComp-Analysis scripts so that:
 - they render ok with the MathComp documentation tool based on `coqdoc`.
 
 (At some point, this wiki entry should make its way to the MathComp wiki.)
+(NB: `CONTRIBUTING.md` also contains some (redundant) information about commenting.)
 
 Indeed, MathComp provides a script that does in particular some `sed`
 processing before calling `coqdoc` that gives result like

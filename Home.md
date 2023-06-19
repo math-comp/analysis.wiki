@@ -22,6 +22,8 @@ Date: TBD 2023-06-12--2023-06-30 at 14:00-15:00 (Paris Time)
 
 ## Topics for the next meeting (please edit)
 
+- splitting `topology.v` into multiple files?
+- after the split of the `classical` package, what about further packages? reals? topology?
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2023-04-20-Meeting)
 
 ## Long-standing issues

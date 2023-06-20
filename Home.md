@@ -16,8 +16,7 @@ Cf https://github.com/math-comp/analysis/issues?q=label%3A%22TODO%3A+HB+port%22 
 
 ## Next meeting
 
-Date: TBD 2023-06-12--2023-06-30 at 14:00-15:00 (Paris Time)
-- poll: https://framadate.org/UVdgmMcmICSAHBtH
+Date: TBD 2023-06-21 at 14:00-15:00 (Paris Time)
 - video : https://jitsi.riot.im/mathcomp_analysis
 
 ## Topics for the next meeting (please edit)

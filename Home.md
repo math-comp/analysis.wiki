@@ -23,9 +23,12 @@ Date: TBD 2023-06-21 at 14:00-15:00 (Paris Time)
 
 - splitting `topology.v` into multiple files?
 - after the split of the `classical` package, what about further packages? reals? topology?
+- milestone for MathComp-Analysis 1.0.0?
+  + using the hierarchy-builder branch
 - PR triaging:
   + https://github.com/math-comp/analysis/pull/915 (smallest filter)
   + https://github.com/math-comp/analysis/pull/939 (minor fixes and additions to `exp.v`)
+  + https://github.com/math-comp/analysis/pull/950 (opam files for hierachy-builder branch)
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2023-04-20-Meeting)
 
 ## Long-standing issues

@@ -36,6 +36,7 @@ Date: TBD 2023-06-21 at 14:00-15:00 (Paris Time)
   + https://github.com/math-comp/analysis/pull/939 (minor fixes and additions to `exp.v`)
   + https://github.com/math-comp/analysis/pull/950 (opam files for hierachy-builder branch)
   + https://github.com/math-comp/analysis/pull/677 (Lebesgue-Stieltjes)
+- help wanted: https://github.com/math-comp/analysis/pull/917 (C1 and lipschitz)
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2023-04-20-Meeting)
 
 ## Long-standing issues

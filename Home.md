@@ -33,16 +33,13 @@ Date: TBD 2023-06-21 at 14:00-15:00 (Paris Time)
   + Enrich the "How to contribute" guide (https://github.com/math-comp/analysis/blob/master/CONTRIBUTING.md)
   + how to prove that something is a `nbhs`?
     * NB: already partially addressed in [FAQ](https://github.com/math-comp/analysis/wiki/FAQ)
-    * impacted by the on-going port to Hierarchy-builder
+    * impacted by the port to Hierarchy-builder [#915](https://github.com/math-comp/analysis/pull/915)
 - The merge of sequences and sums over general sets (see `esum.v` and `realsum.v`)
 - Simplification of the filter layer
   + see [#300](https://github.com/math-comp/analysis/pull/300) and [#282](https://github.com/math-comp/analysis/pull/282)
-  + impacted by the on-going port to Hierarchy-builder
-- Issues related to Landau:
+  + impacted by the port to Hierarchy-builder [#915](https://github.com/math-comp/analysis/pull/915)
+- Issue related to Landau:
    + typechecking in Landau notations using `derive.v`
-    * issue [#103](https://github.com/math-comp/analysis/issues/103) (Rework landau's documentation and naming convention)
-      - (partially addressed by already-merged PR [#216](https://github.com/math-comp/analysis/pull/216))
-    * Issue [#2](https://github.com/math-comp/analysis/issues/2) (Fix 'the_* landau notation to improve readability)
 
 ## Summary of the last meetings
 

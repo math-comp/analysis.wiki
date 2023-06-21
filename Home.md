@@ -21,11 +21,13 @@ Date: TBD 2023-06-21 at 14:00-15:00 (Paris Time)
 
 ## Topics for the next meeting (please edit)
 
-- splitting `topology.v` into multiple files?
-  + if yes, this should maybe be thought together with an update of the documentation header
-    to follow https://github.com/math-comp/math-comp/wiki/How-to-document
-    (see `measure.v` for an example in MathComp-Analysis)
-    (even before moving to the hiearchy-builder version)
+- splitting
+  + `topology.v` into multiple files?
+    * if yes, this should maybe be thought together with an update of the documentation header
+      to follow https://github.com/math-comp/math-comp/wiki/How-to-document
+      (see `measure.v` for an example in MathComp-Analysis)
+      (even before moving to the hiearchy-builder version)
+  + `lebesgue_integral.v` into one file up-to non-negative simple functions and the rest?
 - after the split of the `classical` package, what about further packages? reals? topology?
 - milestone for MathComp-Analysis 1.0.0?
   + based on the hierarchy-builder branch?

@@ -22,9 +22,13 @@ Date: TBD 2023-06-21 at 14:00-15:00 (Paris Time)
 ## Topics for the next meeting (please edit)
 
 - splitting `topology.v` into multiple files?
+  + if yes, this should maybe be thought together with an update of the documentation header
+    to follow https://github.com/math-comp/math-comp/wiki/How-to-document
+    (see `measure.v` for an example in MathComp-Analysis)
+    (even before moving to the hiearchy-builder version)
 - after the split of the `classical` package, what about further packages? reals? topology?
 - milestone for MathComp-Analysis 1.0.0?
-  + using the hierarchy-builder branch
+  + based on the hierarchy-builder branch?
 - PR triaging:
   + https://github.com/math-comp/analysis/pull/915 (smallest filter)
   + https://github.com/math-comp/analysis/pull/939 (minor fixes and additions to `exp.v`)

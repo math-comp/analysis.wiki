@@ -31,6 +31,7 @@ Date: TBD 2023-06-21 at 14:00-15:00 (Paris Time)
 - after the split of the `classical` package, what about further packages? reals? topology?
 - milestone for MathComp-Analysis 1.0.0?
   + based on the hierarchy-builder branch?
+- what to do with https://math-comp.github.io/analysis/?
 - PR triaging:
   + https://github.com/math-comp/analysis/pull/915 (smallest filter)
   + https://github.com/math-comp/analysis/pull/939 (minor fixes and additions to `exp.v`)

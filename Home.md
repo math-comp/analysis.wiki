@@ -16,29 +16,12 @@ Cf https://github.com/math-comp/analysis/issues?q=label%3A%22TODO%3A+HB+port%22 
 
 ## Next meeting
 
-Date: TBD 2023-06-21 at 14:00-15:00 (Paris Time)
+Date: TBD 2023-07-?? 14:00-15:00 (Paris Time)
 - video : https://jitsi.riot.im/mathcomp_analysis
 
 ## Topics for the next meeting (please edit)
 
-- splitting
-  + `topology.v` into multiple files?
-    * if yes, this should maybe be thought together with an update of the documentation header
-      to follow https://github.com/math-comp/math-comp/wiki/How-to-document
-      (see `measure.v` for an example in MathComp-Analysis)
-      (even before moving to the hiearchy-builder version)
-  + `lebesgue_integral.v` into one file up-to non-negative simple functions and the rest?
-- after the split of the `classical` package, what about further packages? reals? topology?
-- milestone for MathComp-Analysis 1.0.0?
-  + based on the hierarchy-builder branch?
-- what to do with https://math-comp.github.io/analysis/?
-- PR triaging:
-  + https://github.com/math-comp/analysis/pull/915 (smallest filter)
-  + https://github.com/math-comp/analysis/pull/939 (minor fixes and additions to `exp.v`)
-  + https://github.com/math-comp/analysis/pull/950 (opam files for hierachy-builder branch)
-  + https://github.com/math-comp/analysis/pull/677 (Lebesgue-Stieltjes)
-- help wanted: https://github.com/math-comp/analysis/pull/917 (C1 and lipschitz)
-- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2023-04-20-Meeting)
+- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2023-06-21-Meeting)
 
 ## Long-standing issues
 
@@ -56,6 +39,7 @@ Date: TBD 2023-06-21 at 14:00-15:00 (Paris Time)
 
 ## Summary of the last meetings
 
+- [2023-06-21 Meeting](https://github.com/math-comp/analysis/wiki/2023-06-21-Meeting)
 - [2023-04-20 Meeting](https://github.com/math-comp/analysis/wiki/2023-04-20-Meeting)
 - [2023-02-06 Meeting](https://github.com/math-comp/analysis/wiki/2023-02-06-Meeting)
 - [2022-11-22 Meeting](https://github.com/math-comp/analysis/wiki/2022-11-22-Meeting)

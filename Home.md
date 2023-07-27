@@ -25,9 +25,11 @@ Date: TBD 2023-07-27 14:00-15:00 (Paris Time)
 - naming convention for `bigcup`:
   + https://github.com/math-comp/analysis/issues/988#issuecomment-1651515771
 - PR triaging:
-  + https://github.com/math-comp/analysis/pull/985
+  + merge https://github.com/math-comp/analysis/pull/985 ?
+  + merge https://github.com/math-comp/analysis/pull/971 ?
   + https://github.com/math-comp/analysis/pull/973
-    * pending questions about where to put lemmas about centered intervals
+    * pending question about where to put lemmas about centered intervals
+  + https://github.com/math-comp/analysis/pull/984
 
 ## Long-standing issues
 

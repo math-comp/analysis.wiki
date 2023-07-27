@@ -24,6 +24,10 @@ Date: TBD 2023-07-27 14:00-15:00 (Paris Time)
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2023-06-21-Meeting)
 - naming convention for `bigcup`:
   + https://github.com/math-comp/analysis/issues/988#issuecomment-1651515771
+- news about perf of HB branch: thanks to latest elpi (1.17.0) and master branches of coq-elpi and HB:
+  * total analysis: 26:31 (used to be 40 min) (2.6 GB (used to be 10 GB))
+  * loading elpi code (HB): 02:59 (used to be 16 min)
+  * running elpi code (HB): 08:55
 - PR triaging:
   + merge https://github.com/math-comp/analysis/pull/985 ?
   + merge https://github.com/math-comp/analysis/pull/971 ?

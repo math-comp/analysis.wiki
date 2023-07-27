@@ -16,24 +16,13 @@ Cf https://github.com/math-comp/analysis/issues?q=label%3A%22TODO%3A+HB+port%22 
 
 ## Next meeting
 
-Date: TBD 2023-07-27 14:00-15:00 (Paris Time)
+Date: TBD 2023-09-?? 14:00-15:00 (Paris Time)
+- poll: TBD
 - video : https://jitsi.riot.im/mathcomp_analysis
 
 ## Topics for the next meeting (please edit)
 
-- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2023-06-21-Meeting)
-- naming convention for `bigcup`:
-  + https://github.com/math-comp/analysis/issues/988#issuecomment-1651515771
-- news about perf of HB branch: thanks to latest elpi (1.17.0) and master branches of coq-elpi and HB:
-  * total analysis: 26:31 (used to be 40 min) (2.6 GB (used to be 10 GB))
-  * loading elpi code (HB): 02:59 (used to be 16 min)
-  * running elpi code (HB): 08:55
-- PR triaging:
-  + merge https://github.com/math-comp/analysis/pull/985 ?
-  + merge https://github.com/math-comp/analysis/pull/971 ?
-  + https://github.com/math-comp/analysis/pull/973
-    * pending question about where to put lemmas about centered intervals
-  + https://github.com/math-comp/analysis/pull/984
+- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2023-07-27-Meeting)
 
 ## Long-standing issues
 
@@ -51,6 +40,7 @@ Date: TBD 2023-07-27 14:00-15:00 (Paris Time)
 
 ## Summary of the last meetings
 
+- [2023-07-27 Meeting](https://github.com/math-comp/analysis/wiki/2023-07-27-Meeting)
 - [2023-06-21 Meeting](https://github.com/math-comp/analysis/wiki/2023-06-21-Meeting)
 - [2023-04-20 Meeting](https://github.com/math-comp/analysis/wiki/2023-04-20-Meeting)
 - [2023-02-06 Meeting](https://github.com/math-comp/analysis/wiki/2023-02-06-Meeting)

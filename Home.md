@@ -23,6 +23,7 @@ Date: TBD 2023-09-?? 14:00-15:00 (Paris Time)
 ## Topics for the next meeting (please edit)
 
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2023-07-27-Meeting)
+- merge the Idioms section of CONTRIBUTING.md and the Wiki FAQ?
 
 ## Long-standing issues
 

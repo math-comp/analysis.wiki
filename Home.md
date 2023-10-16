@@ -40,6 +40,10 @@ Date: TBD 2023-10-16 (Mon) 14:00-15:00 (Paris Time)
   + balls in Vitali's lemmas:
     * tentative definition: https://github.com/affeldt-aist/analysis/blob/vitali_lemma/theories/normedtype.v#L6162-L6177
     * new statement: https://github.com/affeldt-aist/analysis/blob/vitali_lemma/theories/normedtype.v#L6311-L6321
+- issue triaging:
+  + renamings:
+    * https://github.com/math-comp/analysis/issues/1051
+    * https://github.com/math-comp/analysis/issues/1052
 
 ## Long-standing issues
 

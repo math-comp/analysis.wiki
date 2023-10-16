@@ -32,8 +32,10 @@ Date: TBD 2023-10-16 (Mon) 14:00-15:00 (Paris Time)
   + [PR 1000](https://github.com/math-comp/analysis/pull/1000) (Minkowski's inequality)
 - undraft https://github.com/math-comp/analysis/pull/1041 ?
   + does it supersede https://github.com/math-comp/analysis/pull/1040 ?
-
-  
+- [MathComp-Analysis 1.0](https://github.com/math-comp/analysis/milestone/29) (for MathComp 2) to be released in January 2024?
+  + although a [MathComp 2 branch](https://github.com/math-comp/analysis/pull/951) is kept up-to-date,
+    it has a number of "competing inheritance path" warnings...
+  + NB: [MathComp-Analysis 0.6.6](https://github.com/math-comp/analysis/milestone/28) also planned
 
 ## Long-standing issues
 

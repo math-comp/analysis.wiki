@@ -23,7 +23,7 @@ Date: TBD 2023-10-16 (Mon) 14:00-15:00 (Paris Time)
 ## Topics for the next meeting (please edit)
 
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2023-07-27-Meeting)
-- merge the Idioms section of CONTRIBUTING.md and the Wiki FAQ?
+- merge the Idioms section of CONTRIBUTING.md and the Wiki [FAQ](https://github.com/math-comp/analysis/wiki/FAQ) ?
 - PR triaging:
   + PRs used to prove [Chernoff's bound](https://github.com/math-comp/analysis/pull/1053)
     * [PR 1061](https://github.com/math-comp/analysis/pull/1061) (the composition of `mfun`'s is an `mfun`)

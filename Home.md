@@ -24,6 +24,16 @@ Date: TBD 2023-10-16 (Mon) 14:00-15:00 (Paris Time)
 
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2023-07-27-Meeting)
 - merge the Idioms section of CONTRIBUTING.md and the Wiki FAQ?
+- PR triaging:
+  + PRs used to prove [Chernoff's bound](https://github.com/math-comp/analysis/pull/1053)
+    * [PR 1061](https://github.com/math-comp/analysis/pull/1061) (the composition of `mfun`'s is an `mfun`)
+    * [PR 1060](https://github.com/math-comp/analysis/pull/1060) (properties of `normr` that couldn't be found)
+  + [PR 1047](https://github.com/math-comp/analysis/pull/1047) (generalization of `expR` to extended real numbers)
+  + [PR 1000](https://github.com/math-comp/analysis/pull/1000) (Minkowski's inequality)
+- undraft https://github.com/math-comp/analysis/pull/1041 ?
+  + does it supersede https://github.com/math-comp/analysis/pull/1040 ?
+
+  
 
 ## Long-standing issues
 

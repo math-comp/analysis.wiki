@@ -16,34 +16,13 @@ Cf https://github.com/math-comp/analysis/issues?q=label%3A%22TODO%3A+HB+port%22 
 
 ## Next meeting
 
-Date: TBD 2023-10-16 (Mon) 14:00-15:00 (Paris Time)
-- poll: https://framadate.org/i2ddukac7GEGkgYE
+Date: TBD 2023-12-?? (???) 14:00-15:00 (Paris Time)
+- poll: TODO
 - video : https://jitsi.riot.im/mathcomp_analysis
 
 ## Topics for the next meeting (please edit)
 
-- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2023-07-27-Meeting)
-- merge the [Idioms section of CONTRIBUTING.md](https://github.com/math-comp/analysis/blob/master/CONTRIBUTING.md#idioms) and the Wiki [FAQ](https://github.com/math-comp/analysis/wiki/FAQ) ?
-- PR triaging:
-  + PRs used to prove [Chernoff's bound](https://github.com/math-comp/analysis/pull/1053)
-    * [PR 1061](https://github.com/math-comp/analysis/pull/1061) (the composition of `mfun`'s is an `mfun`)
-    * [PR 1060](https://github.com/math-comp/analysis/pull/1060) (properties of `normr` that couldn't be found)
-  + [PR 1047](https://github.com/math-comp/analysis/pull/1047) (generalization of `expR` to extended real numbers)
-  + [PR 1000](https://github.com/math-comp/analysis/pull/1000) (Minkowski's inequality)
-- undraft https://github.com/math-comp/analysis/pull/1041 ?
-  + does it supersede https://github.com/math-comp/analysis/pull/1040 ?
-- [MathComp-Analysis 1.0](https://github.com/math-comp/analysis/milestone/29) (for MathComp 2) to be released in January 2024?
-  + although a [MathComp 2 branch](https://github.com/math-comp/analysis/pull/951) is kept up-to-date,
-    it has a number of "competing inheritance path" warnings...
-  + NB: [MathComp-Analysis 0.6.6](https://github.com/math-comp/analysis/milestone/28) also planned
-- follow-up from the last meeting:
-  + balls in Vitali's lemmas:
-    * tentative definition: https://github.com/affeldt-aist/analysis/blob/vitali_lemma/theories/normedtype.v#L6162-L6177
-    * new statement: https://github.com/affeldt-aist/analysis/blob/vitali_lemma/theories/normedtype.v#L6311-L6321
-- issue triaging:
-  + renamings:
-    * https://github.com/math-comp/analysis/issues/1051
-    * https://github.com/math-comp/analysis/issues/1052
+- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2023-10-16-Meeting)
 
 ## Long-standing issues
 
@@ -61,6 +40,7 @@ Date: TBD 2023-10-16 (Mon) 14:00-15:00 (Paris Time)
 
 ## Summary of the last meetings
 
+- [2023-10-16 Meeting](https://github.com/math-comp/analysis/wiki/2023-10-16-Meeting)
 - [2023-07-27 Meeting](https://github.com/math-comp/analysis/wiki/2023-07-27-Meeting)
 - [2023-06-21 Meeting](https://github.com/math-comp/analysis/wiki/2023-06-21-Meeting)
 - [2023-04-20 Meeting](https://github.com/math-comp/analysis/wiki/2023-04-20-Meeting)

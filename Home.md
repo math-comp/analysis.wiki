@@ -36,6 +36,10 @@ Date: TBD 2023-10-16 (Mon) 14:00-15:00 (Paris Time)
   + although a [MathComp 2 branch](https://github.com/math-comp/analysis/pull/951) is kept up-to-date,
     it has a number of "competing inheritance path" warnings...
   + NB: [MathComp-Analysis 0.6.6](https://github.com/math-comp/analysis/milestone/28) also planned
+- follow-up from the last meeting:
+  + balls in Vitali's lemmas:
+    * tentative definition: https://github.com/affeldt-aist/analysis/blob/vitali_lemma/theories/normedtype.v#L6162-L6177
+    * new statement: https://github.com/affeldt-aist/analysis/blob/vitali_lemma/theories/normedtype.v#L6311-L6321
 
 ## Long-standing issues
 

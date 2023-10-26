@@ -1,3 +1,10 @@
+##### Table of Contents  
+[Idioms](##idioms)  
+[Others](##others)  
+
+<a name="idioms"/>
+##Idioms
+
 **Q: How to introduce a positive real number?**
 
 **A:** When introducing a positive real number, it is best to turn it into a
@@ -14,6 +21,9 @@ e : {posnum R}
 ==========================
 G
 ```
+
+<a name="others"/>
+##Others
 
 **Q: How to use MathComp-Analysis' Boolean operators with the real numbers of the Coq standard library?**
 

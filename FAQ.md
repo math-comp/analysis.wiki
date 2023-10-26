@@ -1,9 +1,4 @@
-##### Table of Contents  
-[Idioms](##idioms)  
-[Others](##others)  
-
-<a name="idioms"/>
-##Idioms
+# Idioms
 
 **Q: How to introduce a positive real number?**
 
@@ -22,8 +17,7 @@ e : {posnum R}
 G
 ```
 
-<a name="others"/>
-##Others
+# Others
 
 **Q: How to use MathComp-Analysis' Boolean operators with the real numbers of the Coq standard library?**
 

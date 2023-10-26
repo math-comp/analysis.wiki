@@ -1,4 +1,19 @@
-(see also **Idioms** in the [contribution guide](https://github.com/math-comp/analysis/blob/master/CONTRIBUTING.md))
+**Q: How to introduce a positive real number?**
+
+**A:** When introducing a positive real number, it is best to turn it into a
+`posnum` whose type is equipped with better automation. There is an
+idiomatic way to perform such an introduction. Given a goal of the
+form
+```coq
+==========================
+forall e : R, 0 < e -> G
+```
+the tactic `move=> _/posnumP[e]` performs the following introduction
+```coq
+e : {posnum R}
+==========================
+G
+```
 
 **Q: How to use MathComp-Analysis' Boolean operators with the real numbers of the Coq standard library?**
 

@@ -4,7 +4,7 @@ Links to the most recent versions of results named after a mathematician (as of 
 
 ## A
 
-- [Arzela-Ascoli's theorem (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/probability.v#L510)
+- [Arzela-Ascoli's theorem (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/topology.v#L8036)
 
 ## B
 
@@ -13,9 +13,9 @@ Links to the most recent versions of results named after a mathematician (as of 
 
 ## C
 
-- [Cantelli's inequality (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/probability.v#L510)
+- [Cantelli's inequality (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/probability.v#L550)
 - [Caratheodory's measure extension theorem (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/measure.v#L4090)
-- [Chebyshev's inequality (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/probability.v#L510)
+- [Chebyshev's inequality (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/probability.v#L527)
 - Chernoff bound (PR)
 
 ## D
@@ -24,7 +24,7 @@ Links to the most recent versions of results named after a mathematician (as of 
 
 ## E
 
-- [Egorov's theorem (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/probability.v#L510)
+- [Egorov's theorem (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/lebesgue_measure.v#L2150)
 
 ## F
 
@@ -50,7 +50,7 @@ Links to the most recent versions of results named after a mathematician (as of 
 - [Lebesgue integral (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/lebesgue_integral.v#L901)
 - [Lebesgue measure (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/lebesgue_measure.v#L387)
 - Lebesgue-Stieltjes measure (master)
-- [Lusin's theorem (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/probability.v#L510)
+- [Lusin's theorem (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/lebesgue_integral.v#L1738)
 
 ## M
 
@@ -63,7 +63,7 @@ Links to the most recent versions of results named after a mathematician (as of 
 
 ## T
 
-- [Tietze's extension theorem (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/probability.v#L510)
+- [Tietze's extension theorem (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/numfun.v#L487)
 
 ## U
 

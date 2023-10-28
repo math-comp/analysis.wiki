@@ -14,8 +14,9 @@ Links to the most recent versions of results named after a mathematician (as of 
 ## C
 
 - [Cantelli's inequality (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/probability.v#L510)
-- [Caratheodory's measure extension theorem (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/probability.v#L510)
+- [Caratheodory's measure extension theorem (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/measure.v#L4090)
 - [Chebyshev's inequality (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/probability.v#L510)
+- Chernoff bound (PR)
 
 ## D
 
@@ -34,7 +35,7 @@ Links to the most recent versions of results named after a mathematician (as of 
 ## H
 
 - [Hahn decomposition theorem (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/charge.v#L661)
-- [Hardy-Littlewood maximal inequality (PR)]
+- Hardy-Littlewood maximal inequality (PR)
 - [Hausdorff space (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/topology.v#L2875)
 - [Hoelder's inequality (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/hoelder.v#L179)
 
@@ -54,7 +55,7 @@ Links to the most recent versions of results named after a mathematician (as of 
 ## M
 
 - [Markov's inequality (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/probability.v#L510)
-- [Minkowski's inequality (PR)]
+- Minkowski's inequality (PR)
 
 ## R
 

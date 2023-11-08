@@ -57,6 +57,7 @@ Hand made index of links to the most recent versions (as of 2023-11-08) of the m
 
 - [Markov's inequality (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/probability.v#L510)
 - Minkowski's inequality (PR)
+- [Monotone classes (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/measure.v#L345)
 - [Monotone convergence theorem (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/lebesgue_integral.v#L2097)
 
 ## R

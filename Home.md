@@ -24,6 +24,8 @@ Date: TBD 2023-12-?? (???) 14:00-15:00 (Paris Time)
 
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2023-10-16-Meeting)
 - which keywords to add to opam files?
+- about documentation:
+  + https://github.com/math-comp/analysis/issues/1071
 
 ## Long-standing issues
 

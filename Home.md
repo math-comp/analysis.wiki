@@ -5,6 +5,7 @@
 - [How to document](https://github.com/math-comp/math-comp/wiki/How-to-document) (link to the MathComp wiki)
 - [How to bump](https://github.com/math-comp/analysis/wiki/How-to-bump)
 - [Documentation](https://github.com/math-comp/analysis#documentation) (link inside the README)
+  + [What's where?](https://github.com/math-comp/analysis/wiki/What's-where%3F)
 
 # Port to Hierarchy Builder
 

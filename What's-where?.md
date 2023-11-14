@@ -70,6 +70,7 @@ Hand-made index of links to the most recent versions of the main results in Math
 ## T
 
 - [Tietze's extension theorem (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/numfun.v#L487)
+- [Tychonoff's theorem (0.6.6)](https://github.com/math-comp/analysis/blob/master/theories/topology.v#L3120)
 
 ## U
 

@@ -1,6 +1,6 @@
 # What's where in MathComp-Analysis?
 
-Hand made index of links to the most recent versions (as of 2023-11-08) of the main results in MathComp-Analysis:
+Hand-made index of links to the most recent versions of the main results in MathComp-Analysis:
 
 ## A
 
@@ -26,6 +26,7 @@ Hand made index of links to the most recent versions (as of 2023-11-08) of the m
 ## E
 
 - [Egorov's theorem (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/lebesgue_measure.v#L2150)
+- [Extreme value theorem (0.6.6)](https://github.com/math-comp/analysis/blob/master/theories/derive.v#L1313)
 
 ## F
 
@@ -50,14 +51,14 @@ Hand made index of links to the most recent versions (as of 2023-11-08) of the m
 - Lebesgue Differentiation theorem (PR)
 - [Lebesgue integral (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/lebesgue_integral.v#L901)
 - [Lebesgue measure (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/lebesgue_measure.v#L387)
-- Lebesgue-Stieltjes measure (master)
+- [Lebesgue-Stieltjes measure (0.6.6)](https://github.com/math-comp/analysis/blob/master/theories/lebesgue_stieltjes_measure.v#L489)
 - [Lusin's theorem (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/lebesgue_integral.v#L1738)
 
 ## M
 
 - [Markov's inequality (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/probability.v#L510)
 - [Mean Value Theorem (0.6.5)](https://github.com/math-comp/analysis/blob/master/theories/derive.v#L1456)
-- Minkowski's inequality (PR)
+- [Minkowski's inequality (0.6.6)](https://github.com/math-comp/analysis/blob/master/theories/hoelder.v#L412)
 - [Monotone classes (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/measure.v#L345)
 - [Monotone convergence theorem (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/lebesgue_integral.v#L2097)
 
@@ -76,9 +77,9 @@ Hand made index of links to the most recent versions (as of 2023-11-08) of the m
 
 ## V
 
-- Vitali's covering lemma finite case (PR)
-- Vitali's covering lemma infinite case (PR)
-- Vitali's covering theorem (PR)
+- [Vitali's covering lemma finite case (0.6.6)](https://github.com/math-comp/analysis/blob/master/theories/normedtype.v#L6451)
+- [Vitali's covering lemma infinite case (0.6.6)](https://github.com/math-comp/analysis/blob/master/theories/normedtype.v#L6691)
+- [Vitali's covering theorem (0.6.6)](https://github.com/math-comp/analysis/blob/master/theories/lebesgue_measure.v#L2156)
 
 ## Z
 

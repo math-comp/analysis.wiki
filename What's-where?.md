@@ -16,7 +16,7 @@ Hand-made index of links to the most recent versions of the main results in Math
 - [Cantelli's inequality (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/probability.v#L550)
 - [Caratheodory's measure extension theorem (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/measure.v#L4090)
 - [Chebyshev's inequality (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/probability.v#L527)
-- Chernoff bound (PR)
+- [Chernoff bound (0.6.6)](https://github.com/math-comp/analysis/blob/0.6.6/theories/probability.v#L533)
 
 ## D
 

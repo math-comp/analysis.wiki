@@ -4,6 +4,7 @@ Hand-made index of links to the most recent versions of the main results in Math
 
 ## A
 
+- [Alexandroff-Hausdorff theorem (PR)]
 - [Arzela-Ascoli's theorem (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/topology.v#L8036)
 
 ## B

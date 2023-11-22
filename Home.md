@@ -7,11 +7,23 @@
 - [Documentation](https://github.com/math-comp/analysis#documentation) (link inside the README)
   + [What's where?](https://github.com/math-comp/analysis/wiki/What's-where%3F)
 
-# Port to Hierarchy Builder
+# :new: Compatibility of MathComp-Analysis with MathComp 2
 
-PR targeting master should systematically be (forward)ported to the `hierarchy-builder` branch (use `cherry-pick`, **not** rebase **nor** merge).
+We plan to release a version of MathComp-Analysis compatible with MathComp 2 by January 2024.
+
+This version is in preparation as the branch `hierarchy-builder`.
+
+To maintain this branch up-to-date, PR targeting master should systematically be (forward)ported to the `hierarchy-builder` branch (use `cherry-pick`, **not** rebase **nor** merge).
 Any PR that is merged in the master branch should be tagged with the `TODO: HB port` label until an issue is open or a PR is submitted.
 Cf https://github.com/math-comp/analysis/issues?q=label%3A%22TODO%3A+HB+port%22 for the list of PR that have to be ported.
+
+Until a proper release, it is possible to use the current version of MathComp-Analysis compatible with MathComp 2 by doing the following:
+1. Clone the github repository of MathComp-Analysis
+2. checkout the `hierarchy-builder` branch
+3. `opam install ./coq-mathcomp-classical.opam`
+   and then `opam install ./coq-mathcomp-analysis.opam`
+
+This can be useful to port to MathComp 2 projects that depend on MathComp-Analysis.
 
 # Meetings
 

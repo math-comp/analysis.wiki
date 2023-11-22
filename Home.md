@@ -39,6 +39,8 @@ Date: TBD between 2023-12-04 and 2023-12-22 14:00-15:00 (Paris Time)
 - which keywords to add to opam files?
 - about documentation:
   + https://github.com/math-comp/analysis/issues/1071
+- release of MathComp-Analysis 1.0.0
+  + the documentation needs to be updated following in the `hiearchy-builder` branch
 
 ## Long-standing issues
 

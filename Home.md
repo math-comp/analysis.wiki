@@ -40,6 +40,8 @@ Date: 2023-12-21 at 14:00-15:00 (Paris Time)
   + https://github.com/math-comp/analysis/issues/1071
 - release of MathComp-Analysis 1.0.0
   + the documentation needs to be updated following in the `hiearchy-builder` branch
+- PR #1119 (adding a `contraposition` tactic)
+- making classical a standalone library
 
 ## Long-standing issues
 

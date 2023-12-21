@@ -29,34 +29,13 @@ This can be useful to port to MathComp 2 projects that depend on MathComp-Analys
 
 ## Next meeting
 
-Date: 2023-12-21 at 14:00-15:00 (Paris Time)
-- video : https://jitsi.riot.im/mathcomp_analysis
+Date: TBA between 2024-01-21--26 or 2024-02-05--09 at 14:00-15:00 (Paris Time)
+- poll: https://framadate.org/XMI2ZG5hAIoNdhjD
+- video: https://jitsi.riot.im/mathcomp_analysis
 
 ## Topics for the next meeting (please edit)
 
-- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2023-10-16-Meeting)
-- which keywords to add to opam files?
-- release of MathComp-Analysis 1.0.0
-  + the documentation needs to be updated following in the `hiearchy-builder` branch
-  + in particular `topology.v`
-  + or shall we release 1.0.0 without the doc updated?
-- release of MathComp-Analysis 0.6.7 before Christmas 
-- PR #1119 (adding a `contraposition` tactic)
-- making classical a standalone library
-- Zorn's variation:
-  + PR by Saikawa-san: https://github.com/math-comp/analysis/pull/1117
-- documentation using coq2html:
-  + here is a PR that does minimal changes https://github.com/math-comp/analysis/pull/1108
-  + the result can be seen: https://yoshihiro503.github.io/coq2html/
-  + still a few bugs but it does not use sed and allows for markdown
-  + drop coqdoc for the next release?
-  + issue related to documentation: https://github.com/math-comp/analysis/issues/1071
-- PR triaging:
-  + https://github.com/math-comp/analysis/pull/1029 (adapting) -> Pierre?
-  + https://github.com/math-comp/analysis/pull/1121 (lim sup)
-  + https://github.com/math-comp/analysis/pull/1083 (radon nikodym chain rule)
-    * looking for a reviewer?
-  + https://github.com/math-comp/analysis/pull/1122 (easy fix but that raises the question of the status of `forms.v`)
+- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2023-12-21-Meeting)
 
 ## Long-standing issues
 
@@ -74,6 +53,7 @@ Date: 2023-12-21 at 14:00-15:00 (Paris Time)
 
 ## Summary of the last meetings
 
+- [2023-12-21 Meeting](https://github.com/math-comp/analysis/wiki/2023-12-21-Meeting)
 - [2023-10-16 Meeting](https://github.com/math-comp/analysis/wiki/2023-10-16-Meeting)
 - [2023-07-27 Meeting](https://github.com/math-comp/analysis/wiki/2023-07-27-Meeting)
 - [2023-06-21 Meeting](https://github.com/math-comp/analysis/wiki/2023-06-21-Meeting)

@@ -40,6 +40,7 @@ Date: 2023-12-21 at 14:00-15:00 (Paris Time)
   + the documentation needs to be updated following in the `hiearchy-builder` branch
   + in particular `topology.v`
   + or shall we release 1.0.0 without the doc updated?
+- release of MathComp-Analysis 0.6.7 before Christmas 
 - PR #1119 (adding a `contraposition` tactic)
 - making classical a standalone library
 - Zorn's variation:

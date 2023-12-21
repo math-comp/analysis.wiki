@@ -47,6 +47,8 @@ Date: 2023-12-21 at 14:00-15:00 (Paris Time)
   + PR: https://github.com/math-comp/analysis/pull/1108
   + result: https://yoshihiro503.github.io/coq2html/
   + still a few bugs but it does not use sed and allows for markdown
+- PR triaging:
+  + https://github.com/math-comp/analysis/pull/1029 (adapting)
 
 ## Long-standing issues
 

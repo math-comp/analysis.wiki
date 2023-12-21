@@ -36,19 +36,23 @@ Date: 2023-12-21 at 14:00-15:00 (Paris Time)
 
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2023-10-16-Meeting)
 - which keywords to add to opam files?
-- about documentation:
-  + https://github.com/math-comp/analysis/issues/1071
 - release of MathComp-Analysis 1.0.0
   + the documentation needs to be updated following in the `hiearchy-builder` branch
+  + in particular `topology.v`
+  + or shall we release 1.0.0 without the doc updated?
 - PR #1119 (adding a `contraposition` tactic)
 - making classical a standalone library
-- Zorn's variation: https://github.com/math-comp/analysis/pull/1117
+- Zorn's variation:
+  + PR by Saikawa-san: https://github.com/math-comp/analysis/pull/1117
 - documentation using coq2html:
-  + PR: https://github.com/math-comp/analysis/pull/1108
-  + result: https://yoshihiro503.github.io/coq2html/
+  + here is a PR that does minimal changes https://github.com/math-comp/analysis/pull/1108
+  + the result can be seen: https://yoshihiro503.github.io/coq2html/
   + still a few bugs but it does not use sed and allows for markdown
+  + drop coqdoc for the next release?
+  + issue related to documentation: https://github.com/math-comp/analysis/issues/1071
 - PR triaging:
   + https://github.com/math-comp/analysis/pull/1029 (adapting)
+  + https://github.com/math-comp/analysis/pull/1121 (lim sup)
 
 ## Long-standing issues
 

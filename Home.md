@@ -53,6 +53,7 @@ Date: 2023-12-21 at 14:00-15:00 (Paris Time)
 - PR triaging:
   + https://github.com/math-comp/analysis/pull/1029 (adapting)
   + https://github.com/math-comp/analysis/pull/1121 (lim sup)
+  + https://github.com/math-comp/analysis/pull/1083 (radon nikodym chain rule)
 
 ## Long-standing issues
 

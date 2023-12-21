@@ -29,7 +29,7 @@ This can be useful to port to MathComp 2 projects that depend on MathComp-Analys
 
 ## Next meeting
 
-Date: TBA between 2024-01-21--26 or 2024-02-05--09 at 14:00-15:00 (Paris Time)
+Date: TBA between 2024-01-22--26 or 2024-02-05--09 at 14:00-15:00 (Paris Time)
 - poll: https://framadate.org/XMI2ZG5hAIoNdhjD
 - video: https://jitsi.riot.im/mathcomp_analysis
 

@@ -55,7 +55,7 @@ Date: 2023-12-21 at 14:00-15:00 (Paris Time)
   + https://github.com/math-comp/analysis/pull/1121 (lim sup)
   + https://github.com/math-comp/analysis/pull/1083 (radon nikodym chain rule)
     * looking for a reviewer?
-  + https://github.com/math-comp/analysis/pull/1122 (easy fixe)
+  + https://github.com/math-comp/analysis/pull/1122 (easy fix but that raises the question of the status of `forms.v`)
 
 ## Long-standing issues
 

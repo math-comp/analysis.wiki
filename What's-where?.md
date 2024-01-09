@@ -4,7 +4,7 @@ Hand-made index of links to the most recent versions of the main results in Math
 
 ## A
 
-- Alexandroff-Hausdorff theorem (master)
+- [Alexandroff-Hausdorff theorem (0.6.7)](https://github.com/math-comp/analysis/blob/0.6.7/theories/cantor.v#L540)
 - [Arzela-Ascoli's theorem (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/topology.v#L8036)
 
 ## B
@@ -16,7 +16,7 @@ Hand-made index of links to the most recent versions of the main results in Math
 
 - [Cantelli's inequality (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/probability.v#L550)
 - [Cantor-Bernstein theorem (0.6.6)](https://github.com/math-comp/analysis/blob/0.6.6/classical/cardinality.v#L189)
-- Cantor space (master)
+- [Cantor space (0.6.7)](https://github.com/math-comp/analysis/blob/0.6.7/theories/cantor.v#L47)
 - [Caratheodory's measure extension theorem (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/measure.v#L4090)
 - [Chebyshev's inequality (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/probability.v#L527)
 - [Chernoff bound (0.6.6)](https://github.com/math-comp/analysis/blob/0.6.6/theories/probability.v#L533)
@@ -29,7 +29,7 @@ Hand-made index of links to the most recent versions of the main results in Math
 ## E
 
 - [Egorov's theorem (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/lebesgue_measure.v#L2150)
-- [Extreme value theorem (0.6.6)](https://github.com/math-comp/analysis/blob/master/theories/derive.v#L1313)
+- [Extreme value theorem (0.6.6)](https://github.com/math-comp/analysis/blob/0.6.6/theories/derive.v#L1313)
 
 ## F
 
@@ -40,7 +40,7 @@ Hand-made index of links to the most recent versions of the main results in Math
 ## H
 
 - [Hahn decomposition theorem (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/charge.v#L661)
-- Hardy-Littlewood maximal inequality (PR)
+- [Hardy-Littlewood maximal inequality (0.6.7)](https://github.com/math-comp/analysis/blob/0.6.7/theories/lebesgue_integral.v#L5853)
 - [Hausdorff space (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/topology.v#L2875)
 - [Hoelder's inequality (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/hoelder.v#L179)
 

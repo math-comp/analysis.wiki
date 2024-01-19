@@ -19,11 +19,11 @@
 - NB: until version 0.5.4, the unique opam file used to be generated using
   https://github.com/coq-community/templates (and modifications were done in `meta.yml`)
 
-5. Close the milestone
-
-6. Generate the HTML documentation and PR to the MathComp website
+5. Generate the HTML documentation and PR to the MathComp website
 
 - update the link to the last version of the doc in `README.md`
+
+6. Close the milestone
 
 7. Draft the release
    - [github.com/math-comp/analysis/releases/new](https://github.com/math-comp/analysis/releases/new?tag=X.Y.Z&title=MathComp%20Analysis%20X.Y.Z&body=Compatible%20with%20MathComp%20X.Y.Z%2C%20...%0AThe%20main%20changes%20are%20...%0ASee%20the%20%5Bchangelog%5D%28https%3A%2F%2Fgithub.com%2Fmath-comp%2Fanalysis%2Fblob%2Fmaster%2FCHANGELOG.md%29)

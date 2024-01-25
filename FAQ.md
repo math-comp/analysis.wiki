@@ -1,4 +1,12 @@
-# Idioms
+# About MathComp-Analysis Versions
+
+**Q: Which version is compatible with MathComp 1.XY.Z?**
+
+**A:** The last version of MathComp-Analysis compatible with MathComp 1 is release 0.7.0.
+Prior versions are also compatible with MathComp 1.
+Since [2024-01-24], the `master` branch of MathComp-Analysis requires MathComp 2.
+
+# MathComp-Analysis Idioms
 
 **Q: How to introduce a positive real number?**
 

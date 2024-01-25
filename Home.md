@@ -10,10 +10,6 @@
 - [How to release](https://github.com/math-comp/analysis/wiki/HOWTORELEASE)
 - [How to bump](https://github.com/math-comp/analysis/wiki/How-to-bump)
 
-- Compatibility of MathComp-Analysis with MathComp 1
-  + The `master` branch of MathComp-Analysis requires MathComp 2.
-  + The last version of MathComp-Analysis compatible with MathComp 1 is release 0.7.0.
-
 # Meetings
 
 ## Next meeting

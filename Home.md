@@ -37,6 +37,9 @@ Date: TBA between 2024-01-22--26 or 2024-02-05--09 at 14:00-15:00 (Paris Time)
 
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2023-12-21-Meeting)
 
+- Issues triaging:
+  + https://github.com/math-comp/analysis/issues/1080
+
 ## Long-standing issues
 
 - Documentation:

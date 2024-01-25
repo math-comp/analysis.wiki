@@ -1,29 +1,18 @@
 # Guides
 
 - [FAQ](https://github.com/math-comp/analysis/wiki/FAQ)
-- [How to release](https://github.com/math-comp/analysis/wiki/HOWTORELEASE)
-- [How to document](https://github.com/math-comp/math-comp/wiki/How-to-document) (link to the MathComp wiki)
-- [How to bump](https://github.com/math-comp/analysis/wiki/How-to-bump)
 - [Documentation](https://github.com/math-comp/analysis#documentation) (link inside the README)
   + [What's where?](https://github.com/math-comp/analysis/wiki/What's-where%3F)
 
-# :new: Compatibility of MathComp-Analysis with MathComp 2
+- [How to contribute](https://github.com/math-comp/analysis/blob/master/CONTRIBUTING.md)
+- [How to document](https://github.com/math-comp/math-comp/wiki/How-to-document) (link to the MathComp wiki)
 
-We plan to release a version of MathComp-Analysis compatible with MathComp 2 by January 2024.
+- [How to release](https://github.com/math-comp/analysis/wiki/HOWTORELEASE)
+- [How to bump](https://github.com/math-comp/analysis/wiki/How-to-bump)
 
-This version is in preparation as the branch `hierarchy-builder`.
-
-To maintain this branch up-to-date, PR targeting master should systematically be (forward)ported to the `hierarchy-builder` branch (use `cherry-pick`, **not** rebase **nor** merge).
-Any PR that is merged in the master branch should be tagged with the `TODO: HB port` label until an issue is open or a PR is submitted.
-Cf https://github.com/math-comp/analysis/issues?q=label%3A%22TODO%3A+HB+port%22 for the list of PR that have to be ported.
-
-Until a proper release, it is possible to use the current version of MathComp-Analysis compatible with MathComp 2 by doing the following:
-1. Clone the github repository of MathComp-Analysis
-2. checkout the `hierarchy-builder` branch
-3. `opam install ./coq-mathcomp-classical.opam`
-   and then `opam install ./coq-mathcomp-analysis.opam`
-
-This can be useful to port to MathComp 2 projects that depend on MathComp-Analysis.
+- Compatibility of MathComp-Analysis with MathComp 1
+  + The `master` branch of MathComp-Analysis requires MathComp 2.
+  + The last version of MathComp-Analysis compatible with MathComp 1 is release 0.7.0.
 
 # Meetings
 
@@ -40,14 +29,12 @@ Date: TBA between 2024-01-22--26 or 2024-02-05--09 at 14:00-15:00 (Paris Time)
 - Issues triaging:
   + https://github.com/math-comp/analysis/issues/1080
 
-## Long-standing issues
+### Long-standing issues
 
 - Documentation:
-  + Enrich the "How to contribute" guide (https://github.com/math-comp/analysis/blob/master/CONTRIBUTING.md)
   + how to prove that something is a `nbhs`?
     * NB: already partially addressed in [FAQ](https://github.com/math-comp/analysis/wiki/FAQ)
     * impacted by the port to Hierarchy-builder [#915](https://github.com/math-comp/analysis/pull/915)
-- The merge of sequences and sums over general sets (see `esum.v` and `realsum.v`)
 - Simplification of the filter layer
   + see [#300](https://github.com/math-comp/analysis/pull/300) and [#282](https://github.com/math-comp/analysis/pull/282)
   + impacted by the port to Hierarchy-builder [#915](https://github.com/math-comp/analysis/pull/915)

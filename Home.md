@@ -22,6 +22,9 @@ Date: 2024-02-09 at 14:00-15:00 (Paris Time)
 
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2023-12-21-Meeting)
 
+- PR triaging:
+  + splitting `topology.v` [PR #1166](https://github.com/math-comp/analysis/pull/1166)
+
 - Questions from issues:
   + https://github.com/math-comp/analysis/issues/1080
   + https://github.com/math-comp/analysis/issues/1094

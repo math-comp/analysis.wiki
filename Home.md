@@ -50,6 +50,7 @@ Date: 2024-02-09 at 14:00-15:00 (Paris Time)
 - Questions from issues:
   + `sigma_finiteP` [issue #1080](https://github.com/math-comp/analysis/issues/1080)
   + `expRMm` [issue #1094](https://github.com/math-comp/analysis/issues/1094)
+  + about `patch` [issue #1100](https://github.com/math-comp/analysis/issues/1100)
 
 ### Long-standing issues
 

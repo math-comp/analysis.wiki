@@ -33,9 +33,11 @@ Date: 2024-02-09 at 14:00-15:00 (Paris Time)
   + about exports and `contra.v` [issue #1157](https://github.com/math-comp/analysis/issues/1157)
   + about the infamous monotonous [issue #1133](https://github.com/math-comp/analysis/issues/1133)
   + progress on [issue #1126](https://github.com/math-comp/analysis/issues/1126) ?
+  + time to address the simplification of the filter layer from the long-standing issues?
 
 - PR triaging:
   + splitting `topology.v` [PR #1166](https://github.com/math-comp/analysis/pull/1166)
+    * does it call for version 1.1.0
 
 - Questions from issues:
   + https://github.com/math-comp/analysis/issues/1080

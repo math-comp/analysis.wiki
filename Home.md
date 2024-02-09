@@ -23,9 +23,11 @@ Date: 2024-02-09 at 14:00-15:00 (Paris Time)
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2023-12-21-Meeting)
 
 - Announcements:
+  + Mathcomp-Analysis 0.7.0 has been released
+    * BTW, any clue about [issue #1169](https://github.com/math-comp/analysis/issues/1169) ?
   + MathComp-Analysis 1.0.0 has been released
-  + feedback on the https://github.com/math-comp/analysis/blob/master/README.md or about the documentation https://math-comp.github.io/analysis/htmldoc_1_0_0/index.html
-    are welcome
+  + feedback is welcome
+    * about the https://github.com/math-comp/analysis/blob/master/README.md
 
 - PR triaging:
   + splitting `topology.v` [PR #1166](https://github.com/math-comp/analysis/pull/1166)

@@ -29,6 +29,9 @@ Date: 2024-02-09 at 14:00-15:00 (Paris Time)
   + feedback is welcome
     * about the https://github.com/math-comp/analysis/blob/master/README.md
 
+- issue triaging:
+  + about exports and `contra.v` [issue #1157](https://github.com/math-comp/analysis/issues/1157)
+
 - PR triaging:
   + splitting `topology.v` [PR #1166](https://github.com/math-comp/analysis/pull/1166)
 

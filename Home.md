@@ -14,44 +14,13 @@
 
 ## Next meeting
 
-Date: 2024-02-09 at 14:00-15:00 (Paris Time)
-- poll: https://framadate.org/XMI2ZG5hAIoNdhjD
+Date: TBD 2024-03/2024-04 at 14:00-15:00 (Paris Time)
+- poll: TBD
 - video: https://jitsi.riot.im/mathcomp_analysis
 
 ## Topics for the next meeting (please edit)
 
-- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2023-12-21-Meeting)
-
-- Announcements:
-  + Mathcomp-Analysis 0.7.0 has been released
-    * BTW, any clue about [issue #1169](https://github.com/math-comp/analysis/issues/1169) ?
-  + MathComp-Analysis 1.0.0 has been released
-  + feedback is welcome
-    * about the https://github.com/math-comp/analysis/blob/master/README.md
-
-- issue triaging:
-  + about exports and `contra.v` [issue #1157](https://github.com/math-comp/analysis/issues/1157)
-  + about the infamous monotonous [issue #1133](https://github.com/math-comp/analysis/issues/1133)
-  + progress on [issue #1126](https://github.com/math-comp/analysis/issues/1126) ?
-  + time to address the simplification of the filter layer from the long-standing issues?
-
-- PR triaging:
-  + splitting `topology.v` [PR #1166](https://github.com/math-comp/analysis/pull/1166)
-    * does it call for version 1.1.0
-  + `mulr_rev` [PR #1122](https://github.com/math-comp/analysis/pull/1122)
-    * already discussed during the last meeting
-    * failed to figure out how to take advantage of `R^C` from MathComp
-  + report on [issue #965](https://github.com/math-comp/analysis/issues/965)
-    * recently merged: total_variation [PR #1118](https://github.com/math-comp/analysis/pull/1118)
-    * to be merged: LDT [PR #1065](https://github.com/math-comp/analysis/pull/1065)
-      - if would help if somebody can check
-      - `locally_integrable`, `integrable` w.r.t. `setT`?!
-
-- Questions from issues:
-  + `sigma_finiteP` [issue #1080](https://github.com/math-comp/analysis/issues/1080)
-  + `expRMm` [issue #1094](https://github.com/math-comp/analysis/issues/1094)
-  + about `patch` [issue #1100](https://github.com/math-comp/analysis/issues/1100)
-  + `+` vs. `\+` [issue #1077](https://github.com/math-comp/analysis/issues/1077)
+- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2024-02-09-Meeting)
 
 ### Long-standing issues
 
@@ -67,6 +36,7 @@ Date: 2024-02-09 at 14:00-15:00 (Paris Time)
 
 ## Summary of the last meetings
 
+- [2024-02-09 Meeting](https://github.com/math-comp/analysis/wiki/2024-02-09-Meeting)
 - [2023-12-21 Meeting](https://github.com/math-comp/analysis/wiki/2023-12-21-Meeting)
 - [2023-10-16 Meeting](https://github.com/math-comp/analysis/wiki/2023-10-16-Meeting)
 - [2023-07-27 Meeting](https://github.com/math-comp/analysis/wiki/2023-07-27-Meeting)

@@ -40,8 +40,8 @@ Date: 2024-02-09 at 14:00-15:00 (Paris Time)
     * does it call for version 1.1.0
 
 - Questions from issues:
-  + https://github.com/math-comp/analysis/issues/1080
-  + https://github.com/math-comp/analysis/issues/1094
+  + https://github.com/math-comp/analysis/issues/1080 (`sigma_finiteP`)
+  + https://github.com/math-comp/analysis/issues/1094 (`expRMm`)
 
 ### Long-standing issues
 

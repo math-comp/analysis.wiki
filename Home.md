@@ -32,6 +32,7 @@ Date: 2024-02-09 at 14:00-15:00 (Paris Time)
 - issue triaging:
   + about exports and `contra.v` [issue #1157](https://github.com/math-comp/analysis/issues/1157)
   + about the infamous monotonous [issue #1133](https://github.com/math-comp/analysis/issues/1133)
+  + progress on [issue #1126](https://github.com/math-comp/analysis/issues/1126) ?
 
 - PR triaging:
   + splitting `topology.v` [PR #1166](https://github.com/math-comp/analysis/pull/1166)

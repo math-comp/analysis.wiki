@@ -38,10 +38,14 @@ Date: 2024-02-09 at 14:00-15:00 (Paris Time)
 - PR triaging:
   + splitting `topology.v` [PR #1166](https://github.com/math-comp/analysis/pull/1166)
     * does it call for version 1.1.0
+  + `mulr_rev` [PR #1122](https://github.com/math-comp/analysis/pull/1122)
+    * already discussed during the last meeting
+    * failed to figure out how to take advantage of `R^C` from MathComp
   + report on [issue #965](https://github.com/math-comp/analysis/issues/965)
     * recently merged: total_variation [PR #1118](https://github.com/math-comp/analysis/pull/1118)
     * to be merged: LDT [PR #1065](https://github.com/math-comp/analysis/pull/1065)
-      - need input
+      - if would help if somebody can check
+      - `locally_integrable`, `integrable` w.r.t. `setT`?!
 
 - Questions from issues:
   + `sigma_finiteP` [issue #1080](https://github.com/math-comp/analysis/issues/1080)

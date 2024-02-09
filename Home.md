@@ -38,10 +38,14 @@ Date: 2024-02-09 at 14:00-15:00 (Paris Time)
 - PR triaging:
   + splitting `topology.v` [PR #1166](https://github.com/math-comp/analysis/pull/1166)
     * does it call for version 1.1.0
+  + report on [issue #965](https://github.com/math-comp/analysis/issues/965)
+    * recently merged: total_variation [PR #1118](https://github.com/math-comp/analysis/pull/1118)
+    * to be merged: LDT [PR #1065](https://github.com/math-comp/analysis/pull/1065)
+      - need input
 
 - Questions from issues:
-  + https://github.com/math-comp/analysis/issues/1080 (`sigma_finiteP`)
-  + https://github.com/math-comp/analysis/issues/1094 (`expRMm`)
+  + `sigma_finiteP` [issue #1080](https://github.com/math-comp/analysis/issues/1080)
+  + `expRMm` [issue #1094](https://github.com/math-comp/analysis/issues/1094)
 
 ### Long-standing issues
 

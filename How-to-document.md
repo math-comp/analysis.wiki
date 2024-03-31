@@ -52,7 +52,7 @@ Basic rules for comments in scripts:
   + it is better to put the date and the name of the author with a TODO or an NB
 - Markdown is expected to be privileged over `coqdoc` markup language, in particular:
   + section names can also appear within the file:
-`(**md ## level1sectionname *)`, `(**md ### level2sectionname *)`
+`(**md ## level1sectionname *)`, `(**md ### level2sectionname *)`, etc.
   + bullets:
 ```
 (**md list of blahs

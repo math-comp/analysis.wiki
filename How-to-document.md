@@ -15,11 +15,11 @@ Basic rules for comments in scripts:
 - definitions and notations should be documented in the header
   + mathematical structures are expected to come first
     * unless there is a good reason, HB mixins and factories are presented as "interfaces"
-	* it is ok to reduce the amount of documentation by assuming that the user will use `HB.about` and `HB.howto`.
+	* it is ok to reduce the amount of documentation by assuming that the user will use `HB.about` and `HB.howto`
   + notations should appear soon after the definitions
   + lemmas are not documented by default because it is too difficult
-    to do so while keeping the documentation readable. There are some
-	exceptions for some particularly important theorems.
+    to do so while keeping the documentation readable; there are some
+	exceptions for some particularly important theorems
 - only sentences are expected to end with a "."
 - typical header (in Markdown):
 ```

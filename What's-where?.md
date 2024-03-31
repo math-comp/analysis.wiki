@@ -34,6 +34,7 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 ## F
 
 - [Fatou's lemma (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/lebesgue_integral.v#L2349)
+- [First Fundamental Theorem of Calculus for the Lebesgue Integral (1.1.0)](https://github.com/math-comp/analysis/blob/1.1.0/theories/ftc.v#L182)
 - [Fubini-Tonelli (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/lebesgue_integral.v#L5284)
 - [Fubini's theorem (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/lebesgue_integral.v#L5489)
 
@@ -50,11 +51,11 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 
 ## L
 
-- Lebesgue's density theorem (PR)
-- Lebesgue Differentiation theorem (PR)
+- [Lebesgue's density theorem (1.1.0)](https://github.com/math-comp/analysis/blob/1.1.0/theories/lebesgue_integral.v#L6653)
+- [Lebesgue Differentiation theorem (1.1.0)](https://github.com/math-comp/analysis/blob/1.1.0/theories/lebesgue_integral.v#L6573)
 - [Lebesgue integral (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/lebesgue_integral.v#L901)
 - [Lebesgue measure (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/lebesgue_measure.v#L387)
-- [Lebesgue-Stieltjes measure (0.6.6)](https://github.com/math-comp/analysis/blob/master/theories/lebesgue_stieltjes_measure.v#L489)
+- [Lebesgue-Stieltjes measure (0.6.6)](https://github.com/math-comp/analysis/blob/0.6.6/theories/lebesgue_stieltjes_measure.v#L489)
 - [Lusin's theorem (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/lebesgue_integral.v#L1738)
 
 ## M

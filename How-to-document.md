@@ -51,11 +51,8 @@ Basic rules for comments in scripts:
   + however, TODOs should better be github issues
   + it is better to put the date and the name of the author with a TODO or an NB
 - Markdown is expected to be privileged over `coqdoc` markup language, in particular:
-  + section names can also appear within the file
-```
-(**md ## level1sectionname *)
-(**md ### level2sectionname *)
-```
+  + section names can also appear within the file:
+`(**md ## level1sectionname *)`, `(**md ### level2sectionname *)`
   + bullets:
 ```
 (**md list of blahs

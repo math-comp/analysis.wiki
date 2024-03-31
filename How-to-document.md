@@ -50,12 +50,13 @@ Basic rules for comments in scripts:
 - we may indicate clearly when a comment is a todo (`TODO`:) or a memo (`NB:`)
   + however, TODOs should better be github issues
   + it is better to put the date and the name of the author with a TODO or an NB
-- section names can also appear within the file
+- Markdown is expected to be privileged over `coqdoc` markup language, in particular:
+  + section names can also appear within the file
 ```
 (**md ## level1sectionname *)
 (**md ### level2sectionname *)
 ```
-- bullets:
+  + bullets:
 ```
 (**md list of blahs
 - blah 1

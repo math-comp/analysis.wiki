@@ -1,6 +1,6 @@
 # What's where in MathComp-Analysis?
 
-Hand-made index of links to the most recent versions of the main results in MathComp-Analysis:
+Hand-made index of links to the main results in MathComp-Analysis (not necessarily their most recent version):
 
 ## A
 

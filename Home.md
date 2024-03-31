@@ -5,7 +5,7 @@
   + [What's where?](https://github.com/math-comp/analysis/wiki/What's-where%3F)
 
 - [How to contribute](https://github.com/math-comp/analysis/blob/master/CONTRIBUTING.md)
-- [How to document](https://github.com/math-comp/math-comp/wiki/How-to-document) (link to the MathComp wiki)
+- [How to document](https://github.com/math-comp/analysis/wiki/How-to-document)
 
 - [How to release](https://github.com/math-comp/analysis/wiki/HOWTORELEASE)
 - [How to bump](https://github.com/math-comp/analysis/wiki/How-to-bump)

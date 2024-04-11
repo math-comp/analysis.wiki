@@ -17,11 +17,11 @@
 Date: 2024-04-16 at 14:00-15:00 (Paris Time)
 - video: https://jitsi.riot.im/mathcomp_analysis
 
-## Topics for the next meeting (please edit)
+### Topics (please edit) :writing_hand:
 
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2024-02-09-Meeting)
 
-### Long-standing issues
+#### Long-standing issues
 
 - Documentation:
   + how to prove that something is a `nbhs`?
@@ -33,46 +33,53 @@ Date: 2024-04-16 at 14:00-15:00 (Paris Time)
 - Issue related to Landau:
    + typechecking in Landau notations using `derive.v`
 
-## Summary of the last meetings
+## Minutes
 
-- [2024-02-09 Meeting](https://github.com/math-comp/analysis/wiki/2024-02-09-Meeting)
-- [2023-12-21 Meeting](https://github.com/math-comp/analysis/wiki/2023-12-21-Meeting)
-- [2023-10-16 Meeting](https://github.com/math-comp/analysis/wiki/2023-10-16-Meeting)
-- [2023-07-27 Meeting](https://github.com/math-comp/analysis/wiki/2023-07-27-Meeting)
-- [2023-06-21 Meeting](https://github.com/math-comp/analysis/wiki/2023-06-21-Meeting)
-- [2023-04-20 Meeting](https://github.com/math-comp/analysis/wiki/2023-04-20-Meeting)
-- [2023-02-06 Meeting](https://github.com/math-comp/analysis/wiki/2023-02-06-Meeting)
-- [2022-11-22 Meeting](https://github.com/math-comp/analysis/wiki/2022-11-22-Meeting)
-- [2022-09-22 Meeting](https://github.com/math-comp/analysis/wiki/2022-09-22-Meeting)
-- [2022-07-27 Meeting](https://github.com/math-comp/analysis/wiki/2022-07-27-Meeting)
-- [2022-04-12 Meeting](https://github.com/math-comp/analysis/wiki/2022-04-12-Meeting)
-- [2022-02-24 Meeting](https://github.com/math-comp/analysis/wiki/2022-02-24-Meeting)
-- [2022-01-20 Meeting](https://github.com/math-comp/analysis/wiki/2022-01-20-Meeting)
-- [2021-12-16 Meeting](https://github.com/math-comp/analysis/wiki/2021-12-16-Meeting)
-- [2021-09-28 Meeting](https://github.com/math-comp/analysis/wiki/2021-09-28-Meeting)
-- [2021-07-22 Meeting](https://github.com/math-comp/analysis/wiki/2021-07-22-Meeting)
-- [2021-06-22 Meeting](https://github.com/math-comp/analysis/wiki/2021-06-22-Meeting)
-- [2021-05-27 Meeting](https://github.com/math-comp/analysis/wiki/2021-05-27-Meeting)
-- [2021-03-26 Meeting](https://github.com/math-comp/analysis/wiki/2021-03-26-Meeting)
-- [2021-01-26 Meeting](https://github.com/math-comp/analysis/wiki/2021-01-26-Meeting)
-- [2020-12-17 Meeting](https://github.com/math-comp/analysis/wiki/2020-12-17-Meeting)
-- [2020-11-05 Meeting](https://github.com/math-comp/analysis/wiki/2020-11-05-Meeting)
-- [2020-09-28 Meeting](https://github.com/math-comp/analysis/wiki/2020-09-28-Meeting)
-- [2020-09-04 Meeting](https://github.com/math-comp/analysis/wiki/2020-09-04-Meeting)
-- [2020-07-24 Meeting](https://github.com/math-comp/analysis/wiki/2020-07-24-Meeting)
-- [2020-06-17 Meeting](https://github.com/math-comp/analysis/wiki/2020-06-17-Meeting)
-- [2020-05-25 Meeting](https://github.com/math-comp/analysis/wiki/2020-05-25-Meeting)
-- [2020-05-07 Meeting](https://github.com/math-comp/analysis/wiki/2020-05-07-Meeting)
-- [2019-12-16]
-- [2019-09-26]
-- [2019-07-18]
-- [2019-06-28]
-- [2019-06-27]
-- [2019-06-07]
-- [2019-05-27]
-- [2019-05-14]
-- [2019-05-09]
-- [2019-03-26 Meeting](https://github.com/math-comp/analysis/wiki/2019-03-26-Meeting)
-- [2019-02-27] (minutes lost?)
-- [2018-12-12 Meeting](https://github.com/math-comp/analysis/wiki/2018-12-12-Meeting)
-- [2018-11-08 Meeting](https://github.com/math-comp/analysis/wiki/2018-11-08-Meeting)
+- 2024
+  + [2024-02-09](https://github.com/math-comp/analysis/wiki/2024-02-09-Meeting)
+- 2023
+  + [2023-12-21](https://github.com/math-comp/analysis/wiki/2023-12-21-Meeting)
+  + [2023-10-16](https://github.com/math-comp/analysis/wiki/2023-10-16-Meeting)
+  + [2023-07-27](https://github.com/math-comp/analysis/wiki/2023-07-27-Meeting)
+  + [2023-06-21](https://github.com/math-comp/analysis/wiki/2023-06-21-Meeting)
+  + [2023-04-20](https://github.com/math-comp/analysis/wiki/2023-04-20-Meeting)
+  + [2023-02-06](https://github.com/math-comp/analysis/wiki/2023-02-06-Meeting)
+- 2022
+  + [2022-11-22](https://github.com/math-comp/analysis/wiki/2022-11-22-Meeting)
+  + [2022-09-22](https://github.com/math-comp/analysis/wiki/2022-09-22-Meeting)
+  + [2022-07-27](https://github.com/math-comp/analysis/wiki/2022-07-27-Meeting)
+  + [2022-04-12](https://github.com/math-comp/analysis/wiki/2022-04-12-Meeting)
+  + [2022-02-24](https://github.com/math-comp/analysis/wiki/2022-02-24-Meeting)
+  + [2022-01-20](https://github.com/math-comp/analysis/wiki/2022-01-20-Meeting)
+- 2021
+  + [2021-12-16](https://github.com/math-comp/analysis/wiki/2021-12-16-Meeting)
+  + [2021-09-28](https://github.com/math-comp/analysis/wiki/2021-09-28-Meeting)
+  + [2021-07-22](https://github.com/math-comp/analysis/wiki/2021-07-22-Meeting)
+  + [2021-06-22](https://github.com/math-comp/analysis/wiki/2021-06-22-Meeting)
+  + [2021-05-27](https://github.com/math-comp/analysis/wiki/2021-05-27-Meeting)
+  + [2021-03-26](https://github.com/math-comp/analysis/wiki/2021-03-26-Meeting)
+  + [2021-01-26](https://github.com/math-comp/analysis/wiki/2021-01-26-Meeting)
+- 2020
+  + [2020-12-17](https://github.com/math-comp/analysis/wiki/2020-12-17-Meeting)
+  + [2020-11-05](https://github.com/math-comp/analysis/wiki/2020-11-05-Meeting)
+  + [2020-09-28](https://github.com/math-comp/analysis/wiki/2020-09-28-Meeting)
+  + [2020-09-04](https://github.com/math-comp/analysis/wiki/2020-09-04-Meeting)
+  + [2020-07-24](https://github.com/math-comp/analysis/wiki/2020-07-24-Meeting)
+  + [2020-06-17](https://github.com/math-comp/analysis/wiki/2020-06-17-Meeting)
+  + [2020-05-25](https://github.com/math-comp/analysis/wiki/2020-05-25-Meeting)
+  + [2020-05-07](https://github.com/math-comp/analysis/wiki/2020-05-07-Meeting)
+- 2019
+  + [2019-12-16]
+  + [2019-09-26]
+  + [2019-07-18]
+  + [2019-06-28]
+  + [2019-06-27]
+  + [2019-06-07]
+  + [2019-05-27]
+  + [2019-05-14]
+  + [2019-05-09]
+  + [2019-03-26](https://github.com/math-comp/analysis/wiki/2019-03-26-Meeting)
+  + [2019-02-27] (minutes lost?)
+- 2018
+  + [2018-12-12](https://github.com/math-comp/analysis/wiki/2018-12-12-Meeting)
+  + [2018-11-08](https://github.com/math-comp/analysis/wiki/2018-11-08-Meeting)

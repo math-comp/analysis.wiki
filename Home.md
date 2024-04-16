@@ -14,28 +14,12 @@
 
 ## Next meeting
 
-Date: 2024-04-16 at 14:00-15:00 (Paris Time)
+Date: TBD during 2024-06 at 14:00-15:00 (Paris Time)
 - visio: https://jitsi.riot.im/mathcomp_analysis
 
 ### Topics (please edit) :writing_hand:
 
-- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2024-02-09-Meeting)
-- announcements:
-  + [new documentation](https://math-comp.github.io/analysis/htmldoc_1_1_0/index.html)
-    + report issues here: https://github.com/affeldt-aist/coq2html
-  + next release 1.2.0 by May
-- [separating pointed out of topological](https://github.com/math-comp/analysis/pull/1191)
-  + related issue: [splitting `topology.v`](https://github.com/math-comp/analysis/issues/1167)
-- [new proof of Zorn's lemma](https://github.com/math-comp/analysis/pull/1198)
-  + related PR: [Zorn's variant](https://github.com/math-comp/analysis/pull/1117)
-- [bernoulli, binomial, and uniform probability measures](https://github.com/math-comp/analysis/pull/895)
-- PR triaging:
-  + [lemmas about `total_variation`](https://github.com/math-comp/analysis/pull/1209)
-  + [moving `mulr_rev`](https://github.com/math-comp/analysis/pull/1122)
-  + [minor generalizations](https://github.com/math-comp/analysis/pull/1210)
-- issue triaging:
-  + nameing `notin_set` [issue 1190](https://github.com/math-comp/analysis/issues/1190)
-  + about `uniform_bigO.v` [issue 1141](https://github.com/math-comp/analysis/issues/1141)
+- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2024-04-16-Meeting)
 
 #### Long-standing issues
 
@@ -52,6 +36,7 @@ Date: 2024-04-16 at 14:00-15:00 (Paris Time)
 ## Minutes
 
 - 2024
+  + [2024-04-17](https://github.com/math-comp/analysis/wiki/2024-04-17-Meeting)
   + [2024-02-09](https://github.com/math-comp/analysis/wiki/2024-02-09-Meeting)
 - 2023
   + [2023-12-21](https://github.com/math-comp/analysis/wiki/2023-12-21-Meeting)

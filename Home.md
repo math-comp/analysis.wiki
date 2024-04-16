@@ -15,7 +15,7 @@
 ## Next meeting
 
 Date: 2024-04-16 at 14:00-15:00 (Paris Time)
-- video: https://jitsi.riot.im/mathcomp_analysis
+- visio: https://jitsi.riot.im/mathcomp_analysis
 
 ### Topics (please edit) :writing_hand:
 

@@ -23,11 +23,12 @@ Date: 2024-04-16 at 14:00-15:00 (Paris Time)
 - [separating pointed out of topological](https://github.com/math-comp/analysis/pull/1191)
   + related issue: [splitting `topology.v`](https://github.com/math-comp/analysis/issues/1167)
 - [new proof of Zorn's lemma](https://github.com/math-comp/analysis/pull/1198)
-  + related PR: https://github.com/math-comp/analysis/pull/1117
+  + related PR: [Zorn's variant](https://github.com/math-comp/analysis/pull/1117)
 - [bernoulli, binomial, and uniform probability measures](https://github.com/math-comp/analysis/pull/895)
 - PR triaging:
   + [lemmas about `total_variation`](https://github.com/math-comp/analysis/pull/1209)
   + [moving `mulr_rev`](https://github.com/math-comp/analysis/pull/1122)
+  + [minor generalizations](https://github.com/math-comp/analysis/pull/1210)
 - issue triaging:
   + nameing `notin_set` [issue 1190](https://github.com/math-comp/analysis/issues/1190)
   + about `uniform_bigO.v` [issue 1141](https://github.com/math-comp/analysis/issues/1141)

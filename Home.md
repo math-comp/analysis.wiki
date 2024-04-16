@@ -20,6 +20,10 @@ Date: 2024-04-16 at 14:00-15:00 (Paris Time)
 ### Topics (please edit) :writing_hand:
 
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2024-02-09-Meeting)
+- announcements:
+  + [new documentation](https://math-comp.github.io/analysis/htmldoc_1_1_0/index.html)
+    + report issues here: https://github.com/affeldt-aist/coq2html
+  + next release 1.2.0 by May
 - [separating pointed out of topological](https://github.com/math-comp/analysis/pull/1191)
   + related issue: [splitting `topology.v`](https://github.com/math-comp/analysis/issues/1167)
 - [new proof of Zorn's lemma](https://github.com/math-comp/analysis/pull/1198)

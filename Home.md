@@ -36,7 +36,7 @@ Date: TBD during 2024-06 at 14:00-15:00 (Paris Time)
 ## Minutes
 
 - 2024
-  + [2024-04-17](https://github.com/math-comp/analysis/wiki/2024-04-17-Meeting)
+  + [2024-04-16](https://github.com/math-comp/analysis/wiki/2024-04-16-Meeting)
   + [2024-02-09](https://github.com/math-comp/analysis/wiki/2024-02-09-Meeting)
 - 2023
   + [2023-12-21](https://github.com/math-comp/analysis/wiki/2023-12-21-Meeting)

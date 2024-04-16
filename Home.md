@@ -31,8 +31,9 @@ Date: 2024-04-16 at 14:00-15:00 (Paris Time)
 - PR triaging:
   + https://github.com/math-comp/analysis/pull/1209
   + https://github.com/math-comp/analysis/pull/1122
-- issue triaing:
-  + https://github.com/math-comp/analysis/issues/1190
+- issue triaging:
+  + nameing `notin_set` [issue 1190](https://github.com/math-comp/analysis/issues/1190)
+  + about `uniform_bigO.v` [issue 1141](https://github.com/math-comp/analysis/issues/1141)
 
 #### Long-standing issues
 

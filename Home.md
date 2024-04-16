@@ -20,16 +20,13 @@ Date: 2024-04-16 at 14:00-15:00 (Paris Time)
 ### Topics (please edit) :writing_hand:
 
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2024-02-09-Meeting)
-- separating pointed out of topological 
-  https://github.com/math-comp/analysis/pull/1191
+- [separating pointed out of topological](https://github.com/math-comp/analysis/pull/1191)
   + related issue: https://github.com/math-comp/analysis/issues/1167
-- wochoice
-  https://github.com/math-comp/analysis/pull/1198
+- [new proof of Zorn's lemma](https://github.com/math-comp/analysis/pull/1198)
   + related PR: https://github.com/math-comp/analysis/pull/1117
-- bernoulli probability measure
-  https://github.com/math-comp/analysis/pull/895
+- [bernoulli, binomial, and uniform probability measures](https://github.com/math-comp/analysis/pull/895)
 - PR triaging:
-  + https://github.com/math-comp/analysis/pull/1209
+  + [lemmas about `total_variation`](https://github.com/math-comp/analysis/pull/1209)
   + https://github.com/math-comp/analysis/pull/1122
 - issue triaging:
   + nameing `notin_set` [issue 1190](https://github.com/math-comp/analysis/issues/1190)

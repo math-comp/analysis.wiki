@@ -21,6 +21,8 @@ Date: TBD during 2024-06 at 14:00-15:00 (Paris Time)
 
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2024-04-16-Meeting)
 
+- merge the [Banach-Steinhaus PR](https://github.com/math-comp/analysis/pull/334)?
+
 #### Long-standing issues
 
 - Documentation:

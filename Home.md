@@ -23,6 +23,8 @@ Date: TBD during 2024-06 at 14:00-15:00 (Paris Time)
 
 - merge the [Banach-Steinhaus PR](https://github.com/math-comp/analysis/pull/334)?
 
+- is it ok for us (users of the standard Coq library) to extend the `core` Hint database?
+
 #### Long-standing issues
 
 - Documentation:

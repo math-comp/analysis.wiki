@@ -74,17 +74,17 @@ Date: TBD during 2024-06 at 14:00-15:00 (Paris Time)
   + [2020-05-25](https://github.com/math-comp/analysis/wiki/2020-05-25-Meeting)
   + [2020-05-07](https://github.com/math-comp/analysis/wiki/2020-05-07-Meeting)
 - 2019
-  + [2019-12-16]
-  + [2019-09-26]
-  + [2019-07-18]
-  + [2019-06-28]
-  + [2019-06-27]
-  + [2019-06-07]
-  + [2019-05-27]
-  + [2019-05-14]
-  + [2019-05-09]
+  + 2019-12-16
+  + 2019-09-26
+  + 2019-07-18
+  + 2019-06-28
+  + 2019-06-27
+  + 2019-06-07
+  + 2019-05-27
+  + 2019-05-14
+  + 2019-05-09
   + [2019-03-26](https://github.com/math-comp/analysis/wiki/2019-03-26-Meeting)
-  + [2019-02-27] (minutes lost?)
+  + 2019-02-27 (minutes lost?)
 - 2018
   + [2018-12-12](https://github.com/math-comp/analysis/wiki/2018-12-12-Meeting)
   + [2018-11-08](https://github.com/math-comp/analysis/wiki/2018-11-08-Meeting)

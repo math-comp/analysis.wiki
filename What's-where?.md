@@ -10,7 +10,7 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 ## B
 
 - [Bachmann-Landau notations (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/landau.v)
-- Bernoulli probability measure (PR)
+- [Bernoulli probability measure (1.2.0)](https://github.com/math-comp/analysis/blob/1.2.0/theories/probability.v#L873)
 
 ## C
 
@@ -23,7 +23,7 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 
 ## D
 
-- [Dynkin system (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/measure.v#L343)
+- [Dynkin system (1.2.0)](https://github.com/math-comp/analysis/blob/1.2.0/theories/measure.v#L400)
 - [Dominated convergence theorem (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/lebesgue_integral.v#L4188)
 
 ## E
@@ -42,6 +42,7 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 
 - [Hahn decomposition theorem (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/charge.v#L661)
 - [Hardy-Littlewood maximal inequality (0.6.7)](https://github.com/math-comp/analysis/blob/0.6.7/theories/lebesgue_integral.v#L5853)
+- Hausdorff maximal principle (PR)
 - [Hausdorff space (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/topology.v#L2875)
 - [Hoelder's inequality (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/hoelder.v#L179)
 
@@ -51,6 +52,7 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 
 ## L
 
+- [Lambda system (1.2.0)](https://github.com/math-comp/analysis/blob/1.2.0/theories/measure.v#L405)
 - [Lebesgue's density theorem (1.1.0)](https://github.com/math-comp/analysis/blob/1.1.0/theories/lebesgue_integral.v#L6653)
 - [Lebesgue Differentiation theorem (1.1.0)](https://github.com/math-comp/analysis/blob/1.1.0/theories/lebesgue_integral.v#L6573)
 - [Lebesgue integral (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/lebesgue_integral.v#L901)
@@ -63,7 +65,6 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 - [Markov's inequality (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/probability.v#L510)
 - [Mean Value Theorem (0.6.5)](https://github.com/math-comp/analysis/blob/master/theories/derive.v#L1456)
 - [Minkowski's inequality (0.6.6)](https://github.com/math-comp/analysis/blob/master/theories/hoelder.v#L412)
-- [Monotone classes (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/measure.v#L345)
 - [Monotone convergence theorem (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/lebesgue_integral.v#L2097)
 
 ## R
@@ -85,6 +86,10 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 - [Vitali's covering lemma finite case (0.6.6)](https://github.com/math-comp/analysis/blob/master/theories/normedtype.v#L6451)
 - [Vitali's covering lemma infinite case (0.6.6)](https://github.com/math-comp/analysis/blob/master/theories/normedtype.v#L6691)
 - [Vitali's covering theorem (0.6.6)](https://github.com/math-comp/analysis/blob/master/theories/lebesgue_measure.v#L2156)
+
+## W
+
+- Well-ordering principle (PR)
 
 ## Z
 

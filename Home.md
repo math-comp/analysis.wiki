@@ -26,6 +26,8 @@ Date: between 2024-06-26 (Paris Time)
 
 - is it ok for us (users of the standard Coq library) to extend the `core` Hint database?
 
+- take a decision about https://github.com/math-comp/analysis/pull/1191 (topology without pointed types)
+
 #### Long-standing issues
 
 - Documentation:

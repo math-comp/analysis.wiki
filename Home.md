@@ -30,11 +30,14 @@ Date: between 2024-06-26 (Paris Time)
     * under review
 
 - take a decision about https://github.com/math-comp/analysis/pull/1191 (topology without pointed types)
+  + Zachary cannot be here but it seems that preserving backward-compatibility is beyond our resources
 
 - questions raised recently:
   + is it ok for us (users of the standard Coq library) to extend the `core` Hint database?
   + generalization of `{mfun _ >-> _}`? (as in [PR 672](https://github.com/math-comp/analysis/pull/672))
   + move `signed.v` and `constructive_ereal.v` to `classical`?
+  + question about `patch` in [issue 1100](https://github.com/math-comp/analysis/issues/1100)
+    * this is done in this PR: https://github.com/math-comp/analysis/pull/1246/
 
 - floor, ceil, etc. subsumed by MathComp:
   + [PR 1244](https://github.com/math-comp/analysis/pull/1244)

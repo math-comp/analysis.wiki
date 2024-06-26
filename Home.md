@@ -38,6 +38,7 @@ Date: between 2024-06-26 (Paris Time)
   + move `signed.v` and `constructive_ereal.v` to `classical`?
   + question about `patch` in [issue 1100](https://github.com/math-comp/analysis/issues/1100)
     * this is done in this PR: https://github.com/math-comp/analysis/pull/1246/
+  + about the `semi_` prefix in `measure.v` [issue 1072](https://github.com/math-comp/analysis/issues/1072)
 
 - floor, ceil, etc. subsumed by MathComp:
   + [PR 1244](https://github.com/math-comp/analysis/pull/1244)

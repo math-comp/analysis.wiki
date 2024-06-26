@@ -34,6 +34,7 @@ Date: between 2024-06-26 (Paris Time)
 - questions raised recently:
   + is it ok for us (users of the standard Coq library) to extend the `core` Hint database?
   + generalization of `{mfun _ >-> _}`? (as in [PR 672](https://github.com/math-comp/analysis/pull/672))
+  + move `signed.v` and `constructive_ereal.v` to `classical`?
 
 - floor, ceil, etc. subsumed by MathComp:
   + [PR 1244](https://github.com/math-comp/analysis/pull/1244)

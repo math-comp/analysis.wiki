@@ -22,7 +22,12 @@ Date: between 2024-06-26 (Paris Time)
 
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2024-04-16-Meeting)
 
-- News: MathComp-Analysis 1.2.0 released 3 weeks ago (https://github.com/math-comp/analysis/releases/tag/1.2.0)
+- News:
+  + MathComp-Analysis 1.2.0 released 3 weeks ago (https://github.com/math-comp/analysis/releases/tag/1.2.0)
+  + Alessandro's presentation at TYPES: https://alessandrobruni.name/papers/24-mca_proba.pdf
+  + corollary to FTC1 [PR #1246](https://github.com/math-comp/analysis/pull/1246)
+    * "poor man's FTC2"
+    * under review
 
 - take a decision about https://github.com/math-comp/analysis/pull/1191 (topology without pointed types)
 
@@ -31,12 +36,14 @@ Date: between 2024-06-26 (Paris Time)
   + generalization of `{mfun _ >-> _}`? (as in [PR 672](https://github.com/math-comp/analysis/pull/672))
 
 - work in progress about `measure.v`:
+  + following the introduction of sigma-rings [PR 1222](https://github.com/math-comp/analysis/pull/1222)
   + merge [PR 1251](https://github.com/math-comp/analysis/pull/1251)?
   + `setD_closed` vs. `setDI_closed` [PR 1243](https://github.com/math-comp/analysis/pull/1243)
 
 - PR triaging:
   + merge the [Banach-Steinhaus PR](https://github.com/math-comp/analysis/pull/334)?
   + `to_set` vs. `xsection` [PR 1248](https://github.com/math-comp/analysis/issues/1248)
+  + easy corollary to FTC1 [PR 1250](https://github.com/math-comp/analysis/pull/1250)
   + new Zorn's [PR 1198](https://github.com/math-comp/analysis/pull/1198) (stalled by lack of time)
 
 #### Long-standing issues

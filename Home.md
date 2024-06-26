@@ -22,6 +22,8 @@ Date: between 2024-06-26 (Paris Time)
 
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2024-04-16-Meeting)
 
+- News: MathComp-Analysis 1.2.0 released 3 weeks ago (https://github.com/math-comp/analysis/releases/tag/1.2.0)
+
 - take a decision about https://github.com/math-comp/analysis/pull/1191 (topology without pointed types)
 
 - question: is it ok for us (users of the standard Coq library) to extend the `core` Hint database?

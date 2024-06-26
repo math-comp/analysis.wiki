@@ -53,6 +53,7 @@ Date: between 2024-06-26 (Paris Time)
   + `to_set` vs. `xsection` [PR 1248](https://github.com/math-comp/analysis/issues/1248)
   + easy corollary to FTC1 [PR 1250](https://github.com/math-comp/analysis/pull/1250)
   + new Zorn's [PR 1198](https://github.com/math-comp/analysis/pull/1198) (stalled by lack of time)
+  + input wanted about Lp-spaces [PR 1230](https://github.com/math-comp/analysis/pull/1230)
 
 #### Long-standing issues
 

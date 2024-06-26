@@ -37,6 +37,7 @@ Date: between 2024-06-26 (Paris Time)
 - PR triaging:
   + merge the [Banach-Steinhaus PR](https://github.com/math-comp/analysis/pull/334)?
   + `to_set` vs. `xsection` [PR 1248](https://github.com/math-comp/analysis/issues/1248)
+  + new Zorn's [PR 1198](https://github.com/math-comp/analysis/pull/1198) (stalled by lack of time)
 
 #### Long-standing issues
 

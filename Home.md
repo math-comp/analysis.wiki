@@ -22,11 +22,17 @@ Date: between 2024-06-26 (Paris Time)
 
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2024-04-16-Meeting)
 
-- merge the [Banach-Steinhaus PR](https://github.com/math-comp/analysis/pull/334)?
-
-- is it ok for us (users of the standard Coq library) to extend the `core` Hint database?
-
 - take a decision about https://github.com/math-comp/analysis/pull/1191 (topology without pointed types)
+
+- question: is it ok for us (users of the standard Coq library) to extend the `core` Hint database?
+
+- work in progress about `measure.v`:
+  + merge [PR 1251](https://github.com/math-comp/analysis/pull/1251)?
+  + `setD_closed` vs. `setDI_closed` [PR 1243](https://github.com/math-comp/analysis/pull/1243)
+
+- PR triaging:
+  + merge the [Banach-Steinhaus PR](https://github.com/math-comp/analysis/pull/334)?
+  + `to_set` vs. `xsection` [PR 1248](https://github.com/math-comp/analysis/issues/1248)
 
 #### Long-standing issues
 

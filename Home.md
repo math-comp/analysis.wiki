@@ -35,6 +35,9 @@ Date: between 2024-06-26 (Paris Time)
   + is it ok for us (users of the standard Coq library) to extend the `core` Hint database?
   + generalization of `{mfun _ >-> _}`? (as in [PR 672](https://github.com/math-comp/analysis/pull/672))
 
+- floor, ceil, etc. subsumed by MathComp:
+  + [PR 1244](https://github.com/math-comp/analysis/pull/1244)
+
 - work in progress about `measure.v`:
   + following the introduction of sigma-rings [PR 1222](https://github.com/math-comp/analysis/pull/1222)
   + merge [PR 1251](https://github.com/math-comp/analysis/pull/1251)?

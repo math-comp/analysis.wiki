@@ -26,7 +26,9 @@ Date: between 2024-06-26 (Paris Time)
 
 - take a decision about https://github.com/math-comp/analysis/pull/1191 (topology without pointed types)
 
-- question: is it ok for us (users of the standard Coq library) to extend the `core` Hint database?
+- questions raised recently:
+  + is it ok for us (users of the standard Coq library) to extend the `core` Hint database?
+  + generalization of `{mfun _ >-> _}`? (as in [PR 672](https://github.com/math-comp/analysis/pull/672))
 
 - work in progress about `measure.v`:
   + merge [PR 1251](https://github.com/math-comp/analysis/pull/1251)?

@@ -9,7 +9,7 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 
 ## B
 
-- Borel-Cantelli lemma (master)
+- [Borel-Cantelli lemma (1.3.0)](https://github.com/math-comp/analysis/blob/1.3.0/theories/measure.v#L3797)
 - [Bachmann-Landau notations (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/landau.v)
 - [Bernoulli probability measure (1.2.0)](https://github.com/math-comp/analysis/blob/1.2.0/theories/probability.v#L873)
 

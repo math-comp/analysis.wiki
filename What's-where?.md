@@ -90,7 +90,7 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 
 ## W
 
-- Well-ordering principle (PR)
+- [Well-ordering principle (1.3.0)](https://github.com/math-comp/analysis/blob/1.3.0/classical/wochoice.v#L290)
 
 ## Z
 

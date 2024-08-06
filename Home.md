@@ -22,6 +22,9 @@ Date: TBD (August 2024?) (Paris Time)
 
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2026-06-26-Meeting)
 
+- issue triaging:
+  + status of the file `summability.v` [issue 1284](https://github.com/math-comp/analysis/issues/1284)
+
 #### Long-standing issues
 
 - Documentation:

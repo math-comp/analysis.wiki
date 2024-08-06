@@ -43,7 +43,7 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 
 - [Hahn decomposition theorem (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/charge.v#L661)
 - [Hardy-Littlewood maximal inequality (0.6.7)](https://github.com/math-comp/analysis/blob/0.6.7/theories/lebesgue_integral.v#L5853)
-- Hausdorff maximal principle (PR)
+- [Hausdorff maximal principle (1.3.0)](https://github.com/math-comp/analysis/blob/1.3.0/classical/wochoice.v#L252-L256)
 - [Hausdorff space (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/topology.v#L2875)
 - [Hoelder's inequality (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/hoelder.v#L179)
 

@@ -47,7 +47,9 @@
 1. Submit a new opam package to [https://github.com/coq/opam-coq-archive](https://github.com/coq/opam-coq-archive)
 - details omitted for now.
 - Karl Palmskog: to make opam archive CI go faster, you can put this in the PR message:
+  ```
   ci-skip: coq-mathcomp-classical.1.3.1
+  ```
   basically, if two packages are added, they are both tested separately, even if they depend on each other,
   which makes everything take longer. The ci-skip thing can be used for dependencies of other packages,
   but it must use exactly the added package name

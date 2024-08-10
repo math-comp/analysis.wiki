@@ -46,7 +46,7 @@
 
 1. Submit a new opam package to [https://github.com/coq/opam-coq-archive](https://github.com/coq/opam-coq-archive)
 - details omitted for now.
-- Karl Palmskog: to make opam archive CI go faster, you can put this in the PR message:
+- Karl Palmskog (when releasing MathComp-Analysis 1.3.1): to make opam archive CI go faster, you can put this in the PR message:
   ```
   ci-skip: coq-mathcomp-classical.1.3.1
   ```

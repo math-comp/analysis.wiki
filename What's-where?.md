@@ -29,7 +29,7 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 
 ## E
 
-- [Egorov's theorem (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/lebesgue_measure.v#L2150)
+- [Egorov's theorem (1.3.1)](https://github.com/math-comp/analysis/blob/1.3.1/theories/lebesgue_measure.v#L2305-L2311)
 - [Extreme value theorem (0.6.6)](https://github.com/math-comp/analysis/blob/0.6.6/theories/derive.v#L1313)
 
 ## F
@@ -42,7 +42,7 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 ## H
 
 - [Hahn decomposition theorem (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/charge.v#L661)
-- [Hardy-Littlewood maximal inequality (0.6.7)](https://github.com/math-comp/analysis/blob/0.6.7/theories/lebesgue_integral.v#L5853)
+- [Hardy-Littlewood maximal inequality (1.3.1)](https://github.com/math-comp/analysis/blob/1.3.1/theories/lebesgue_integral.v#L6057-L6059)
 - [Hausdorff maximal principle (1.3.0)](https://github.com/math-comp/analysis/blob/1.3.0/classical/wochoice.v#L252-L256)
 - [Hausdorff space (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/topology.v#L2875)
 - [Hoelder's inequality (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/hoelder.v#L179)
@@ -55,7 +55,7 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 
 - [Lambda system (1.2.0)](https://github.com/math-comp/analysis/blob/1.2.0/theories/measure.v#L405)
 - [Lebesgue's density theorem (1.3.1)](https://github.com/math-comp/analysis/blob/1.3.1/theories/lebesgue_integral.v#L6733-L6735)
-- [Lebesgue Differentiation theorem (1.1.0)](https://github.com/math-comp/analysis/blob/1.1.0/theories/lebesgue_integral.v#L6573)
+- [Lebesgue Differentiation theorem (1.3.1)](https://github.com/math-comp/analysis/blob/1.3.1/theories/lebesgue_integral.v#L6655-L6656)
 - [Lebesgue integral (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/lebesgue_integral.v#L901)
 - [Lebesgue measure (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/lebesgue_measure.v#L387)
 - [Lebesgue-Stieltjes measure (0.6.6)](https://github.com/math-comp/analysis/blob/0.6.6/theories/lebesgue_stieltjes_measure.v#L489)
@@ -75,12 +75,12 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 
 ## T
 
-- [Tietze's extension theorem (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/numfun.v#L487)
+- [Tietze's extension theorem (1.3.1)](https://github.com/math-comp/analysis/blob/1.3.1/theories/numfun.v#L561-L563)
 - [Tychonoff's theorem (1.3.1)](https://github.com/math-comp/analysis/blob/1.3.1/theories/function_spaces.v#L199-L202)
 
 ## U
 
-- [Urysohn's lemma (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/normedtype.v#L4242)
+- [Urysohn's lemma (1.3.1)](https://github.com/math-comp/analysis/blob/1.3.1/theories/normedtype.v#L3654-L3655)
 
 ## V
 

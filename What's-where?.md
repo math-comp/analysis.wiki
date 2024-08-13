@@ -64,19 +64,19 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 ## M
 
 - [Markov's inequality (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/probability.v#L510)
-- [Mean Value Theorem (0.6.5)](https://github.com/math-comp/analysis/blob/master/theories/derive.v#L1456)
-- [Minkowski's inequality (0.6.6)](https://github.com/math-comp/analysis/blob/master/theories/hoelder.v#L412)
+- [Mean Value Theorem (1.3.1)](https://github.com/math-comp/analysis/blob/1.3.1/theories/derive.v#L1496-L1499)
+- [Minkowski's inequality (1.3.1)](https://github.com/math-comp/analysis/blob/1.3.1/theories/hoelder.v#L411-L413)
 - [Monotone convergence theorem (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/lebesgue_integral.v#L2097)
 
 ## R
 
 - [Radon-Nikodym's theorem (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/charge.v#L1499)
-- [Rolle's theorem (0.6.5)](https://github.com/math-comp/analysis/blob/master/theories/derive.v#L1426)
+- [Rolle's theorem (1.3.1)](https://github.com/math-comp/analysis/blob/1.3.1/theories/derive.v#L1466-L1469)
 
 ## T
 
 - [Tietze's extension theorem (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/numfun.v#L487)
-- [Tychonoff's theorem (0.6.6)](https://github.com/math-comp/analysis/blob/master/theories/topology.v#L3120)
+- [Tychonoff's theorem (1.3.1)](https://github.com/math-comp/analysis/blob/1.3.1/theories/function_spaces.v#L199-L202)
 
 ## U
 
@@ -84,9 +84,9 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 
 ## V
 
-- [Vitali's covering lemma finite case (0.6.6)](https://github.com/math-comp/analysis/blob/master/theories/normedtype.v#L6451)
-- [Vitali's covering lemma infinite case (0.6.6)](https://github.com/math-comp/analysis/blob/master/theories/normedtype.v#L6691)
-- [Vitali's covering theorem (0.6.6)](https://github.com/math-comp/analysis/blob/master/theories/lebesgue_measure.v#L2156)
+- [Vitali's covering lemma finite case (1.3.1)](https://github.com/math-comp/analysis/blob/1.3.1/theories/normedtype.v#L5760-L5763)
+- [Vitali's covering lemma infinite case (1.3.1)](https://github.com/math-comp/analysis/blob/1.3.1/theories/normedtype.v#L5999-L6001)
+- [Vitali's covering theorem (1.3.1)](https://github.com/math-comp/analysis/blob/1.3.1/theories/lebesgue_measure.v#L2343-L2345)
 
 ## W
 

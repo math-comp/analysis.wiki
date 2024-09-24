@@ -5,7 +5,7 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 ## A
 
 - [Alexandroff-Hausdorff theorem (1.4.0)](https://github.com/math-comp/analysis/blob/1.4.0/theories/cantor.v#L561-L562)
-- [Arzela-Ascoli's theorem (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/topology.v#L8036)
+- [Arzela-Ascoli's theorem (1.4.0)](https://github.com/math-comp/analysis/blob/1.4.0/theories/function_spaces.v#L1346-L1350)
 
 ## B
 

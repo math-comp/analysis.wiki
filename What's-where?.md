@@ -65,7 +65,7 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 
 ## M
 
-- [Markov's inequality (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/probability.v#L510)
+- [Markov's inequality (1.4.0)](https://github.com/math-comp/analysis/blob/1.4.0/theories/probability.v#L531-L536)
 - [Mean Value Theorem (1.3.1)](https://github.com/math-comp/analysis/blob/1.3.1/theories/derive.v#L1496-L1499)
 - [Minkowski's inequality (1.3.1)](https://github.com/math-comp/analysis/blob/1.3.1/theories/hoelder.v#L411-L413)
 - [Monotone convergence theorem (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/lebesgue_integral.v#L2097)

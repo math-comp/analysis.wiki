@@ -14,7 +14,7 @@
 
 ## Next meeting
 
-Date: Between 2024-09-30 and 2024-10-18 14:00--15:00 (Paris Time)
+Date: 2024-10-10(Thu.) 14:00--15:00 (Paris Time)
 - poll: https://framadate.org/z74878uodlbotQjW
 - visio: https://jitsi.riot.im/mathcomp_analysis
 

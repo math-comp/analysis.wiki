@@ -27,7 +27,7 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 ## D
 
 - [Dynkin system (1.2.0)](https://github.com/math-comp/analysis/blob/1.2.0/theories/measure.v#L400)
-- [Dominated convergence theorem (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/lebesgue_integral.v#L4188)
+- [Dominated convergence theorem (1.4.0)](https://github.com/math-comp/analysis/blob/1.4.0/theories/lebesgue_integral.v#L4278-L4280)
 
 ## E
 

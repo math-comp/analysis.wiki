@@ -28,6 +28,9 @@ Date: 2024-10-10(Thu.) 14:00--15:00 (Paris Time)
 - rearranging `normedtype.v`
   + see details [here](https://coq.zulipchat.com/#narrow/stream/237666-math-comp-analysis/topic/Rearranging.20normedtype.2Ev)
 
+- splitting `lebesgue_measurable.v`
+  + [issue 1315](https://github.com/math-comp/analysis/issues/1315)
+
 #### Long-standing issues
 
 - Documentation:

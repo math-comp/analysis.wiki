@@ -32,7 +32,7 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 ## E
 
 - [Egorov's theorem (1.3.1)](https://github.com/math-comp/analysis/blob/1.3.1/theories/lebesgue_measure.v#L2305-L2311)
-- [Extreme value theorem (0.6.6)](https://github.com/math-comp/analysis/blob/0.6.6/theories/derive.v#L1313)
+- [Extreme value theorem (1.4.0)](https://github.com/math-comp/analysis/blob/1.4.0/theories/derive.v#L1393-L1395)
 
 ## F
 

@@ -14,16 +14,13 @@
 
 ## Next meeting
 
-Date: 2024-10-10(Thu.) 14:00--15:00 (Paris Time)
+Date: 2024-10-10 (Thu.) 14:00--15:00 (Paris Time)
 - poll: https://framadate.org/z74878uodlbotQjW
 - visio: https://jitsi.riot.im/mathcomp_analysis
 
 ### Topics (please edit) :writing_hand:
 
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2026-06-26-Meeting)
-
-- issue triaging:
-  + status of the file `summability.v` [issue 1284](https://github.com/math-comp/analysis/issues/1284)
 
 - rearranging `normedtype.v`
   + see details [here](https://coq.zulipchat.com/#narrow/stream/237666-math-comp-analysis/topic/Rearranging.20normedtype.2Ev)

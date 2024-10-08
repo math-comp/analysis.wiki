@@ -22,11 +22,23 @@ Date: 2024-10-10 (Thu.) 14:00--15:00 (Paris Time)
 
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2026-06-26-Meeting)
 
-- rearranging `normedtype.v`
-  + see details [here](https://coq.zulipchat.com/#narrow/stream/237666-math-comp-analysis/topic/Rearranging.20normedtype.2Ev)
+- wip: splitting of `topology.v` ([issue 1167](https://github.com/math-comp/analysis/issues/1167))
+  + already merged:
+    * https://github.com/math-comp/analysis/pull/1166
+    * https://github.com/math-comp/analysis/pull/1324
+    * https://github.com/math-comp/analysis/pull/1338
+  + related pending [issue 1067](https://github.com/math-comp/analysis/issues/1067)
 
-- splitting `lebesgue_measurable.v`
-  + [issue 1315](https://github.com/math-comp/analysis/issues/1315)
+- TODO, on the same model:
+  + rearranging `normedtype.v`
+    * see details [here](https://coq.zulipchat.com/#narrow/stream/237666-math-comp-analysis/topic/Rearranging.20normedtype.2Ev)
+  + splitting `lebesgue_measurable.v`
+    * [issue 1315](https://github.com/math-comp/analysis/issues/1315)
+
+- create issues for the following topics?
+  + `convex.v` (https://github.com/math-comp/analysis/wiki/2026-06-26-Meeting)
+  + `coq-mathcomp-real package` (https://github.com/math-comp/analysis/wiki/2026-06-26-Meeting)
+
 
 #### Long-standing issues
 

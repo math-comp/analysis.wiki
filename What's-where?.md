@@ -50,6 +50,11 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 - [Hausdorff space (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/topology.v#L2875)
 - [Hoelder's inequality (1.4.0)](https://github.com/math-comp/analysis/blob/1.4.0/theories/hoelder.v#L187-L189)
 
+## I
+
+- Integration by parts (1.4.0)
+- Integration by substitution (PR)
+
 ## K
 
 - [Kolmogorov space (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/topology.v#L3464)

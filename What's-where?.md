@@ -89,6 +89,7 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 - [Vitali's covering lemma finite case (1.3.1)](https://github.com/math-comp/analysis/blob/1.3.1/theories/normedtype.v#L5760-L5763)
 - [Vitali's covering lemma infinite case (1.3.1)](https://github.com/math-comp/analysis/blob/1.3.1/theories/normedtype.v#L5999-L6001)
 - [Vitali's covering theorem (1.3.1)](https://github.com/math-comp/analysis/blob/1.3.1/theories/lebesgue_measure.v#L2343-L2345)
+- Vitali's covering theorem corollary (PR)
 
 ## W
 

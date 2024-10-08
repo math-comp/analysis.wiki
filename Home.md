@@ -40,6 +40,8 @@ Date: 2024-10-10 (Thu.) 14:00--15:00 (Paris Time)
      * related to [issue 860](https://github.com/math-comp/analysis/issues/860)
   + `coq-mathcomp-real package` (https://github.com/math-comp/analysis/wiki/2026-06-26-Meeting)
 
+- issue triaging:
+  + [issue 271](https://github.com/math-comp/analysis/issues/271) (about landau and Banach-Steinhaus)
 
 #### Long-standing issues
 

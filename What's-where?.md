@@ -52,12 +52,12 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 
 ## I
 
-- Integration by parts (1.4.0)
-- Integration by substitution (PR)
+- [Integration by parts (1.5.0)](https://github.com/math-comp/analysis/blob/1.5.0/theories/ftc.v#L606-L614)
+- [Integration by substitution (1.5.0)](https://github.com/math-comp/analysis/blob/1.5.0/theories/ftc.v#L787-L795)
 
 ## K
 
-- [Kolmogorov space (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/topology.v#L3464)
+- [Kolmogorov space (1.5.0)](https://github.com/math-comp/analysis/blob/1.5.0/theories/separation_axioms.v#L101-L102)
 
 ## L
 
@@ -95,7 +95,7 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 - [Vitali's covering lemma finite case (1.3.1)](https://github.com/math-comp/analysis/blob/1.3.1/theories/normedtype.v#L5760-L5763)
 - [Vitali's covering lemma infinite case (1.3.1)](https://github.com/math-comp/analysis/blob/1.3.1/theories/normedtype.v#L5999-L6001)
 - [Vitali's covering theorem (1.3.1)](https://github.com/math-comp/analysis/blob/1.3.1/theories/lebesgue_measure.v#L2343-L2345)
-- Vitali's covering theorem corollary (PR)
+- [Vitali's covering theorem corollary (1.5.0)](https://github.com/math-comp/analysis/blob/1.5.0/theories/lebesgue_measure.v#L3073-L3078)
 
 ## W
 

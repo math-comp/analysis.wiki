@@ -68,6 +68,7 @@ Date: 2024-10-10 (Thu.) 14:00--15:00 (Paris Time)
 - PRs for which reviews have more or less started (feel free to jump in):
   + [PR 1256](https://github.com/math-comp/analysis/pull/1256) on the `{mfun _ >-> _}` type for measurable functions
   + [PR 1331](https://github.com/math-comp/analysis/pull/1331) on completely regular spaces
+
 #### Long-standing issues
 
 - Documentation:

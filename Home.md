@@ -22,27 +22,36 @@ Date: 2024-10-10 (Thu.) 14:00--15:00 (Paris Time)
 
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2026-06-26-Meeting)
 
-- wip: splitting of `topology.v` ([issue 1167](https://github.com/math-comp/analysis/issues/1167))
+- about the splitting of `topology.v` ([issue 1167](https://github.com/math-comp/analysis/issues/1167))
+  + Zachary's plan is almost complete
   + already merged:
     * https://github.com/math-comp/analysis/pull/1166
     * https://github.com/math-comp/analysis/pull/1324
     * https://github.com/math-comp/analysis/pull/1338
-  + related pending [issue 1067](https://github.com/math-comp/analysis/issues/1067)
+  + related pending [issue 1067](https://github.com/math-comp/analysis/issues/1067) (`real_topology.v`) (was proposed by Saikawa)
 
-- TODO, on the same model:
-  + rearranging `normedtype.v`
-    * see details [here](https://coq.zulipchat.com/#narrow/stream/237666-math-comp-analysis/topic/Rearranging.20normedtype.2Ev)
-  + splitting `lebesgue_measurable.v`
-    * [issue 1315](https://github.com/math-comp/analysis/issues/1315)
+- splitting of `normedmodule.v`
+  + [issue 1339](https://github.com/math-comp/analysis/issues/1339)
+  + [on zulip also](https://coq.zulipchat.com/#narrow/stream/237666-math-comp-analysis/topic/Rearranging.20normedtype.2Ev)
+  + NB(rei): I would advocate for an incremental split that spans at least one release like we did for `topology.v` because there was unexpected (minor) problems (with the CI) and because the reviews proved useful to fix and improve the doc (and also for the changelog)
+
+- splitting `lebesgue_measurable.v`
+  + [issue 1315](https://github.com/math-comp/analysis/issues/1315)
+  + the Lebesgue measure appears in the middle of the file, the first half is rather about measurable functions over the real numbers or the extended real numbers
 
 - create issues for the following topics?
-  + `convex.v` (https://github.com/math-comp/analysis/wiki/2026-06-26-Meeting)
+  + changing the convention in `convex.v` to fit Infotheo (https://github.com/math-comp/analysis/wiki/2026-06-26-Meeting)
+     * the sooner the better
      * related to [issue 860](https://github.com/math-comp/analysis/issues/860)
   + `coq-mathcomp-real package` (https://github.com/math-comp/analysis/wiki/2026-06-26-Meeting)
+     * it might be good to have a version of the `packager` of MathComp for MathComp-Analysis
 
 - issue triaging:
   + [issue 271](https://github.com/math-comp/analysis/issues/271) (about landau and Banach-Steinhaus)
   + [issue 1269](https://github.com/math-comp/analysis/issues/1269) (naming of `set_mem`)
+
+- PR triaging:
+  + Reminder: [PR 1256](https://github.com/math-comp/analysis/pull/1256) on the `{mfun _ >-> _}` type for measurable functions
 
 #### Long-standing issues
 

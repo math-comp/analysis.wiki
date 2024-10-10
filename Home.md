@@ -53,8 +53,10 @@ Date: 2024-10-10 (Thu.) 14:00--15:00 (Paris Time)
     * [PR 1331](https://github.com/math-comp/analysis/pull/1331) on completely regular spaces
 
 - issue triaging:
+  + naming issues:
+    * [issue 1269](https://github.com/math-comp/analysis/issues/1269) (naming of `set_mem`))
+    * [issue 1292](https://github.com/math-comp/analysis/issues/1292) (about the `opp` prefix/suffix)
   + [issue 271](https://github.com/math-comp/analysis/issues/271) (about landau and Banach-Steinhaus)
-  + [issue 1269](https://github.com/math-comp/analysis/issues/1269) (naming of `set_mem`)
   + [issue 1320](https://github.com/math-comp/analysis/issues/1320) (near message error)
 
 #### Long-standing issues

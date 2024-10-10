@@ -46,13 +46,16 @@ Date: 2024-10-10 (Thu.) 14:00--15:00 (Paris Time)
   + `coq-mathcomp-real package` (https://github.com/math-comp/analysis/wiki/2026-06-26-Meeting)
      * it might be good to have a version of the `packager` of MathComp for MathComp-Analysis
 
+- PR triaging:
+  + [PR 1340](https://github.com/math-comp/analysis/pull/1340) on continuous functions
+  + PRs for which reviews have more or less started (feel free to jump in):
+    * [PR 1256](https://github.com/math-comp/analysis/pull/1256) on the `{mfun _ >-> _}` type for measurable functions
+    * [PR 1331](https://github.com/math-comp/analysis/pull/1331) on completely regular spaces
+
 - issue triaging:
   + [issue 271](https://github.com/math-comp/analysis/issues/271) (about landau and Banach-Steinhaus)
   + [issue 1269](https://github.com/math-comp/analysis/issues/1269) (naming of `set_mem`)
   + [issue 1320](https://github.com/math-comp/analysis/issues/1320) (near message error)
-
-- PR triaging:
-  + Reminder: [PR 1256](https://github.com/math-comp/analysis/pull/1256) on the `{mfun _ >-> _}` type for measurable functions
 
 #### Long-standing issues
 

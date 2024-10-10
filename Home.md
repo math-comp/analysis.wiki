@@ -56,8 +56,13 @@ Date: 2024-10-10 (Thu.) 14:00--15:00 (Paris Time)
   + naming issues:
     * [issue 1269](https://github.com/math-comp/analysis/issues/1269) (naming of `set_mem`))
     * [issue 1292](https://github.com/math-comp/analysis/issues/1292) (about the `opp` prefix/suffix)
+  + questions:
+    * shall we close [issue 759](https://github.com/math-comp/analysis/issues/759) now that relations have found a place in `classical_sets.v`?
+    * [issue 1268](https://github.com/math-comp/analysis/issues/1268) (about `at_point` and `principal_filter`)
+    * [issue 1077](https://github.com/math-comp/analysis/issues/1077) (about `measure_addE`)
   + [issue 271](https://github.com/math-comp/analysis/issues/271) (about landau and Banach-Steinhaus)
   + [issue 1320](https://github.com/math-comp/analysis/issues/1320) (near message error)
+
 
 #### Long-standing issues
 

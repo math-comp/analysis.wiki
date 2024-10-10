@@ -48,9 +48,8 @@ Date: 2024-10-10 (Thu.) 14:00--15:00 (Paris Time)
 
 - PR triaging:
   + [PR 1340](https://github.com/math-comp/analysis/pull/1340) on continuous functions
-  + PRs for which reviews have more or less started (feel free to jump in):
-    * [PR 1256](https://github.com/math-comp/analysis/pull/1256) on the `{mfun _ >-> _}` type for measurable functions
-    * [PR 1331](https://github.com/math-comp/analysis/pull/1331) on completely regular spaces
+  + [PR 1300](https://github.com/math-comp/analysis/pull/1300) on topological vector spaces
+    * in the current state, it leads to the addition of necessary type constraints (`0:R`) otherwise Coq fails to figure out the topological space, no idea why?
 
 - issue triaging:
   + naming issues:
@@ -63,7 +62,9 @@ Date: 2024-10-10 (Thu.) 14:00--15:00 (Paris Time)
   + [issue 271](https://github.com/math-comp/analysis/issues/271) (about landau and Banach-Steinhaus)
   + [issue 1320](https://github.com/math-comp/analysis/issues/1320) (near message error)
 
-
+- PRs for which reviews have more or less started (feel free to jump in):
+  + [PR 1256](https://github.com/math-comp/analysis/pull/1256) on the `{mfun _ >-> _}` type for measurable functions
+  + [PR 1331](https://github.com/math-comp/analysis/pull/1331) on completely regular spaces
 #### Long-standing issues
 
 - Documentation:

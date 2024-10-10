@@ -49,6 +49,7 @@ Date: 2024-10-10 (Thu.) 14:00--15:00 (Paris Time)
 - issue triaging:
   + [issue 271](https://github.com/math-comp/analysis/issues/271) (about landau and Banach-Steinhaus)
   + [issue 1269](https://github.com/math-comp/analysis/issues/1269) (naming of `set_mem`)
+  + [issue 1320](https://github.com/math-comp/analysis/issues/1320) (near message error)
 
 - PR triaging:
   + Reminder: [PR 1256](https://github.com/math-comp/analysis/pull/1256) on the `{mfun _ >-> _}` type for measurable functions

@@ -42,6 +42,7 @@ Date: 2024-10-10 (Thu.) 14:00--15:00 (Paris Time)
 
 - issue triaging:
   + [issue 271](https://github.com/math-comp/analysis/issues/271) (about landau and Banach-Steinhaus)
+  + [issue 1269](https://github.com/math-comp/analysis/issues/1269) (naming of `set_mem`)
 
 #### Long-standing issues
 

@@ -50,6 +50,9 @@ Date: 2024-10-10 (Thu.) 14:00--15:00 (Paris Time)
   + [PR 1340](https://github.com/math-comp/analysis/pull/1340) on continuous functions
   + [PR 1300](https://github.com/math-comp/analysis/pull/1300) on topological vector spaces
     * in the current state, it leads to the addition of necessary type constraints (`0:R`) otherwise Coq fails to figure out the topological space, no idea why?
+  + [PR 912](https://github.com/math-comp/analysis/pull/912) on probabilistic programming languages
+    * this PR relies on `lra` and the CI fails because of that, what can we do?
+      (very soon we will start using `lra` in `master` probably
 
 - issue triaging:
   + naming issues:

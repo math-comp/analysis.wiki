@@ -14,60 +14,13 @@
 
 ## Next meeting
 
-Date: 2024-10-10 (Thu.) 14:00--15:00 (Paris Time)
-- poll: https://framadate.org/z74878uodlbotQjW
+Date: TBD december 2024 14:00--15:00 (Paris Time)
+- poll: TBD
 - visio: https://jitsi.riot.im/mathcomp_analysis
 
 ### Topics (please edit) :writing_hand:
 
-- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2026-06-26-Meeting)
-
-- about the splitting of `topology.v` ([issue 1167](https://github.com/math-comp/analysis/issues/1167))
-  + Zachary's plan is almost complete
-  + already merged:
-    * https://github.com/math-comp/analysis/pull/1166
-    * https://github.com/math-comp/analysis/pull/1324
-    * https://github.com/math-comp/analysis/pull/1338
-  + related pending [issue 1067](https://github.com/math-comp/analysis/issues/1067) (`real_topology.v`) (was proposed by Saikawa)
-
-- splitting of `normedmodule.v`
-  + [issue 1339](https://github.com/math-comp/analysis/issues/1339)
-  + [on zulip also](https://coq.zulipchat.com/#narrow/stream/237666-math-comp-analysis/topic/Rearranging.20normedtype.2Ev)
-  + NB(rei): I would advocate for an incremental split that spans at least one release like we did for `topology.v` because there was unexpected (minor) problems (with the CI) and because the reviews proved useful to fix and improve the doc (and also for the changelog)
-
-- splitting `lebesgue_measurable.v`
-  + [issue 1315](https://github.com/math-comp/analysis/issues/1315)
-  + the Lebesgue measure appears in the middle of the file, the first half is rather about measurable functions over the real numbers or the extended real numbers
-
-- create issues for the following topics?
-  + changing the convention in `convex.v` to fit Infotheo (https://github.com/math-comp/analysis/wiki/2026-06-26-Meeting)
-     * the sooner the better
-     * related to [issue 860](https://github.com/math-comp/analysis/issues/860)
-  + `coq-mathcomp-real package` (https://github.com/math-comp/analysis/wiki/2026-06-26-Meeting)
-     * it might be good to have a version of the `packager` of MathComp for MathComp-Analysis
-
-- PR triaging:
-  + [PR 1340](https://github.com/math-comp/analysis/pull/1340) on continuous functions
-  + [PR 1300](https://github.com/math-comp/analysis/pull/1300) on topological vector spaces
-    * should it be reviewed and merged as is (just the addition of a structure) or should we wait for more theorems to be included ?
-  + [PR 912](https://github.com/math-comp/analysis/pull/912) on probabilistic programming languages
-    * this PR relies on `lra` and the CI fails because of that, what can we do?
-      (very soon we will start using `lra` in `master` probably
-
-- issue triaging:
-  + naming issues:
-    * [issue 1269](https://github.com/math-comp/analysis/issues/1269) (naming of `set_mem`))
-    * [issue 1292](https://github.com/math-comp/analysis/issues/1292) (about the `opp` prefix/suffix)
-  + questions:
-    * shall we close [issue 759](https://github.com/math-comp/analysis/issues/759) now that relations have found a place in `classical_sets.v`?
-    * [issue 1268](https://github.com/math-comp/analysis/issues/1268) (about `at_point` and `principal_filter`)
-    * [issue 1077](https://github.com/math-comp/analysis/issues/1077) (about `measure_addE`)
-  + [issue 271](https://github.com/math-comp/analysis/issues/271) (about landau and Banach-Steinhaus)
-  + [issue 1320](https://github.com/math-comp/analysis/issues/1320) (near message error)
-
-- PRs for which reviews have more or less started (feel free to jump in):
-  + [PR 1256](https://github.com/math-comp/analysis/pull/1256) on the `{mfun _ >-> _}` type for measurable functions
-  + [PR 1331](https://github.com/math-comp/analysis/pull/1331) on completely regular spaces
+- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2024-10-10-Meeting)
 
 #### Long-standing issues
 

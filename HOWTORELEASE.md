@@ -14,7 +14,7 @@
 
 4. Update `INSTALL.md` if necessary (version numbers, dependencies, etc.)
 
-5. Check the opam file if necessary (tags, authors, description, etc.)
+5. Check the opam files if necessary (tags, authors, description, etc.)
 
 - NB: until version 0.5.4, the unique opam file used to be generated using
   https://github.com/coq-community/templates (and modifications were done in `meta.yml`)
@@ -42,20 +42,23 @@
   it is now ok to merge into master.
   Changelog: https://github.com/math-comp/analysis/blob/master/CHANGELOG.md "
 
-## Publish the opam package
+## Publish the packages
 
 1. Submit a new opam package to [https://github.com/coq/opam-coq-archive](https://github.com/coq/opam-coq-archive)
-- details omitted for now.
+- you can generate the files with `etc/packager X.Y.Z`
+- all package go to opam released, except `coq-mathcomp-experimental-reals.opam`
 - Karl Palmskog (when releasing MathComp-Analysis 1.3.1): to make opam archive CI go faster, you can put this in the PR message:
   ```
-  ci-skip: coq-mathcomp-classical.1.3.1
+  ci-skip: coq-mathcomp-classical coq-mathcomp-reals coq-mathcomp-analysis coq-mathcomp-reals-stdlib
   ```
   basically, if two packages are added, they are both tested separately, even if they depend on each other,
   which makes everything take longer. The ci-skip thing can be used for dependencies of other packages,
   but it must use exactly the added package name
 
-2. Annouce on Zulip:
-- "The X.Y.Z version of mathcomp-analysis is available as an opam package in U."
+2. Add the new version on nixpkgs, this can be done following the procedure at https://github.com/coq-community/coq-nix-toolbox?tab=readme-ov-file#testing-coqpackages-updates-in-nixpkgs taking for instance example on https://github.com/NixOS/nixpkgs/pull/318007/files
+
+3. Annouce on Zulip:
+- "The X.Y.Z version of mathcomp-analysis is available as Opam (in U) and Nix packages."
   where U is among
   + https://coq.inria.fr/opam/released
   + https://coq.inria.fr/opam/extra-dev

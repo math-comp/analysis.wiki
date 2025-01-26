@@ -14,7 +14,7 @@
 
 ## Next meeting
 
-Date: TBD between 2025-02-03 and 2025-02-21 14:00--15:00 (Paris Time)
+Date: 2025-02-20 14:00--15:00 (Paris Time)
 - poll: https://framadate.org/3i3y6l93FS7Fescb
 - visio: https://jitsi.riot.im/mathcomp_analysis
 

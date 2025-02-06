@@ -26,6 +26,7 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 
 ## D
 
+- Differentiation under integral (master)
 - [Dynkin system (1.2.0)](https://github.com/math-comp/analysis/blob/1.2.0/theories/measure.v#L400)
 - [Dominated convergence theorem (1.4.0)](https://github.com/math-comp/analysis/blob/1.4.0/theories/lebesgue_integral.v#L4278-L4280)
 
@@ -41,6 +42,10 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 - [First Fundamental Theorem of Calculus for the Lebesgue Integral corollary (1.5.0)](https://github.com/math-comp/analysis/blob/1.5.0/theories/ftc.v#L496-L500)
 - [Fubini-Tonelli (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/lebesgue_integral.v#L5284)
 - [Fubini's theorem (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/lebesgue_integral.v#L5489)
+
+## G
+
+- Gauss integral (master)
 
 ## H
 

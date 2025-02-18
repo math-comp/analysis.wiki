@@ -21,8 +21,12 @@ Date: 2025-02-20 14:00--15:00 (Paris Time)
 ### Topics (please edit) :writing_hand:
 
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2024-10-10-Meeting)
+
 - Upcoming consequences of https://github.com/math-comp/math-comp/pull/1319 on mathcomp analysis
+
 - notation for derivation [issue 1462](https://github.com/math-comp/analysis/issues/1462)
+
+- close [PR 1010](https://github.com/math-comp/analysis/pull/1010)?
 
 #### Long-standing issues
 

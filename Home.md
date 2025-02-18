@@ -24,7 +24,9 @@ Date: 2025-02-20 14:00--15:00 (Paris Time)
 
 - Upcoming consequences of https://github.com/math-comp/math-comp/pull/1319 on mathcomp analysis
 
-- notation for derivation [issue 1462](https://github.com/math-comp/analysis/issues/1462)
+- questions:
+  + notation for derivation [issue 1462](https://github.com/math-comp/analysis/issues/1462)
+  + [issue 154](https://github.com/math-comp/analysis/issues/154)
 
 - close [PR 1010](https://github.com/math-comp/analysis/pull/1010)?
 

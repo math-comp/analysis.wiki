@@ -24,6 +24,8 @@ Date: 2025-02-20 14:00--15:00 (Paris Time)
 
 - Upcoming consequences of https://github.com/math-comp/math-comp/pull/1319 on mathcomp analysis
 
+- Many `Warning: HB: no new instance is generated` are generated at compilation time
+
 - questions:
   + about notations for derivation
     * [issue 1462](https://github.com/math-comp/analysis/issues/1462)

@@ -46,6 +46,9 @@ Date: 2025-02-20 14:00--15:00 (Paris Time)
   + about mathematical structures
     * [issue 154](https://github.com/math-comp/analysis/issues/154)
 
+- PR triaging:
+  + https://github.com/math-comp/analysis/pull/1382
+
 #### Long-standing issues
 
 - Documentation:

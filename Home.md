@@ -22,13 +22,16 @@ Date: 2025-02-20 14:00--15:00 (Paris Time)
 
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2024-10-10-Meeting)
 
-- to get Lp spaces we need seminorms:
-  + in MathComp master: https://github.com/math-comp/math-comp/commit/5b293e7fbe1593cefd54af9287a0e22c57b894a2
-    * this should be enough to continue working on [Lp spaces](https://github.com/math-comp/analysis/pull/1230)
-  + related MathComp PR: [Splitting ssrnum and adding ordered zmodules](https://github.com/math-comp/math-comp/pull/1338)
-    + in this PR, `zmodext` contains the definition of `\bar R`
-- TODO? extract setoid stuff and `ess_sup` related lemmas from Lp spaces?
-  + everything does not need to wait for the next MathComp release!
+- 1.9.0 is out and the opam package available in the pipeline!
+
+- Towards Lp spaces
+  + we need seminorms:
+    * in MathComp master: https://github.com/math-comp/math-comp/commit/5b293e7fbe1593cefd54af9287a0e22c57b894a2
+      - this should be enough to continue working on [Lp spaces](https://github.com/math-comp/analysis/pull/1230)
+    * related MathComp PR: [Splitting ssrnum and adding ordered zmodules](https://github.com/math-comp/math-comp/pull/1338)
+      - in this PR, `zmodext` contains the definition of `\bar R`
+  + TODO? extract setoid stuff and `ess_sup` related lemmas from Lp spaces?
+    * everything does not need to wait for the next MathComp release!
 
 - Collecting ideas to split files:
   + Note that `lebesgue_measure.v` has been split recently

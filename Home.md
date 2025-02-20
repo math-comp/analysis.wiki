@@ -49,6 +49,7 @@ Date: 2025-02-20 14:00--15:00 (Paris Time)
 - short PR triaging:
   + https://github.com/math-comp/analysis/pull/1382
   + https://github.com/math-comp/analysis/pull/1379
+  + put a milestone to https://github.com/math-comp/analysis/pull/337 ?
 
 #### Long-standing issues
 

@@ -26,6 +26,15 @@ Date: 2025-02-20 14:00--15:00 (Paris Time)
 
 - Many `Warning: HB: no new instance is generated` are generated at compilation time
 
+- to get Lp spaces we need seminorms:
+  + in MathComp master: https://github.com/math-comp/math-comp/commit/5b293e7fbe1593cefd54af9287a0e22c57b894a2
+    * this should be enough to continue working on Lp spaces (https://github.com/math-comp/analysis/pull/1230)
+  + related MathComp PR: [Splitting ssrnum and adding ordered zmodules](https://github.com/math-comp/math-comp/pull/1338)
+    + in this PR, `zmodext` contains the definition of `\bar R`
+
+- extract setoid stuff and `ess_sup` related lemmas from Lp spaces (https://github.com/math-comp/analysis/pull/1230)?
+  + everything does not need to wait for the next MathComp release
+
 - questions:
   + about notations for derivation
     * [issue 1462](https://github.com/math-comp/analysis/issues/1462)

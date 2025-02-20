@@ -32,8 +32,21 @@ Date: 2025-02-20 14:00--15:00 (Paris Time)
 
 - TODO: splitting files:
   + Note that `lebesgue_measure.v` has been split recently
-  + [`normedmodtype.v`](https://github.com/math-comp/analysis/issues/1339)
   + [`lebesgue_integral.v`](https://github.com/math-comp/analysis/issues/1369)
+    * concrete ideas? take out simple functions? put `Rintegral` aside?
+  + [`normedmodtype.v`](https://github.com/math-comp/analysis/issues/1339)
+```
+As far as I can see, I see five parts in this file, not well ordered:
+
+    PseudoMetricNormedZmodules depending on numDomains
+    PseudoMetricNormedZmod depending on numFieldType
+    NormedModules depending on numDomains
+    NormModules depending on numFieldTypes
+    Theorems about realFied, in the last sections.
+
+In particular, some lemmas about PseudoMetricNormedZmod depending on numFieldType (as add_continuous) are proved quite late, after the introduction of NormedModules.
+I am not sure yet normedmodtype.v can be separated in 5 files, happy to discuss a better way to split it.
+```
 
 - issue triaging:
   + about the `%E` notation scope: https://github.com/math-comp/analysis/issues/1476

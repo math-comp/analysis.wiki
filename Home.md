@@ -40,6 +40,9 @@ Date: 2025-02-20 14:00--15:00 (Paris Time)
 
 - TODO: split `normedmodtype.v`
 
+- issue triaging:
+  + about the `%E` notation scope: https://github.com/math-comp/analysis/issues/1476
+
 - questions:
   + about notations for derivation
     * [issue 1462](https://github.com/math-comp/analysis/issues/1462)

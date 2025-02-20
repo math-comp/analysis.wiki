@@ -64,7 +64,13 @@ I am not sure yet normedmodtype.v can be separated in 5 files, happy to discuss 
   + [about interior notation](https://github.com/math-comp/analysis/issues/1458)
   + about naming:
     * [cvgeMl/cvgeMr](https://github.com/math-comp/analysis/issues/1463)
-    * [oppr/oppl](https://github.com/math-comp/analysis/issues/1292)
+    * [oppr/oppl](https://github.com/math-comp/analysis/issues/1292), here is what we said in the previous meeting:
+```
+    nobody knows whether we should use opp or oppr
+    relation with continuousN?
+        this is for the use of opp individually, when composed with a function f, we use a prefix
+        TODO: ask online
+```
   + about mathematical structures
     * close [(old) issue 154](https://github.com/math-comp/analysis/issues/154) ?
     * what we said about this issue in 2021:

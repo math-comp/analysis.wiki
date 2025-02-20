@@ -30,7 +30,10 @@ Date: 2025-02-20 14:00--15:00 (Paris Time)
 - extract setoid stuff and `ess_sup` related lemmas from Lp spaces (https://github.com/math-comp/analysis/pull/1230)?
   + everything does not need to wait for the next MathComp release
 
-- TODO: split `normedmodtype.v`
+- TODO: splitting files:
+  + Note that `lebesgue_measure.v` has been split recently
+  + [`normedmodtype.v`](https://github.com/math-comp/analysis/issues/1339)
+  + [`lebesgue_integral.v`](https://github.com/math-comp/analysis/issues/1369)
 
 - issue triaging:
   + about the `%E` notation scope: https://github.com/math-comp/analysis/issues/1476

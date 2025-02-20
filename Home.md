@@ -35,14 +35,16 @@ Date: 2025-02-20 14:00--15:00 (Paris Time)
 - extract setoid stuff and `ess_sup` related lemmas from Lp spaces (https://github.com/math-comp/analysis/pull/1230)?
   + everything does not need to wait for the next MathComp release
 
+- close [PR 1010](https://github.com/math-comp/analysis/pull/1010)?
+
+- TODO: split `normedmodtype.v`
+
 - questions:
   + about notations for derivation
     * [issue 1462](https://github.com/math-comp/analysis/issues/1462)
     * [issue 68](https://github.com/math-comp/analysis/issues/68)
   + about mathematical structures
     * [issue 154](https://github.com/math-comp/analysis/issues/154)
-
-- close [PR 1010](https://github.com/math-comp/analysis/pull/1010)?
 
 #### Long-standing issues
 

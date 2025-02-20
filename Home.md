@@ -22,39 +22,43 @@ Date: 2025-02-20 14:00--15:00 (Paris Time)
 
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2024-10-10-Meeting)
 
-- Upcoming consequences of [Potentially zero rings](https://github.com/math-comp/math-comp/pull/1319) on mathcomp analysis
-  + ?
-
-- Many `Warning: HB: no new instance is generated` are generated at compilation time
-
 - to get Lp spaces we need seminorms:
   + in MathComp master: https://github.com/math-comp/math-comp/commit/5b293e7fbe1593cefd54af9287a0e22c57b894a2
     * this should be enough to continue working on Lp spaces (https://github.com/math-comp/analysis/pull/1230)
   + related MathComp PR: [Splitting ssrnum and adding ordered zmodules](https://github.com/math-comp/math-comp/pull/1338)
     + in this PR, `zmodext` contains the definition of `\bar R`
-
 - extract setoid stuff and `ess_sup` related lemmas from Lp spaces (https://github.com/math-comp/analysis/pull/1230)?
   + everything does not need to wait for the next MathComp release
-
-- close [PR 1010](https://github.com/math-comp/analysis/pull/1010)?
 
 - TODO: split `normedmodtype.v`
 
 - issue triaging:
   + about the `%E` notation scope: https://github.com/math-comp/analysis/issues/1476
 
+- Observation:
+  + Many `Warning: HB: no new instance is generated` are generated at compilation time
+
 - questions:
   + about notations for derivation
-    * [issue 1462](https://github.com/math-comp/analysis/issues/1462)
-    * [issue 68](https://github.com/math-comp/analysis/issues/68)
+    * [notation for derivation](https://github.com/math-comp/analysis/issues/1462)
+    * [(old) issue 68](https://github.com/math-comp/analysis/issues/68)
+  + about interior notation https://github.com/math-comp/analysis/issues/1458
+  + [cvgeMl/cvgeMr](https://github.com/math-comp/analysis/issues/1463)
   + about mathematical structures
-    * [issue 154](https://github.com/math-comp/analysis/issues/154)
+    * close [(old) issue 154](https://github.com/math-comp/analysis/issues/154) ?
+    * what we said about this issue in 2021:
+```
+    probably not done, we addressed for arbitrary numFieldTypes, we might need to several instantiations for the real closure
+    TODO: Marie to push cauchetoile.v
+```
 
 - PR triaging:
+  + Upcoming consequences of [Potentially zero rings](https://github.com/math-comp/math-comp/pull/1319) on mathcomp analysis
   + short PR: https://github.com/math-comp/analysis/pull/1382
   + short PR: https://github.com/math-comp/analysis/pull/1379
   + put a milestone to https://github.com/math-comp/analysis/pull/337 ?
   + put a milestone to https://github.com/math-comp/analysis/pull/1399 ?
+  + close [PR 1010](https://github.com/math-comp/analysis/pull/1010)?
 
 #### Long-standing issues
 

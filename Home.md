@@ -34,6 +34,7 @@ Date: 2025-02-20 14:00--15:00 (Paris Time)
 
 - issue triaging:
   + about the `%E` notation scope: https://github.com/math-comp/analysis/issues/1476
+  + about the naming of `eq_exists2`: https://github.com/math-comp/analysis/issues/1427
 
 - Observation:
   + Many `Warning: HB: no new instance is generated` are generated at compilation time

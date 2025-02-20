@@ -46,7 +46,7 @@
 
 1. Submit a new opam package to [https://github.com/coq/opam-coq-archive](https://github.com/coq/opam-coq-archive)
 - you can generate the files with `etc/packager X.Y.Z`
-- all package go to opam released
+- all package go to opam/released
 - Karl Palmskog (when releasing MathComp-Analysis 1.3.1): to make opam archive CI go faster, you can put this in the PR message:
   ```
   ci-skip: coq-mathcomp-classical coq-mathcomp-reals coq-mathcomp-analysis coq-mathcomp-reals-stdlib

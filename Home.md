@@ -24,33 +24,32 @@ Date: 2025-02-20 14:00--15:00 (Paris Time)
 
 - to get Lp spaces we need seminorms:
   + in MathComp master: https://github.com/math-comp/math-comp/commit/5b293e7fbe1593cefd54af9287a0e22c57b894a2
-    * this should be enough to continue working on Lp spaces (https://github.com/math-comp/analysis/pull/1230)
+    * this should be enough to continue working on [Lp spaces](https://github.com/math-comp/analysis/pull/1230)
   + related MathComp PR: [Splitting ssrnum and adding ordered zmodules](https://github.com/math-comp/math-comp/pull/1338)
     + in this PR, `zmodext` contains the definition of `\bar R`
-- extract setoid stuff and `ess_sup` related lemmas from Lp spaces (https://github.com/math-comp/analysis/pull/1230)?
-  + everything does not need to wait for the next MathComp release
+- TODO? extract setoid stuff and `ess_sup` related lemmas from Lp spaces?
+  + everything does not need to wait for the next MathComp release!
 
-- TODO: splitting files:
+- Collecting ideas to split files:
   + Note that `lebesgue_measure.v` has been split recently
   + [`lebesgue_integral.v`](https://github.com/math-comp/analysis/issues/1369)
-    * concrete ideas? take out simple functions? put `Rintegral` aside?
+    * take out simple functions?
+    * put `Rintegral` aside?
   + [`normedmodtype.v`](https://github.com/math-comp/analysis/issues/1339)
 ```
 As far as I can see, I see five parts in this file, not well ordered:
-
     PseudoMetricNormedZmodules depending on numDomains
     PseudoMetricNormedZmod depending on numFieldType
     NormedModules depending on numDomains
     NormModules depending on numFieldTypes
     Theorems about realFied, in the last sections.
-
 In particular, some lemmas about PseudoMetricNormedZmod depending on numFieldType (as add_continuous) are proved quite late, after the introduction of NormedModules.
 I am not sure yet normedmodtype.v can be separated in 5 files, happy to discuss a better way to split it.
 ```
 
 - issue triaging:
-  + about the `%E` notation scope: https://github.com/math-comp/analysis/issues/1476
-  + about the naming of `eq_exists2`: https://github.com/math-comp/analysis/issues/1427
+  + [about the `%E` notation scope](https://github.com/math-comp/analysis/issues/1476)
+  + [about the naming of `eq_exists2`](https://github.com/math-comp/analysis/issues/1427)
 
 - Observation:
   + Many `Warning: HB: no new instance is generated` are generated at compilation time
@@ -59,8 +58,10 @@ I am not sure yet normedmodtype.v can be separated in 5 files, happy to discuss 
   + about notations for derivation
     * [notation for derivation](https://github.com/math-comp/analysis/issues/1462)
     * [(old) issue 68](https://github.com/math-comp/analysis/issues/68)
-  + about interior notation https://github.com/math-comp/analysis/issues/1458
-  + [cvgeMl/cvgeMr](https://github.com/math-comp/analysis/issues/1463)
+  + [about interior notation](https://github.com/math-comp/analysis/issues/1458)
+  + about naming:
+    * [cvgeMl/cvgeMr](https://github.com/math-comp/analysis/issues/1463)
+    * [oppr/oppl](https://github.com/math-comp/analysis/issues/1292)
   + about mathematical structures
     * close [(old) issue 154](https://github.com/math-comp/analysis/issues/154) ?
     * what we said about this issue in 2021:
@@ -71,8 +72,8 @@ I am not sure yet normedmodtype.v can be separated in 5 files, happy to discuss 
 
 - PR triaging:
   + Upcoming consequences of [Potentially zero rings](https://github.com/math-comp/math-comp/pull/1319) on mathcomp analysis
-  + short PR: https://github.com/math-comp/analysis/pull/1382
-  + short PR: https://github.com/math-comp/analysis/pull/1379
+  + short PR: [fiberwise](https://github.com/math-comp/analysis/pull/1382)
+  + short PR: [adapt to mc#1256](https://github.com/math-comp/analysis/pull/1379)
   + put a milestone to https://github.com/math-comp/analysis/pull/337 ?
   + put a milestone to https://github.com/math-comp/analysis/pull/1399 ?
   + close [PR 1010](https://github.com/math-comp/analysis/pull/1010)?

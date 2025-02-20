@@ -23,6 +23,7 @@ Date: 2025-02-20 14:00--15:00 (Paris Time)
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2024-10-10-Meeting)
 
 - Upcoming consequences of [Potentially zero rings](https://github.com/math-comp/math-comp/pull/1319) on mathcomp analysis
+  + ?
 
 - Many `Warning: HB: no new instance is generated` are generated at compilation time
 
@@ -46,10 +47,11 @@ Date: 2025-02-20 14:00--15:00 (Paris Time)
   + about mathematical structures
     * [issue 154](https://github.com/math-comp/analysis/issues/154)
 
-- short PR triaging:
-  + https://github.com/math-comp/analysis/pull/1382
-  + https://github.com/math-comp/analysis/pull/1379
+- PR triaging:
+  + short PR: https://github.com/math-comp/analysis/pull/1382
+  + short PR: https://github.com/math-comp/analysis/pull/1379
   + put a milestone to https://github.com/math-comp/analysis/pull/337 ?
+  + put a milestone to https://github.com/math-comp/analysis/pull/1399 ?
 
 #### Long-standing issues
 

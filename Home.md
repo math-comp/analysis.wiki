@@ -20,7 +20,7 @@ Date: TBD 2025-04-?? 14:00--15:00 (Paris Time)
 
 ### Topics (please edit) :writing_hand:
 
-- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2025-02-20-Meeting)
+- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2025%E2%80%9002%E2%80%9020-Meeting)
 
 #### Long-standing issues (old)
 
@@ -37,7 +37,7 @@ Date: TBD 2025-04-?? 14:00--15:00 (Paris Time)
 ## Minutes
 
 - 2025
-  + [2025-02-20](https://github.com/math-comp/analysis/wiki/2025-02-20-Meeting)
+  + [2025-02-20](https://github.com/math-comp/analysis/wiki/2025%E2%80%9002%E2%80%9020-Meeting)
 - 2024
   + [2024-10-10](https://github.com/math-comp/analysis/wiki/2024-10-10-Meeting)
   + [2024-06-26](https://github.com/math-comp/analysis/wiki/2024-06-26-Meeting)

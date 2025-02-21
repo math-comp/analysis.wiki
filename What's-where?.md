@@ -41,7 +41,7 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 - [First Fundamental Theorem of Calculus for the Lebesgue Integral (1.1.0)](https://github.com/math-comp/analysis/blob/1.1.0/theories/ftc.v#L182)
 - [First Fundamental Theorem of Calculus for the Lebesgue Integral corollary (1.5.0)](https://github.com/math-comp/analysis/blob/1.5.0/theories/ftc.v#L496-L500)
 - [Fubini-Tonelli (1.9.0)](https://github.com/math-comp/analysis/blob/1.9.0/theories/lebesgue_integral.v#L5826-5827)
-- [Fubini's theorem (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/lebesgue_integral.v#L5489)
+- [Fubini's theorem (1.9.0)](https://github.com/math-comp/analysis/blob/1.9.0/theories/lebesgue_integral.v#L6050-L6051)
 
 ## G
 
@@ -84,7 +84,7 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 
 ## N
 
-- [Normal probability measure (1.9.0)](https://github.com/math-comp/analysis/blob/1.9.0/theories/probability.v#L1542-L1543)
+- [Normal distribution (1.9.0)](https://github.com/math-comp/analysis/blob/1.9.0/theories/probability.v#L1542-L1543)
 
 ## R
 

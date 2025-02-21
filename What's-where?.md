@@ -69,7 +69,7 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 - [Lambda system (1.2.0)](https://github.com/math-comp/analysis/blob/1.2.0/theories/measure.v#L405)
 - [Lebesgue's density theorem (1.3.1)](https://github.com/math-comp/analysis/blob/1.3.1/theories/lebesgue_integral.v#L6733-L6735)
 - [Lebesgue Differentiation theorem (1.3.1)](https://github.com/math-comp/analysis/blob/1.3.1/theories/lebesgue_integral.v#L6655-L6656)
-- [Lebesgue integral (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/lebesgue_integral.v#L901)
+- [Lebesgue integral (1.9.0)](https://github.com/math-comp/analysis/blob/1.9.0/theories/lebesgue_integral.v#L1003-L1004)
 - [Lebesgue measure (1.9.0)](https://github.com/math-comp/analysis/blob/1.9.0/theories/lebesgue_measure.v#L334-L336)
 - [Lebesgue-Stieltjes measure (1.9.0)](https://github.com/math-comp/analysis/blob/1.9.0/theories/lebesgue_stieltjes_measure.v#L495-L496)
 - [L'Hopital's rule (1.9.0)](https://github.com/math-comp/analysis/blob/1.9.0/theories/realfun.v#L3151-L3152)

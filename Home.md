@@ -14,80 +14,15 @@
 
 ## Next meeting
 
-Date: 2025-02-20 14:00--15:00 (Paris Time)
-- poll: https://framadate.org/3i3y6l93FS7Fescb
+Date: TBD 2025-04-?? 14:00--15:00 (Paris Time)
+- poll: TBD
 - visio: https://rendez-vous.renater.fr/mathcomp_analysis
 
 ### Topics (please edit) :writing_hand:
 
-- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2024-10-10-Meeting)
+- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2025-02-20-Meeting)
 
-- 1.9.0 is out and the opam package available in the pipeline!
-
-- Towards Lp spaces
-  + we need seminorms:
-    * in MathComp master: https://github.com/math-comp/math-comp/commit/5b293e7fbe1593cefd54af9287a0e22c57b894a2
-      - this should be enough to continue working on [Lp spaces](https://github.com/math-comp/analysis/pull/1230)
-    * related MathComp PR: [Splitting ssrnum and adding ordered zmodules](https://github.com/math-comp/math-comp/pull/1338)
-      - in this PR, `zmodext` contains the definition of `\bar R`
-  + TODO? extract setoid stuff and `ess_sup` related lemmas from Lp spaces?
-    * everything does not need to wait for the next MathComp release!
-
-- Collecting ideas to split files:
-  + Note that `lebesgue_measure.v` has been split recently
-  + [`lebesgue_integral.v`](https://github.com/math-comp/analysis/issues/1369)
-    * take out simple functions?
-    * put `Rintegral` aside?
-  + [`normedmodtype.v`](https://github.com/math-comp/analysis/issues/1339)
-```
-As far as I can see, I see five parts in this file, not well ordered:
-    PseudoMetricNormedZmodules depending on numDomains
-    PseudoMetricNormedZmod depending on numFieldType
-    NormedModules depending on numDomains
-    NormModules depending on numFieldTypes
-    Theorems about realFied, in the last sections.
-In particular, some lemmas about PseudoMetricNormedZmod depending on numFieldType (as add_continuous) are proved quite late, after the introduction of NormedModules.
-I am not sure yet normedmodtype.v can be separated in 5 files, happy to discuss a better way to split it.
-```
-
-- issue triaging:
-  + [about the `%E` notation scope](https://github.com/math-comp/analysis/issues/1476)
-  + [about the naming of `eq_exists2`](https://github.com/math-comp/analysis/issues/1427)
-
-- Observation:
-  + Many `Warning: HB: no new instance is generated` are generated at compilation time
-
-- questions:
-  + about notations for derivation
-    * [notation for derivation](https://github.com/math-comp/analysis/issues/1462)
-    * [(old) issue 68](https://github.com/math-comp/analysis/issues/68)
-  + [about interior notation](https://github.com/math-comp/analysis/issues/1458)
-  + about naming:
-    * [cvgeMl/cvgeMr](https://github.com/math-comp/analysis/issues/1463)
-    * [oppr/oppl](https://github.com/math-comp/analysis/issues/1292), here is what we said in the previous meeting:
-```
-    nobody knows whether we should use opp or oppr
-    relation with continuousN?
-        this is for the use of opp individually, when composed with a function f, we use a prefix
-        TODO: ask online
-```
-  + about mathematical structures
-    * close [(old) issue 154](https://github.com/math-comp/analysis/issues/154) ?
-    * what we said about this issue in 2021:
-```
-    probably not done, we addressed for arbitrary numFieldTypes, we might need to several instantiations for the real closure
-    TODO: Marie to push cauchetoile.v
-```
-
-- PR triaging:
-  + Upcoming consequences of [Potentially zero rings](https://github.com/math-comp/math-comp/pull/1319) on mathcomp analysis
-  + short PR: [fiberwise](https://github.com/math-comp/analysis/pull/1382)
-  + short PR: [adapt to mc#1256](https://github.com/math-comp/analysis/pull/1379)
-  + put a milestone to https://github.com/math-comp/analysis/pull/337 ?
-  + put a milestone to https://github.com/math-comp/analysis/pull/1399 ?
-  + close [PR 1010](https://github.com/math-comp/analysis/pull/1010)?
-
-#### Long-standing issues
+#### Long-standing issues (old)
 
 - Documentation:
   + how to prove that something is a `nbhs`?
@@ -101,6 +36,8 @@ I am not sure yet normedmodtype.v can be separated in 5 files, happy to discuss 
 
 ## Minutes
 
+- 2025
+  + [2025-02-20](https://github.com/math-comp/analysis/wiki/2025-02-20-Meeting)
 - 2024
   + [2024-10-10](https://github.com/math-comp/analysis/wiki/2024-10-10-Meeting)
   + [2024-06-26](https://github.com/math-comp/analysis/wiki/2024-06-26-Meeting)

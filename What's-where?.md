@@ -37,7 +37,7 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 
 ## F
 
-- [Fatou's lemma (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/lebesgue_integral.v#L2349)
+- [Fatou's lemma (1.9.0)](https://github.com/math-comp/analysis/blob/1.9.0/theories/lebesgue_integral.v#L2524-L2525)
 - [First Fundamental Theorem of Calculus for the Lebesgue Integral (1.1.0)](https://github.com/math-comp/analysis/blob/1.1.0/theories/ftc.v#L182)
 - [First Fundamental Theorem of Calculus for the Lebesgue Integral corollary (1.5.0)](https://github.com/math-comp/analysis/blob/1.5.0/theories/ftc.v#L496-L500)
 - [Fubini-Tonelli (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/lebesgue_integral.v#L5284)
@@ -81,6 +81,10 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 - [Mean Value Theorem (1.3.1)](https://github.com/math-comp/analysis/blob/1.3.1/theories/derive.v#L1496-L1499)
 - [Minkowski's inequality (1.3.1)](https://github.com/math-comp/analysis/blob/1.3.1/theories/hoelder.v#L411-L413)
 - [Monotone convergence theorem (1.9.0)](https://github.com/math-comp/analysis/blob/1.9.0/theories/lebesgue_integral.v#L2259-L2260)
+
+## N
+
+- [Normal probability measure (1.9.0)](https://github.com/math-comp/analysis/blob/1.9.0/theories/probability.v#L1542-L1543)
 
 ## R
 

@@ -22,6 +22,8 @@ Date: TBD 2025-04-?? 14:00--15:00 (Paris Time)
 
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2025%E2%80%9002%E2%80%9020-Meeting)
 
+- Recurring topics: `unstable.v`
+
 #### Long-standing issues (old)
 
 - Documentation:

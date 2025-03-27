@@ -1,4 +1,4 @@
-# Guides
+# Guides 📚 
 
 - [FAQ](https://github.com/math-comp/analysis/wiki/FAQ)
 - [Documentation](https://github.com/math-comp/analysis#documentation) (link inside the README)
@@ -10,7 +10,7 @@
 - [How to release](https://github.com/math-comp/analysis/wiki/HOWTORELEASE)
 - [How to bump](https://github.com/math-comp/analysis/wiki/How-to-bump)
 
-# Meetings
+# Meetings 📆 
 
 ## Next meeting
 
@@ -22,21 +22,9 @@ Date: TBD 2025-04-?? 14:00--15:00 (Paris Time)
 
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2025%E2%80%9002%E2%80%9020-Meeting)
 
-- Recurring topics: `unstable.v`
+- Recurring topics: check `unstable.v`
 
-#### Long-standing issues (old)
-
-- Documentation:
-  + how to prove that something is a `nbhs`?
-    * NB: already partially addressed in [FAQ](https://github.com/math-comp/analysis/wiki/FAQ)
-    * impacted by the port to Hierarchy-builder [#915](https://github.com/math-comp/analysis/pull/915)
-- Simplification of the filter layer
-  + see [#300](https://github.com/math-comp/analysis/pull/300) and [#282](https://github.com/math-comp/analysis/pull/282)
-  + impacted by the port to Hierarchy-builder [#915](https://github.com/math-comp/analysis/pull/915)
-- Issue related to Landau:
-   + typechecking in Landau notations using `derive.v`
-
-## Minutes
+## Minutes 📝 
 
 - 2025
   + [2025-02-20](https://github.com/math-comp/analysis/wiki/2025%E2%80%9002%E2%80%9020-Meeting)

@@ -15,7 +15,7 @@
 ## Next meeting
 
 Date: TBD 2025-04-?? 14:00--15:00 (Paris Time)
-- poll: TBD
+- poll: https://framadate.org/EzMJVq6NRGRYgKK9
 - visio: https://rendez-vous.renater.fr/mathcomp_analysis
 
 ### Topics (please edit) :writing_hand:

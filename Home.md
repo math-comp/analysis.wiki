@@ -29,6 +29,8 @@ Date: 2025-04-11 14:00--15:00 (Paris Time)
 - closed [issue 1462](https://github.com/math-comp/analysis/issues/1462)?
   + on a related note: [PR 1561](https://github.com/math-comp/analysis/pull/1561)
 
+- `prod`/`pair` naming [issue 1514](https://github.com/math-comp/analysis/issues/1514)
+
 ## Minutes 📝 
 
 - 2025

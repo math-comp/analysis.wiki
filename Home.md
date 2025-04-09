@@ -23,7 +23,11 @@ Date: 2025-04-11 14:00--15:00 (Paris Time)
 - Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2025%E2%80%9002%E2%80%9020-Meeting)
 
 - per-PR changelog, similar to https://github.com/math-comp/math-comp/pull/1328
+
 - Recurring topics: check `unstable.v`
+
+- closed [issue 1462](https://github.com/math-comp/analysis/issues/1462)?
+  + on a related note: [PR 1561](https://github.com/math-comp/analysis/pull/1561)
 
 ## Minutes 📝 
 

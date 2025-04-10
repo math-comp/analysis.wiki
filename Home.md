@@ -34,6 +34,10 @@ Date: 2025-04-11 14:00--15:00 (Paris Time)
 - PR triaging:
   + [about derive incr/decr lemmas](https://github.com/math-comp/analysis/pull/1563)
 
+- add `lra` and `interval` to the dependencies? (Alessandro)
+
+- splitting of `normedtype.v`: [PR 1544](https://github.com/math-comp/analysis/pull/1544)
+
 ## Minutes 📝 
 
 - 2025

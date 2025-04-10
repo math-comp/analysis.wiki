@@ -12,7 +12,7 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 - [Baire's theorem (1.4.0)](https://github.com/math-comp/analysis/blob/1.4.0/theories/sequences.v#L2968-L2969)
 - [Banach-Steinhaus theorem (1.4.0)](https://github.com/math-comp/analysis/blob/1.4.0/theories/sequences.v#L3103-L3105)
 - [Bachmann-Landau notations (1.9.0)](https://github.com/math-comp/analysis/blob/1.9.0/theories/landau.v)
-- [Bernoulli probability measure (1.2.0)](https://github.com/math-comp/analysis/blob/1.2.0/theories/probability.v#L873)
+- [Bernoulli probability measure (1.9.0)](https://github.com/math-comp/analysis/blob/1.9.0/theories/probability.v#L892-L893)
 - [Borel-Cantelli lemma (1.3.0)](https://github.com/math-comp/analysis/blob/1.3.0/theories/measure.v#L3797)
 
 ## C

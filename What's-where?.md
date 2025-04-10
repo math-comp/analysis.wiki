@@ -59,6 +59,7 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 
 - [Integration by parts (1.5.0)](https://github.com/math-comp/analysis/blob/1.5.0/theories/ftc.v#L606-L614)
 - [Integration by substitution (1.5.0)](https://github.com/math-comp/analysis/blob/1.5.0/theories/ftc.v#L787-L795)
+- [Intermediate value theorem (1.9.0)](https://github.com/math-comp/analysis/blob/1.9.0/theories/normedtype.v#L5111-L5114)
 
 ## K
 

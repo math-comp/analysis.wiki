@@ -38,6 +38,13 @@ Date: 2025-04-11 14:00--15:00 (Paris Time)
 
 - splitting of `normedtype.v`: [PR 1544](https://github.com/math-comp/analysis/pull/1544)
 
+- [lspace master](https://github.com/math-comp/analysis/pull/1506)
+
+- PR triaging:
+  + [PR 1561](https://github.com/math-comp/analysis/pull/1561)
+  + [finite transition kernels](https://github.com/math-comp/analysis/pull/1444)
+    * [PR 1558](https://github.com/math-comp/analysis/pull/1558)
+
 ## Minutes 📝 
 
 - 2025

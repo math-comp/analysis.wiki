@@ -44,6 +44,7 @@ Date: 2025-04-11 14:00--15:00 (Paris Time)
   + [PR 1561](https://github.com/math-comp/analysis/pull/1561)
   + [finite transition kernels](https://github.com/math-comp/analysis/pull/1444)
     * [PR 1558](https://github.com/math-comp/analysis/pull/1558)
+  + [normal pdf](https://github.com/math-comp/analysis/pull/1564)
 
 - [cumulative distribution function](https://github.com/math-comp/analysis/pull/1543)
 

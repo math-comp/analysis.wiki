@@ -48,6 +48,8 @@ Date: 2025-04-11 14:00--15:00 (Paris Time)
 
 - [cumulative distribution function](https://github.com/math-comp/analysis/pull/1543)
 
+- [PR 1491 --- Boost derive](https://github.com/math-comp/analysis/pull/1491)
+
 ## Minutes 📝 
 
 - 2025

@@ -19,7 +19,7 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 
 - [Cantelli's inequality (1.9.0)](https://github.com/math-comp/analysis/blob/1.9.0/theories/probability.v#L608-L612)
 - [Cantor-Bernstein theorem (0.6.6)](https://github.com/math-comp/analysis/blob/0.6.6/classical/cardinality.v#L189)
-- [Cantor space (0.6.7)](https://github.com/math-comp/analysis/blob/0.6.7/theories/cantor.v#L47)
+- [Cantor space (1.9.0)](https://github.com/math-comp/analysis/blob/1.9.0/theories/cantor.v#L46-L47)
 - [Caratheodory's measure extension theorem (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/measure.v#L4090)
 - [Chebyshev's inequality (1.9.0)](https://github.com/math-comp/analysis/blob/1.9.0/theories/probability.v#L584-L585)
 - [Chernoff bound (1.9.0)](https://github.com/math-comp/analysis/blob/1.9.0/theories/probability.v#L570-L571)

@@ -16,8 +16,8 @@
 
 Date: 2025-04-11 14:00--15:00 (Paris Time)
 - poll: https://framadate.org/EzMJVq6NRGRYgKK9
-- visio: https://jitsi.riot.im/mathcomp_analysis
-  (back-up plan: https://rendez-vous.renater.fr/mathcomp_analysis)
+- visio: https://inria.webex.com/inria/j.php?MTID=m6c06768719d860f7db6158fc0e272679
+  (back-up plan: https://jitsi.riot.im/mathcomp_analysis)
 
 ### Topics (please edit) :writing_hand:
 

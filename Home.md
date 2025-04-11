@@ -25,6 +25,9 @@ Date: 2025-04-11 14:00--15:00 (Paris Time)
 
 - per-PR changelog, similar to https://github.com/math-comp/math-comp/pull/1328
 
+- still work in progress: [the online documentation](https://yoshihiro503.github.io/coq2html/analysis/)
+  + using rocq-navi now available on opam ([see](https://github.com/rocq-prover/opam/pull/3386))
+
 - (New) recurring topics: check `unstable.v`
 
 - `prod`/`pair` naming [issue 1514](https://github.com/math-comp/analysis/issues/1514)

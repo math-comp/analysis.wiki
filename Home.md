@@ -44,6 +44,10 @@ Date: 2025-04-11 14:00--15:00 (Paris Time)
   + [finite transition kernels](https://github.com/math-comp/analysis/pull/1444)
   + [normal pdf](https://github.com/math-comp/analysis/pull/1564)
 
+- Bricks of the formalization of the Gamma function
+  + [easy generalization](https://github.com/math-comp/analysis/pull/1565)
+  + [limits of ln and powR functions](https://github.com/math-comp/analysis/pull/1565)
+
 - [cumulative distribution function](https://github.com/math-comp/analysis/pull/1543)
 
 - [PR 1491 --- Boost derive](https://github.com/math-comp/analysis/pull/1491)

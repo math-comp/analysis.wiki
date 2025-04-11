@@ -25,15 +25,13 @@ Date: 2025-04-11 14:00--15:00 (Paris Time)
 
 - per-PR changelog, similar to https://github.com/math-comp/math-comp/pull/1328
 
-- Recurring topics: check `unstable.v`
-
-- closed [issue 1462](https://github.com/math-comp/analysis/issues/1462)?
-  + on a related note: [PR 1561](https://github.com/math-comp/analysis/pull/1561)
+- (New) recurring topics: check `unstable.v`
 
 - `prod`/`pair` naming [issue 1514](https://github.com/math-comp/analysis/issues/1514)
 
 - PR triaging:
   + [about derive incr/decr lemmas](https://github.com/math-comp/analysis/pull/1563)
+  + - [variants of deriveMr and deriveMl](https://github.com/math-comp/analysis/pull/1561)
 
 - add `lra` and `interval` to the dependencies? (Alessandro)
 

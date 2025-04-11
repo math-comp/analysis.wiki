@@ -29,10 +29,6 @@ Date: 2025-04-11 14:00--15:00 (Paris Time)
 
 - `prod`/`pair` naming [issue 1514](https://github.com/math-comp/analysis/issues/1514)
 
-- PR triaging:
-  + [about derive incr/decr lemmas](https://github.com/math-comp/analysis/pull/1563)
-  + - [variants of deriveMr and deriveMl](https://github.com/math-comp/analysis/pull/1561)
-
 - add `lra` and `interval` to the dependencies? (Alessandro)
 
 - splitting of `normedtype.v`: [PR 1544](https://github.com/math-comp/analysis/pull/1544)
@@ -40,7 +36,8 @@ Date: 2025-04-11 14:00--15:00 (Paris Time)
 - [lspace master](https://github.com/math-comp/analysis/pull/1506)
 
 - PR triaging:
-  + [PR 1561](https://github.com/math-comp/analysis/pull/1561)
+  + [about derive incr/decr lemmas](https://github.com/math-comp/analysis/pull/1563)
+  + [variants of deriveMr and deriveMl](https://github.com/math-comp/analysis/pull/1561)
   + [finite transition kernels](https://github.com/math-comp/analysis/pull/1444)
   + [normal pdf](https://github.com/math-comp/analysis/pull/1564)
 

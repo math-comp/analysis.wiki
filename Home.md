@@ -14,47 +14,22 @@
 
 ## Next meeting
 
-Date: 2025-04-11 14:00--15:00 (Paris Time)
-- poll: https://framadate.org/EzMJVq6NRGRYgKK9
-- visio: https://inria.webex.com/inria/j.php?MTID=m6c06768719d860f7db6158fc0e272679
+Date: 2025-06-?? 14:00--15:00 (Paris Time)
+- poll: TBA
+- visio: TBA
   (back-up plan: https://jitsi.riot.im/mathcomp_analysis)
 
 ### Topics (please edit) :writing_hand:
 
-- Check TODOs from the last meeting (https://github.com/math-comp/analysis/wiki/2025%E2%80%9002%E2%80%9020-Meeting)
+- Check TODOs from the last meeting
 
-- per-PR changelog, similar to https://github.com/math-comp/math-comp/pull/1328
+- Recurring topics: check `unstable.v`
 
-- still work in progress: [the online documentation](https://yoshihiro503.github.io/coq2html/analysis/)
-  + using rocq-navi now available on opam ([see](https://github.com/rocq-prover/opam/pull/3386))
-
-- (New) recurring topics: check `unstable.v`
-
-- `prod`/`pair` naming [issue 1514](https://github.com/math-comp/analysis/issues/1514)
-
-- add `lra` and `interval` to the dependencies? (Alessandro)
-
-- splitting of `normedtype.v`: [PR 1544](https://github.com/math-comp/analysis/pull/1544)
-
-- [lspace master](https://github.com/math-comp/analysis/pull/1506)
-
-- PR triaging:
-  + [about derive incr/decr lemmas](https://github.com/math-comp/analysis/pull/1563)
-  + [variants of deriveMr and deriveMl](https://github.com/math-comp/analysis/pull/1561)
-  + [finite transition kernels](https://github.com/math-comp/analysis/pull/1444)
-  + [normal pdf](https://github.com/math-comp/analysis/pull/1564)
-
-- Bricks of the formalization of the Gamma function
-  + [easy generalization](https://github.com/math-comp/analysis/pull/1565)
-  + [limits of ln and powR functions](https://github.com/math-comp/analysis/pull/1565)
-
-- [cumulative distribution function](https://github.com/math-comp/analysis/pull/1543)
-
-- [PR 1491 --- Boost derive](https://github.com/math-comp/analysis/pull/1491)
 
 ## Minutes 📝 
 
 - 2025
+  + [2025-04-11](https://github.com/math-comp/analysis/wiki/2025%E2%80%9004%E2%80%9011-Meeting)
   + [2025-02-20](https://github.com/math-comp/analysis/wiki/2025%E2%80%9002%E2%80%9020-Meeting)
 - 2024
   + [2024-10-10](https://github.com/math-comp/analysis/wiki/2024-10-10-Meeting)

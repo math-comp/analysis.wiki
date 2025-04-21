@@ -11,7 +11,7 @@
   please do not merge into master until further notice."
 
 4. Edit the changelogs
-- `git checkout -b changelogXYZ`
+- `git checkout -b changelog_X_Y_Z`
 - Commit message: "changelog for version X.Y.Z"
 
 5. Update `INSTALL.md` if necessary (version numbers, dependencies, etc.)

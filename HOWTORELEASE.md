@@ -62,5 +62,5 @@
 3. Annouce on Zulip:
 - "The X.Y.Z version of mathcomp-analysis is available as Opam (in U) and Nix packages."
   where U is among
-  + https://coq.inria.fr/opam/released
-  + https://coq.inria.fr/opam/extra-dev
+  + https://rocq-prover.org/opam/released
+  + https://rocq-prover.org/opam/extra-dev

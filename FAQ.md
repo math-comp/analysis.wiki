@@ -48,7 +48,7 @@ Check (0 <= 1 :> R). (* (0 : R) <= (1 : R) : bool *)
 
 **A:** Typically, for `R : numDomainType` `V : pseudoMetricType R` `A : set V` `x : V`, proving `nbhs x A` can be done by applying the view `nbhs_ballP`. Then one uses the tactic `exists` to input the strictly positive radius `r : R` of a ball of radius `r` and of center `x` included in `A`. 
 
-```
+```coq
 R : numDomainType
 V : pseudoMetricType R
 A : set V
@@ -59,7 +59,7 @@ r0: (0%R < r)%O
 nbhs x A 
 ```
 applying `apply/nbhs_ballP; exists r; first by exact: r0. move => y By` leads to 
-```
+```coq
 R : numDomainType
 V : pseudoMetricType R
 A : set V
@@ -76,7 +76,7 @@ If `V : normedModType R`, then you may use the view `nbhs_normP`.
 **Q: Why does the notation `` @` `` print as `[set E | x in A]`?**
 
 **A:** The notation `` @` `` is available as a notation for the identifier `image` but it is only available for parsing.
-```
+```coq
 Section image.
 Variables (T U : Type) (f : T -> U) (A : set T).
 Local Open Scope classical_set_scope.
@@ -86,3 +86,4 @@ Check f @` A.  (* [set f x | x in A] : set U *)
 
 End image.
 ```
+Note that `image` here is *not* `fintype.image`.

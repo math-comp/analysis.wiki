@@ -7,6 +7,7 @@
 ## Drafting HB missing subject change related commands
 
 - Cyril
+- Pierre
 
 ## Porting the inverted pendulum to mathcomp 2
 
@@ -23,3 +24,13 @@ to show the two following facts:
     safe
   * every triangle with one point in one cell and one point in an adjacent cell,
     and the two segments intersecting with the same door is safe.
+
+## LRA without Stdlib
+
+- Pierre
+
+# Attending (please complete)
+
+- Cyril (whole week I guess)
+- Pierre (Wed, Thu, Fri)
+- Yves (?)

@@ -31,6 +31,6 @@ to show the two following facts:
 
 # Attending (please complete)
 
-- Cyril (whole week I guess)
+- Cyril (whole week)
 - Pierre (Wed, Thu, Fri)
 - Yves (?)

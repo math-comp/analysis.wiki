@@ -29,8 +29,15 @@ to show the two following facts:
 
 - Pierre
 
+## Parametricity and its consequences: free theorems, refinements, and induction principles
+
+- Kazuhiko
+  + I can describe the recent version of [A bargain for mergesorts](https://arxiv.org/abs/2403.08173).
+  + I plan to establish RocqEAL-style refinements for commutative and non-commutative polynomials in `monalg.v` of multinomials, derive a reflexive decision procedure for non-commutative (semi)algebras over commutative (semi)rings, and later extend it to non-square matrices over commutative (semi)rings using [untyping theorems](https://doi.org/10.2168/LMCS-8%282%3A13%292012).
+
 # Attending (please complete)
 
 - Cyril (whole week)
 - Pierre (Wed, Thu, Fri)
 - Yves (?)
+- Kazuhiko (whole week)

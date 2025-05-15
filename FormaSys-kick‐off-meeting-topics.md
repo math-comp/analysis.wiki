@@ -4,7 +4,7 @@
 
 - Cyril
 
-## Drafting HB missing subject change related commands
+## Drafting HB missing subject-change related commands
 
 - Cyril
 - Pierre

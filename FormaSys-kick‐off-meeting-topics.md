@@ -8,10 +8,12 @@
 
 - Cyril
 - Pierre
+- Reynald
 
 ## Porting the inverted pendulum to mathcomp 2
 
 - Cyril
+- Reynald
 
 ## Proving trajectories correct
 
@@ -41,3 +43,4 @@ to show the two following facts:
 - Pierre (Wed, Thu, Fri)
 - Yves (?)
 - Kazuhiko (whole week)
+- Reynald (whole week)

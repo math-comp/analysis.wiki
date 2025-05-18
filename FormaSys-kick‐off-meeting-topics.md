@@ -44,3 +44,4 @@ to show the two following facts:
 - Yves (?)
 - Kazuhiko (whole week)
 - Reynald (whole week)
+- Holger (whole week)

@@ -37,6 +37,12 @@ to show the two following facts:
   + I can describe the recent version of [A bargain for mergesorts](https://arxiv.org/abs/2403.08173).
   + I plan to establish RocqEAL-style refinements for commutative and non-commutative polynomials in `monalg.v` of multinomials, derive a reflexive decision procedure for non-commutative (semi)algebras over commutative (semi)rings (by exploiting the fact that mixed commutative and non-commutative polynomials are isomorphic to non-commutative polynomials over commutative polynomials), and later extend it to non-square matrices over commutative (semi)rings using [untyping theorems](https://doi.org/10.2168/LMCS-8%282%3A13%292012).
 
+## Union-find based caching mechanism for conversion in reification in Coq-Elpi
+
+The idea is to reduce the calls of `coq.unify-eq` (and thus readback). It shouldn't be hard to implement, but the challenge would be not compromising the readability and maintainability, as we need to pass around the state.
+
+- Kazuhiko
+
 # Attending (please complete)
 
 - Cyril (whole week)

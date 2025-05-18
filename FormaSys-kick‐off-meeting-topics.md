@@ -35,10 +35,10 @@ to show the two following facts:
 ## Parametricity and its consequences: free theorems, refinements, and induction principles
 
 - Kazuhiko
-  + I can describe the recent version of [A bargain for mergesorts](https://arxiv.org/abs/2403.08173).
+  + I can describe the recent version of [A bargain for mergesorts](https://arxiv.org/abs/2403.08173), which exploits a case where [parametricity implies naturality](https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=c54b8f6633e2ad8a55195ba24ffae1e3d377407a) (which is also an instance of free theorems) and the fact that parametricity implies induction principles on Church-encoded datatypes (which is perhaps related to the derive plugin of Rocq-Elpi).
   + I plan to establish RocqEAL-style refinements for commutative and non-commutative polynomials in `monalg.v` of multinomials, derive a reflexive decision procedure for non-commutative (semi)algebras over commutative (semi)rings (by exploiting the fact that mixed commutative and non-commutative polynomials are isomorphic to non-commutative polynomials over commutative polynomials), and later extend it to non-square matrices over commutative (semi)rings using [untyping theorems](https://doi.org/10.2168/LMCS-8%282%3A13%292012).
 
-## Union-find based caching mechanism for conversion in reification in Coq-Elpi
+## Union-find based caching mechanism for conversion in reification in Rocq-Elpi
 
 The idea is to reduce the calls of `coq.unify-eq` (and thus readback). It shouldn't be hard to implement, but the challenge would be not compromising the readability and maintainability of reification procedures, as we need to pass around the state. There is a [related open issue](https://github.com/math-comp/algebra-tactics/issues/18) of Algebra Tactics.
 

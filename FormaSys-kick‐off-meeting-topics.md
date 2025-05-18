@@ -40,7 +40,7 @@ to show the two following facts:
 
 ## Union-find based caching mechanism for conversion in reification in Coq-Elpi
 
-The idea is to reduce the calls of `coq.unify-eq` (and thus readback). It shouldn't be hard to implement, but the challenge would be not compromising the readability and maintainability of reification procedures, as we need to pass around the state.
+The idea is to reduce the calls of `coq.unify-eq` (and thus readback). It shouldn't be hard to implement, but the challenge would be not compromising the readability and maintainability of reification procedures, as we need to pass around the state. There is a [related open issue](https://github.com/math-comp/algebra-tactics/issues/18) of Algebra Tactics.
 
 - Kazuhiko
 

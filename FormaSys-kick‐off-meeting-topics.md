@@ -9,6 +9,7 @@
 - Cyril
 - Pierre
 - Reynald
+- Kazuhiko
 
 ## Porting the inverted pendulum to mathcomp 2
 

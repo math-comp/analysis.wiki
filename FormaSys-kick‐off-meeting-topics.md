@@ -56,7 +56,7 @@ The idea is to reduce the calls of `coq.unify-eq` (and thus readback). It should
 
 - Cyril (whole week)
 - Pierre (Wed, Thu, Fri)
-- Yves (?)
+- Yves (Mon, Tue, Wed)
 - Kazuhiko (whole week)
 - Reynald (whole week)
 - Holger (whole week)

@@ -57,6 +57,8 @@ The idea is to reduce the calls of `coq.unify-eq` (and thus readback). It should
    - how does this compare to tabling?
        - KS: The advantage of union-find is that it computes the symmetric and transitive closure of the set of known equations. Perhaps, we should try tabling first since it 1) looks like a lightweight yet very effective approach and 2) has the advantage that it automatically caches disequations.
 
+## Monads in mathcomp analysis
+
 # Attending (please complete)
 
 - Cyril (whole week)

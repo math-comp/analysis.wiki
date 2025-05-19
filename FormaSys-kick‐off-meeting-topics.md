@@ -59,6 +59,10 @@ The idea is to reduce the calls of `coq.unify-eq` (and thus readback). It should
 
 ## Monads in mathcomp analysis
 
+- Jacques
+- Reynald
+- Cyril
+
 # Attending (please complete)
 
 - Cyril (whole week)

@@ -3,6 +3,7 @@
 ## Complex analysis
 
 - Cyril
+- Reynald
 
 ## Drafting HB missing subject-change related commands
 

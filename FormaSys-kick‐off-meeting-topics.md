@@ -59,3 +59,4 @@ The idea is to reduce the calls of `coq.unify-eq` (and thus readback). It should
 - Holger (whole week)
 - Enrico (mon, tue, wed)
 - Jacques (whole week)
+- Quentin (whole week)

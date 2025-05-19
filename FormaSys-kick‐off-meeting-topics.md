@@ -1,5 +1,263 @@
 # Topics and people interested
 
+## FormaSys
+
+### Yoshihiro
+
+### Jacques
+
+- [x] link between monae and mca
+
+### Holger
+
+- [x] ODE solving and integration of MCA in his dev
+- [x] Mathcomp without deceq or with various levels of classicality
+
+### Reynald
+
+- [x] Porting the inverted pendulum
+- [x] Complex analysis and type inference issues
+- [x] HB missing commands -> change of structures
+- [x] QBS
+
+### Lucie
+
+- [x] using trocq to change datatypes, e.g. reals or tuples
+
+### Quentin
+
+- [x] HB change of structures
+- [x] Remove articifial dependencies in classical axioms
+
+### Samy
+
+### Enrico
+
+- [x] HB improvements
+
+### Yves
+
+- [ ] refinements of trajectories
+- [ ] proof that:
+  + the paths do not have collisions
+  + Dijstra algorithm
+- [x] refinements with monads
+
+### Takafumi
+
+- [x] complex analysis
+- [x] manifolds
+- [x] HB change of subject by application
+
+### Guillaume
+
+- [x] available on Friday morning to formalize stuff
+- formalization of probabilistic semantics
+- long term goals: prove compiler passes
+- [ ] equivalence between kernel based and density based semantics
+- [x] QBS and ωPAP spaces
+
+### Kazuhiko
+
+- Question: mathcomp school collocated with FormaSys?
+- Applications of relational parametricity
+  - re-implementation of the internals of algebra tactics package:
+    polynomials with commutative and non-commutative variables
+  - cache the results of conversion
+
+
+## Working groups (Monday)
+
+### Group A (316 Centre)
+
+Participants:
+- Holger
+- Yoshihiro
+- Quentin
+- Reynald
+- (Cyril)
+
+Topics:
+- ODE solving and integration with MCA
+
+### Group B (Room M7)
+
+Participants
+- Jacques
+- Lucie
+- Yves
+- Takafumi
+- (Kazuhiko)
+- (Cyril)
+
+Topics:
+- Trocq for refinements to monadic programs
+
+## Tentative Working groups
+
+### Group C (From Tuesday)
+
+Topics: Complex Analysis
+
+### Group B (From Thursday)
+
+Participants:
+- Cyril (talk)
+- Kazuhiko
+- Reynald
+- Jacques
+- Lucie
+- Takafumi
+
+Topics:
+- Trocq for mathcomp and MCA
+
+
+
+
+### Group 
+
+## Topics
+
+### ODE solving and integration with MCA
+
+Schedule: 
+
+Participants:
+- Holger
+- Yoshihiro
+- Quentin
+- (Cyril)
+
+### Trocq for refinements to monadic programs
+
+Goals:
+- Algorithm refinement using naive functions
+- Data refinements to substitute naive functions with projections of a record.
+- Example: Fibonacci
+
+Schedule:
+
+Participants:
+- Jacques
+- Lucie
+- Yves
+- Takafumi
+- (Kazuhiko)
+- (Cyril)
+
+### Trocq for mathcomp and MCA
+
+Goal:
+- change reals to canonical reals (see categoricity)[https://github.com/rocq-community/fourcolor/tree/master/theories/reals]
+- row vectors to tuples
+- polynomials of bounded size ⊂ polynomials
+
+Schedule:
+
+
+Participants:
+- Cyril (talk)
+- Kazuhiko
+- Reynald
+- Jacques
+- Lucie
+- Takafumi
+
+### HB
+
+#### HB change of subject
+
+Time constraints: from Wednesday
+
+Participants:
+- Kazuhiko
+- Quentin
+- Enrico
+- Reynald
+- (Cyril)
+
+Just wants to see the results:
+- Takafumi (PR review)
+
+Program:
+1. State of affairs
+
+#### Complete redesign HB commands
+
+Goal: deprecate mixin and factory keywords, provide one go structure declaration
+
+- (Cyril)
+- Enrico
+- Lucie
+
+#### Alias/tag usage for overlapping instances
+
+Goals:
+- FAQ and doc of current users
+- Rethink how to infer alternative instances
+
+- Jacques
+- Takafumi
+- Reynald
+- (Cyril)
+- Kazuhiko
+
+### Lyapounov functions revival
+
+- (Reynald)
+- (Cyril)
+
+### Complex analysis
+
+TODO: Schedule a meeting with Marie
+
+Participants:
+- Reynald
+- Takafumi
+- Quentin
+- (Cyril)
+
+Subtopic:
+- Manifolds
+
+## Topic queue
+
+### Merging Giry monads from MCA#1608 and Monae
+
+Goals: comment on PR
+
+Remark: better fitted for MC sharing days
+
+TBD
+- Takafumi
+- Reynald
+- (Cyril)
+
+### Constructivising Mathcomp
+
+Goal: 
+- making decidable equality optional
+- adding various degrees of classicality (e.g. choice)
+
+- (Cyril)
+- Holger
+- (Quentin)
+- (Takafumi)
+
+### Quasi-Borel Spaces and ωPAP Spaces
+
+Time constraints: Friday morning
+
+- Guillaume
+- Reynald
+- Yoshihiro
+- Takafumi
+- (Cyril)
+
+# Former contents
+
+
 ## Complex analysis
 
 - Cyril

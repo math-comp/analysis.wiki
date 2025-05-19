@@ -62,6 +62,7 @@ The idea is to reduce the calls of `coq.unify-eq` (and thus readback). It should
 - Jacques
 - Reynald
 - Cyril
+- Takafumi
 
 # Attending (please complete)
 

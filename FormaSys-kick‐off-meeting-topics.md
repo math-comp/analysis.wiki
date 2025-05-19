@@ -5,6 +5,7 @@
 - Cyril
 - Reynald
 - Takafumi
+- Quentin
 
 ## Drafting HB missing subject-change related commands
 
@@ -13,6 +14,7 @@
 - Reynald
 - Kazuhiko
 - Enrico
+- Quentin
 
 ## Porting the inverted pendulum to mathcomp 2
 

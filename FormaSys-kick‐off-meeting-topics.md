@@ -34,6 +34,9 @@ to show the two following facts:
   * every triangle with one point in one cell and one point in an adjacent cell,
     and the two segments intersecting with the same door is safe.
 
+Refinements with imperative features.
+
+
 ## LRA without Stdlib
 
 - Pierre

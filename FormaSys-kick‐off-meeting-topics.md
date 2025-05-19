@@ -4,6 +4,7 @@
 
 - Cyril
 - Reynald
+- Takafumi
 
 ## Drafting HB missing subject-change related commands
 
@@ -21,6 +22,7 @@
 ## Proving trajectories correct
 
 - Yves
+- Takafumi (especially the convexity part)
 
 Important information is that the proof of correctness for the vertical cell
 decomposition algorithm is now complete.  At this stage, it should be easy

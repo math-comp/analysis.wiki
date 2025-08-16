@@ -33,7 +33,10 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 ## E
 
 - [Egorov's theorem (1.3.1)](https://github.com/math-comp/analysis/blob/1.3.1/theories/lebesgue_measure.v#L2305-L2311)
+- [Essential supremum (1.12.0)](https://github.com/math-comp/analysis/blob/1.12.0/theories/ess_sup_inf.v#L35)
+- [Essential infimum (1.12.0)](https://github.com/math-comp/analysis/blob/1.12.0/theories/ess_sup_inf.v#L239)
 - [Extreme value theorem (1.4.0)](https://github.com/math-comp/analysis/blob/1.4.0/theories/derive.v#L1393-L1395)
+- [Exponential distribution (1.12.0)](https://github.com/math-comp/analysis/blob/1.12.0/theories/probability.v#L1874-L1875)
 
 ## F
 
@@ -60,6 +63,7 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 - [Integration by parts (1.5.0)](https://github.com/math-comp/analysis/blob/1.5.0/theories/ftc.v#L606-L614)
 - [Integration by substitution (1.5.0)](https://github.com/math-comp/analysis/blob/1.5.0/theories/ftc.v#L787-L795)
 - [Intermediate value theorem (1.9.0)](https://github.com/math-comp/analysis/blob/1.9.0/theories/normedtype.v#L5111-L5114)
+- [Irrationality of pi (1.12.0)](https://github.com/math-comp/analysis/blob/1.12.0/theories/pi_irrational.v#L410)
 
 ## K
 
@@ -74,6 +78,7 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 - [Lebesgue measure (1.9.0)](https://github.com/math-comp/analysis/blob/1.9.0/theories/lebesgue_measure.v#L334-L336)
 - [Lebesgue-Stieltjes measure (1.9.0)](https://github.com/math-comp/analysis/blob/1.9.0/theories/lebesgue_stieltjes_measure.v#L495-L496)
 - [L'Hopital's rule (1.9.0)](https://github.com/math-comp/analysis/blob/1.9.0/theories/realfun.v#L3151-L3152)
+- [L<sup>p</sup>-norm (1.12.0)](https://github.com/math-comp/analysis/blob/1.12.0/theories/hoelder.v#L62-L69)
 - [Lusin's theorem (1.3.0)](https://github.com/math-comp/analysis/blob/1.3.0/theories/lebesgue_integral.v#L1771-L1774)
 
 ## M
@@ -86,6 +91,10 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 ## N
 
 - [Normal distribution (1.9.0)](https://github.com/math-comp/analysis/blob/1.9.0/theories/probability.v#L1542-L1543)
+
+## O
+
+- [Poisson distribution (1.12.0)](https://github.com/math-comp/analysis/blob/1.12.0/theories/probability.v#L1954-L1955)
 
 ## R
 

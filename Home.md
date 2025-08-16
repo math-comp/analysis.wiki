@@ -14,7 +14,7 @@
 
 ## Next meeting
 
-Date: 2025-06-?? 14:00--15:00 (Paris Time)
+Date: 2025-09-?? 14:00--15:00 (Paris Time)
 - poll: TBA
 - visio: TBA
   (back-up plan: https://jitsi.riot.im/mathcomp_analysis)

@@ -1,12 +1,12 @@
 # Tentative summary of the MathComp-Analysis documentation format
 
-MathComp-Analysis follows the [documentation format of MathComp](https://github.com/math-comp/math-comp/wiki/How-to-document) with minor modifications to accommodate [(a fork of) `coq2html`](https://github.com/affeldt-aist/coq2html)
+MathComp-Analysis follows the [documentation format of MathComp](https://github.com/math-comp/math-comp/wiki/How-to-document) with minor modifications to accommodate [(a fork of) `coq2html`](https://github.com/affeldt-aist/rocqnavi)
 (instead of the MathComp documentation tool based on `coqdoc`).
 
 The purpose of this wiki entry is to summarize how to document
 MathComp-Analysis scripts so that:
 - they are useful, and
-- they render ok with `coq2html`.
+- they render ok with `rocqnavi`.
 
 The generated HTML pages contain most comments and the code with proof scripts hidden by default but that can be revealed by clicking `Proof.`.
 

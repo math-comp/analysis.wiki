@@ -27,8 +27,9 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 ## D
 
 - [Differentiation under integral (1.9.0)](https://github.com/math-comp/analysis/blob/1.9.0/theories/ftc.v#L99-L100)
-- [Dynkin system (1.2.0)](https://github.com/math-comp/analysis/blob/1.2.0/theories/measure.v#L400)
+- Divergence of the sum of the reciprocal of primes (master)
 - [Dominated convergence theorem (1.4.0)](https://github.com/math-comp/analysis/blob/1.4.0/theories/lebesgue_integral.v#L4278-L4280)
+- [Dynkin system (1.2.0)](https://github.com/math-comp/analysis/blob/1.2.0/theories/measure.v#L400)
 
 ## E
 
@@ -73,7 +74,7 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 
 - [Lambda system (1.9.0)](https://github.com/math-comp/analysis/blob/1.9.0/theories/measure.v#L411-L412)
 - [Lebesgue's density theorem (1.3.1)](https://github.com/math-comp/analysis/blob/1.3.1/theories/lebesgue_integral.v#L6733-L6735)
-- [Lebesgue Differentiation theorem (1.3.1)](https://github.com/math-comp/analysis/blob/1.3.1/theories/lebesgue_integral.v#L6655-L6656)
+- [Lebesgue differentiation theorem (1.3.1)](https://github.com/math-comp/analysis/blob/1.3.1/theories/lebesgue_integral.v#L6655-L6656)
 - [Lebesgue integral (1.9.0)](https://github.com/math-comp/analysis/blob/1.9.0/theories/lebesgue_integral.v#L1003-L1004)
 - [Lebesgue measure (1.9.0)](https://github.com/math-comp/analysis/blob/1.9.0/theories/lebesgue_measure.v#L334-L336)
 - [Lebesgue-Stieltjes measure (1.9.0)](https://github.com/math-comp/analysis/blob/1.9.0/theories/lebesgue_stieltjes_measure.v#L495-L496)
@@ -84,7 +85,7 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 ## M
 
 - [Markov's inequality (1.4.0)](https://github.com/math-comp/analysis/blob/1.4.0/theories/probability.v#L531-L536)
-- [Mean Value Theorem (1.3.1)](https://github.com/math-comp/analysis/blob/1.3.1/theories/derive.v#L1496-L1499)
+- [Mean value theorem (1.3.1)](https://github.com/math-comp/analysis/blob/1.3.1/theories/derive.v#L1496-L1499)
 - [Minkowski's inequality (1.3.1)](https://github.com/math-comp/analysis/blob/1.3.1/theories/hoelder.v#L411-L413)
 - [Monotone convergence theorem (1.9.0)](https://github.com/math-comp/analysis/blob/1.9.0/theories/lebesgue_integral.v#L2259-L2260)
 

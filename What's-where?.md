@@ -13,6 +13,7 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 - [Banach-Steinhaus theorem (1.4.0)](https://github.com/math-comp/analysis/blob/1.4.0/theories/sequences.v#L3103-L3105)
 - [Bachmann-Landau notations (1.9.0)](https://github.com/math-comp/analysis/blob/1.9.0/theories/landau.v)
 - [Bernoulli probability measure (1.9.0)](https://github.com/math-comp/analysis/blob/1.9.0/theories/probability.v#L892-L893)
+- Bolzano-Weierstrass (master)
 - [Borel-Cantelli lemma (1.3.0)](https://github.com/math-comp/analysis/blob/1.3.0/theories/measure.v#L3797)
 
 ## C

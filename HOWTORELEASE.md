@@ -21,8 +21,9 @@
 - NB: until version 0.5.4, the unique opam file used to be generated using
   https://github.com/coq-community/templates (and modifications were done in `meta.yml`)
 
-7. Generate the HTML documentation and PR to the MathComp website
+7. Generate the HTML documentation
 
+- the HTML documentation goes into the `docs` directory of the branch `gh-pages`, it will be deployed the MathComp website 
 - update the link to the last version of the doc in `README.md`
 
 8. Close the milestone

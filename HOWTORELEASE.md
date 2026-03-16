@@ -5,6 +5,7 @@
 1. Check that the milestone is complete
 
 2. Check the contents of `unstable.v`
+- PR bits of it to MathComp
 
 3. Announce on Zulip
 - "We are preparing the X.Y.Z version of mathcomp-analysis,

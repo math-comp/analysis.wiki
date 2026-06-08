@@ -8,5 +8,5 @@ one has to execute `updateNixToolBox` to preserve the working environment.
 Every time one changes `.nix/config.nix` (e.g., to add or update a bundle),
 one has to execute
 ```nix-shell --arg do-nothing true --run "updateNixToolBox & genNixActions"```
-from https://github.com/rocq-community/coq-nix-toolbox
+(see https://github.com/rocq-community/coq-nix-toolbox).
 

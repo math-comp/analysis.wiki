@@ -54,7 +54,7 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 
 ## H
 
-- [Hahn-Banach theorem (master)]
+- Hahn-Banach theorem (master)
 - [Hahn decomposition theorem (0.6.5)](https://github.com/math-comp/analysis/blob/0.6.5/theories/charge.v#L661)
 - [Hardy-Littlewood maximal inequality (1.3.1)](https://github.com/math-comp/analysis/blob/1.3.1/theories/lebesgue_integral.v#L6057-L6059)
 - [Hausdorff maximal principle (1.3.0)](https://github.com/math-comp/analysis/blob/1.3.0/classical/wochoice.v#L252-L256)

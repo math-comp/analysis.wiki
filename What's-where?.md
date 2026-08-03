@@ -30,7 +30,7 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 - [Differentiation under integral (1.9.0)](https://github.com/math-comp/analysis/blob/1.9.0/theories/ftc.v#L99-L100)
 - [Divergence of the sum of the reciprocal of primes (1.14.0)](https://github.com/math-comp/analysis/blob/1.14.0/theories/showcase/pnt.v#L412-L413)
 - [Dominated convergence theorem (1.4.0)](https://github.com/math-comp/analysis/blob/1.4.0/theories/lebesgue_integral.v#L4278-L4280)
-- [Dynkin system (1.2.0)](https://github.com/math-comp/analysis/blob/1.2.0/theories/measure.v#L400)
+- [Dynkin system (1.17.0)](https://github.com/math-comp/analysis/blob/1.17.0/theories/measure_theory/measurable_structure.v#L209)
 
 ## E
 

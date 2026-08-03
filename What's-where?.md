@@ -42,7 +42,7 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 
 ## F
 
-- [Fatou's lemma (1.9.0)](https://github.com/math-comp/analysis/blob/1.9.0/theories/lebesgue_integral.v#L2524-L2525)
+- [Fatou's lemma (1.17.0)](https://github.com/math-comp/analysis/blob/1.17.0/theories/lebesgue_integral_theory/lebesgue_integral_monotone_convergence.v#L296-L297)
 - [First Fundamental Theorem of Calculus for the Lebesgue Integral (1.17.0)](https://github.com/math-comp/analysis/blob/1.17.0/theories/ftc.v#L245-L249)
 - [Second Fundamental Theorem of Calculus for the Lebesgue Integral (corollary of FTC1) (1.17.0)](https://github.com/math-comp/analysis/blob/1.17.0/theories/ftc.v#L532-L536)
 - [Fubini-Tonelli (1.17.0)](https://github.com/math-comp/analysis/blob/1.17.0/theories/lebesgue_integral_theory/lebesgue_integral_fubini.v#L798-L799)

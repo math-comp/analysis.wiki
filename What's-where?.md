@@ -59,7 +59,7 @@ Hand-made index of links to the main results in MathComp-Analysis (not necessari
 - [Hardy-Littlewood maximal inequality (1.3.1)](https://github.com/math-comp/analysis/blob/1.3.1/theories/lebesgue_integral.v#L6057-L6059)
 - [Hausdorff maximal principle (1.3.0)](https://github.com/math-comp/analysis/blob/1.3.0/classical/wochoice.v#L252-L256)
 - [Hausdorff space (1.17.0)](https://github.com/math-comp/analysis/blob/1.17.0/theories/topology_theory/separation_axioms.v#L109)
-- [Heine-Cantor theorem(1.19.0)](https://github.com/math-comp/analysis/blob/ad4f307f8d08ec1db21670308b0d7a0f4757d0da/theories/topology_theory/subspace_topology.v#L802-L804)
+- [Heine-Cantor theorem (1.19.0)](https://github.com/math-comp/analysis/blob/ad4f307f8d08ec1db21670308b0d7a0f4757d0da/theories/topology_theory/subspace_topology.v#L802-L804)
 - [Hoelder's inequality (1.4.0)](https://github.com/math-comp/analysis/blob/1.4.0/theories/hoelder.v#L187-L189)
 
 ## I
